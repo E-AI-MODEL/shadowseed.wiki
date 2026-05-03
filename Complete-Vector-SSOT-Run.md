@@ -1,0 +1,52 @@
+# Complete Vector + SSOT Run
+
+De complete Vector + SSOT-run is niet volledig geslaagd.
+
+## Backend
+
+`memory`
+
+## Conclusie
+
+Minstens één onderdeel van de keten is niet geslaagd. Controleer het ruwe JSON-resultaat en de workflow logs.
+
+## Kerncijfers
+
+| Onderdeel | Metric | Waarde |
+|---|---|---:|
+| Vectorstore | passed | False |
+| Vectorstore | uncertain matches | 0 |
+| Vectorstore | promoted status | ACTIVE |
+| Vectorstore | promoted weight | 0.4 |
+| Vectorstore | contradicted weight | 0.4 |
+| SSOT | passed | False |
+| SSOT | documents | 1 |
+| SSOT | chunks | 4 |
+| SSOT | retrieved context hits | 3 |
+| SSOT | validations | 1 |
+| SSOT | after status | ACTIVE |
+| SSOT | after weight | 0.4 |
+| SSOT | after evidence count | 3 |
+
+## Wat deze complete run bewijst
+
+Deze run bewijst niet dat SSL al op grote kennisbanken robuust is. Hij bewijst wel dat de volledige optionele keten technisch werkt:
+
+```text
+weightless seed → vectorstore → onzekerheidsmatch → feedback → Validation Gate
+trusted document → SSOT-vectorstore → seed-validatie → Validation Gate → promotie
+```
+
+## Grens van de claim
+
+De gekozen backend is een zoekindex. De bron van waarheid blijft `SSLManager.seeds`. Gewicht en promotie worden niet door FAISS, Chroma of memory bepaald, maar door de bestaande SSL-lifecycle.
+
+## Ruwe output
+
+- [Complete Vector SSOT Raw](Complete-Vector-SSOT-Raw)
+- [Vectorstore Smoke](Vectorstore-Smoke)
+- [SSOT Smoke](SSOT-Smoke)
+
+## Commit
+
+`9e2af0e6b165f1201c706717ccc8304143d7782b`
