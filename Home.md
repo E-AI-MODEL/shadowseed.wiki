@@ -59,3 +59,5 @@ Deze pagina's worden deels of volledig door GitHub Actions bijgewerkt:
 SSL is geen prompttruc en geen modeltraining. Het is een laag die gevalideerde afwezigheden gebruikt als toetsbare navigatiesignalen.
 
 - [SSOT Falsification](SSOT-Falsification)
+
+- [Full Validation Sweep](Full-Validation-Sweep)
