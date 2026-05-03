@@ -54,28 +54,21 @@ ___________ test_llm_proposed_chunks_do_not_validate_until_verified ____________
         for chunk_id in chunk_ids:
             ssot.verify_chunk(chunk_id, verifier="test_human")
     
-        validations_after_verification = ssot.validate_open_seeds_against_ssot(
-            threshold=0.0,
-            top_k=5,
-            max_evidence_per_seed=4,
-        )
+        for _ in range(4):
+            validations_after_verification = ssot.validate_open_seeds_against_ssot(
+                threshold=0.0,
+                top_k=5,
+                max_evidence_per_seed=4,
+            )
         seed_after = manager.get_seed(seed_id)
     
-        assert validations_after_verification
-        assert seed_after.evidence_count >= 2
->       assert seed_after.status == SeedStatus.PROMOTED
-E       AssertionError: assert <SeedStatus.ACTIVE: 'ACTIVE'> == <SeedStatus.P...D: 'PROMOTED'>
-E         
-E         - PROMOTED
-E         + ACTIVE
+>       assert validations_after_verification
+E       assert []
 
-tests/test_ssot_falsification.py:96: AssertionError
+tests/test_ssot_falsification.py:95: AssertionError
 =========================== short test summary info ============================
-FAILED tests/test_ssot_falsification.py::test_llm_proposed_chunks_do_not_validate_until_verified - AssertionError: assert <SeedStatus.ACTIVE: 'ACTIVE'> == <SeedStatus.P...D: 'PROMOTED'>
-  
-  - PROMOTED
-  + ACTIVE
-1 failed, 2 passed in 0.14s
+FAILED tests/test_ssot_falsification.py::test_llm_proposed_chunks_do_not_validate_until_verified - assert []
+1 failed, 2 passed in 0.10s
 ```
 
 ## Grens van de claim
@@ -84,4 +77,4 @@ Deze run gebruikt kleine unit/integratietests. Hij bewijst dat de veiligheidsreg
 
 ## Commit
 
-`431ddd9b7abaadbaac8a844e4726ca8477902d66`
+`a25f1b77a234d2938f01d010c395a420af03ab25`
