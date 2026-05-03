@@ -2,6 +2,23 @@
 
 Deze analyse is automatisch gemaakt uit benchmark-JSON artifacts.
 
+## Conclusie
+
+**De fixture-run bevestigt dat de model-benefit harness werkt.**
+
+De fixture-backend laat zien dat de meetketen werkt: baseline coverage stijgt na SSL-guided rewrite zonder unsupported additions. Dit is een technische smoke-test, geen echte SLM-claim.
+
+### Onderbouwing
+
+- De positieve Gap-Test Suite wordt volledig geraakt.
+- De false-positive controls blijven schoon op promoted false positives.
+- De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.
+- De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen.
+
+### Grens van de claim
+
+Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig.
+
 ## Samenvatting
 
 | Suite | Belangrijkste uitkomst |
@@ -10,8 +27,10 @@ Deze analyse is automatisch gemaakt uit benchmark-JSON artifacts.
 | Gap-Test Suite promoted hits | 10 |
 | False-positive promoted rate | 0.00 |
 | Benefit coverage delta | 1.00 |
+| Model benefit backend | fixture |
 | Model benefit coverage delta | 0.92 |
 | Model benefit unsupported rate | 0.00 |
+| Mean answer length delta | 26.67 |
 
 ## Grafieken
 

@@ -183,6 +183,29 @@
       ]
     ]
   },
+  "conclusion": {
+    "verdict": "positive_fixture_smoke",
+    "headline": "De fixture-run bevestigt dat de model-benefit harness werkt.",
+    "body": "De fixture-backend laat zien dat de meetketen werkt: baseline coverage stijgt na SSL-guided rewrite zonder unsupported additions. Dit is een technische smoke-test, geen echte SLM-claim.",
+    "backend": "fixture",
+    "is_real_model": false,
+    "metrics": {
+      "gap_mean_scenario_score": 2.0,
+      "gap_promoted_hits": 10,
+      "promoted_false_positive_rate": 0.0,
+      "benefit_coverage_delta": 1.0,
+      "model_benefit_coverage_delta": 0.9166666666666666,
+      "model_unsupported_ssl_addition_rate": 0.0,
+      "mean_answer_length_delta_words": 26.666666666666668
+    },
+    "supporting_observations": [
+      "De positieve Gap-Test Suite wordt volledig geraakt.",
+      "De false-positive controls blijven schoon op promoted false positives.",
+      "De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.",
+      "De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen."
+    ],
+    "claim_boundary": "Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig."
+  },
   "charts": [
     "coverage.svg",
     "false_positive.svg"
