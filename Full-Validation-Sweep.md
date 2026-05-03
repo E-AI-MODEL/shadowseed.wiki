@@ -34,8 +34,8 @@
 | Backend | Vector smoke | SSOT smoke | hit@k | avg rank | baseline coverage | retrieval coverage | delta |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | memory | False | False | 1 | 1.062 | 0.000 | 0.317 | 0.317 |
-| faiss | False | True | 1 | 1 | 0.000 | 0.317 | 0.317 |
-| chroma | False | True | 1 | 1.062 | 0.000 | 0.317 | 0.317 |
+| faiss | False | False | 1 | 1.188 | 0.000 | 0.317 | 0.317 |
+| chroma | False | True | 1 | 1.125 | 0.000 | 0.317 | 0.317 |
 
 ## Interpretatie
 
@@ -55,4 +55,4 @@ Deze tabel is een compacte run-samenvatting. Gebruik de raw JSON en de losse Wik
 
 ## Commit
 
-`329d47938dcfbf8e121e1a5663999a0e73b92260`
+`c5c24da832e67cb73779bdaeaefb24f076284845`
