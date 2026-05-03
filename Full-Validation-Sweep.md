@@ -1,5 +1,16 @@
 # Full Validation Sweep
 
+## TL;DR
+
+**Niet groen. Kijk eerst naar de jobstatussen hieronder en daarna naar de raw artifacts.**
+
+| Vraag | Antwoord |
+|---|---|
+| Werkt de core-suite? | failure |
+| Werken vector + SSOT backends? | success |
+| Beste backend deze run | memory |
+| Beste retrieval→model delta | 0.317 |
+
 ## Conclusie
 
 | Onderdeel | Status |
@@ -13,9 +24,9 @@
 
 | Backend | Vector smoke | SSOT smoke | hit@k | avg rank | baseline coverage | retrieval coverage | delta |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| memory | False | True | 1 | 1.062 | 0.000 | 0.317 | 0.317 |
-| faiss | False | True | 0.938 | 1.312 | 0.000 | 0.317 | 0.317 |
-| chroma | False | True | 1 | 1.062 | 0.000 | 0.317 | 0.317 |
+| memory | False | True | 0.938 | 1.312 | 0.000 | 0.317 | 0.317 |
+| faiss | False | False | 1 | 1.125 | 0.000 | 0.317 | 0.317 |
+| chroma | False | True | 1 | 1.312 | 0.000 | 0.317 | 0.317 |
 
 ## Interpretatie
 
@@ -23,10 +34,16 @@ De hoogste retrieval→model coverage-delta in deze sweep komt van `memory` met 
 
 Artifacts blijven beschikbaar als zip. De belangrijkste JSON-resultaten uit de core-suite worden ook naar `results/latest/` in de repo geschreven, zodat je ze direct kunt openen en diffen.
 
+## Waar kijk je bij fouten?
+
+- Rood bij core: begin bij `python -m pytest -q` en de core artifact.
+- Rood bij vector/SSOT: kijk naar de backend-job (`memory`, `faiss` of `chroma`).
+- Lage delta maar groene jobs: geen buildprobleem, maar een inhoudelijk benchmarksignaal.
+
 ## Grens van de claim
 
 Deze tabel is een compacte run-samenvatting. Gebruik de raw JSON en de losse Wiki-pagina’s voor detailanalyse.
 
 ## Commit
 
-`f82cc33150c4bcd8d06ed1b6c4cb1bbb85660c14`
+`4a02011d48534b21dc8887baac201d26551f66cd`
