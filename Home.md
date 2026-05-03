@@ -29,3 +29,5 @@ Automatisch gegenereerd:
 > Een seed bevat precies één gap.
 
 SSL is geen prompttruc en geen modeltraining. Het is een laag die gevalideerde afwezigheden gebruikt als toetsbare navigatiesignalen.
+
+- [SLM First Conclusion](SLM-First-Conclusion)
