@@ -1,16 +1,16 @@
 # Eerste conclusie op basis van bestaande SLM-run
 
-**SSL verbetert in deze SLM-run de gemeten gap coverage zonder unsupported additions.**
+**Er is in deze run geen meetbare modelverbetering door SSL gevonden.**
 
-Binnen deze kleine suite presteert hetzelfde SLM beter met SSL-guided rewrite dan zonder SSL. De verbetering zit in extra dekking van gevalideerde gaps, niet in een ander model. Dit is positief bewijs voor deze run, maar nog geen algemene claim buiten de geteste scenario's.
+De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen aan de detector, de prompts, het gekozen model of de suitegrootte.
 
 ## Run
 
 | Veld | Waarde |
 |---|---|
-| SLM run ID | 25279900653 |
+| SLM run ID | 25304355584 |
 | Backend | hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Commit analyseworkflow | 98a8172ad748b94da3aeb86f0b03e8d61e14bbf1 |
+| Commit analyseworkflow | 47f4856404fde9ff0c9ed686b21f4a42642e9092 |
 
 ## Kerncijfers
 
@@ -20,15 +20,16 @@ Binnen deze kleine suite presteert hetzelfde SLM beter met SSL-guided rewrite da
 | Gap promoted hits | 10 |
 | Promoted false-positive rate | 0.0 |
 | Benefit coverage delta | 1.0 |
-| Model benefit coverage delta | 0.25 |
+| Model benefit coverage delta | 0.0 |
 | Model unsupported SSL addition rate | 0.0 |
-| Mean answer length delta words | -4.0 |
+| Mean answer length delta words | 18.0 |
 
 ## Onderbouwing
 
 - De positieve Gap-Test Suite wordt volledig geraakt.
 - De false-positive controls blijven schoon op promoted false positives.
 - De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.
+- De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen.
 
 ## Grens van de claim
 
