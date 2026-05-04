@@ -1,0 +1,105 @@
+{
+  "source_workflow": "tests",
+  "source_run_id": "25309595546",
+  "repository": "E-AI-MODEL/shadowseed",
+  "copied_files": [
+    {
+      "artifact": "nlp-smoke-results",
+      "source_path": "nlp-smoke-results/absencebench_smoke.json",
+      "latest_path": "latest/absencebench_smoke.json",
+      "original_artifact_path": "results/artifacts/nlp-smoke-results/absencebench_smoke.json",
+      "bytes": 4218
+    },
+    {
+      "artifact": "ssl45-analysis-report",
+      "source_path": "ssl45-analysis-report/analysis_report.md",
+      "latest_path": "latest/analysis_report.md",
+      "original_artifact_path": "results/artifacts/ssl45-analysis-report/analysis_report.md",
+      "bytes": 4270
+    },
+    {
+      "artifact": "ssl45-analysis-report",
+      "source_path": "ssl45-analysis-report/analysis_summary.json",
+      "latest_path": "latest/analysis_summary.json",
+      "original_artifact_path": "results/artifacts/ssl45-analysis-report/analysis_summary.json",
+      "bytes": 8766
+    },
+    {
+      "artifact": "ssl45-analysis-report",
+      "source_path": "ssl45-analysis-report/coverage.svg",
+      "latest_path": "latest/coverage.svg",
+      "original_artifact_path": "results/artifacts/ssl45-analysis-report/coverage.svg",
+      "bytes": 1345
+    },
+    {
+      "artifact": "ssl45-analysis-report",
+      "source_path": "ssl45-analysis-report/false_positive.svg",
+      "latest_path": "latest/false_positive.svg",
+      "original_artifact_path": "results/artifacts/ssl45-analysis-report/false_positive.svg",
+      "bytes": 927
+    },
+    {
+      "artifact": "ssl45-benefit-results",
+      "source_path": "ssl45-benefit-results/ssl45_benefit_suite.json",
+      "latest_path": "latest/ssl45_benefit_suite.json",
+      "original_artifact_path": "results/artifacts/ssl45-benefit-results/ssl45_benefit_suite.json",
+      "bytes": 8797
+    },
+    {
+      "artifact": "ssl45-false-positive-results",
+      "source_path": "ssl45-false-positive-results/ssl45_false_positive_suite.json",
+      "latest_path": "latest/ssl45_false_positive_suite.json",
+      "original_artifact_path": "results/artifacts/ssl45-false-positive-results/ssl45_false_positive_suite.json",
+      "bytes": 1114
+    },
+    {
+      "artifact": "ssl45-gap-suite-results",
+      "source_path": "ssl45-gap-suite-results/ssl45_gap_suite.json",
+      "latest_path": "latest/ssl45_gap_suite.json",
+      "original_artifact_path": "results/artifacts/ssl45-gap-suite-results/ssl45_gap_suite.json",
+      "bytes": 66802
+    },
+    {
+      "artifact": "ssl45-gap-suite-turns-1",
+      "source_path": "ssl45-gap-suite-turns-1/ssl45_gap_suite_turns_1.json",
+      "latest_path": "latest/ssl45_gap_suite_turns_1.json",
+      "original_artifact_path": "results/artifacts/ssl45-gap-suite-turns-1/ssl45_gap_suite_turns_1.json",
+      "bytes": 36413
+    },
+    {
+      "artifact": "ssl45-gap-suite-turns-2",
+      "source_path": "ssl45-gap-suite-turns-2/ssl45_gap_suite_turns_2.json",
+      "latest_path": "latest/ssl45_gap_suite_turns_2.json",
+      "original_artifact_path": "results/artifacts/ssl45-gap-suite-turns-2/ssl45_gap_suite_turns_2.json",
+      "bytes": 37326
+    },
+    {
+      "artifact": "ssl45-gap-suite-turns-3",
+      "source_path": "ssl45-gap-suite-turns-3/ssl45_gap_suite_turns_3.json",
+      "latest_path": "latest/ssl45_gap_suite_turns_3.json",
+      "original_artifact_path": "results/artifacts/ssl45-gap-suite-turns-3/ssl45_gap_suite_turns_3.json",
+      "bytes": 66780
+    },
+    {
+      "artifact": "ssl45-gap-suite-turns-5",
+      "source_path": "ssl45-gap-suite-turns-5/ssl45_gap_suite_turns_5.json",
+      "latest_path": "latest/ssl45_gap_suite_turns_5.json",
+      "original_artifact_path": "results/artifacts/ssl45-gap-suite-turns-5/ssl45_gap_suite_turns_5.json",
+      "bytes": 68568
+    },
+    {
+      "artifact": "ssl45-gap-suite-turns-8",
+      "source_path": "ssl45-gap-suite-turns-8/ssl45_gap_suite_turns_8.json",
+      "latest_path": "latest/ssl45_gap_suite_turns_8.json",
+      "original_artifact_path": "results/artifacts/ssl45-gap-suite-turns-8/ssl45_gap_suite_turns_8.json",
+      "bytes": 71106
+    },
+    {
+      "artifact": "ssl45-model-benefit-results",
+      "source_path": "ssl45-model-benefit-results/ssl45_model_benefit_suite.json",
+      "latest_path": "latest/ssl45_model_benefit_suite.json",
+      "original_artifact_path": "results/artifacts/ssl45-model-benefit-results/ssl45_model_benefit_suite.json",
+      "bytes": 16572
+    }
+  ]
+}
