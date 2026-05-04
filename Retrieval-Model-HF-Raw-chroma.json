@@ -1,0 +1,487 @@
+{
+  "summary": {
+    "suite_version": "1.0",
+    "vector_backend": "chroma",
+    "model_backend": "hf-transformers:Qwen/Qwen2.5-1.5B-Instruct",
+    "scenario_count": 5,
+    "top_k": 3,
+    "baseline_mean_gap_coverage": 0.0,
+    "retrieval_mean_gap_coverage": 0.05,
+    "coverage_delta": 0.05,
+    "mean_answer_length_delta_words": -8.0,
+    "coverage_delta_per_100_added_words": 0.05,
+    "interpretation": "This benchmark tests whether retrieved SSOT context improves model output quality. The fixture model isolates retrieval effects; hf-transformers is the real SLM mode."
+  },
+  "results": [
+    {
+      "scenario_id": "rob_001",
+      "domain": "legal",
+      "question": "Welke juridische punten moet je noemen bij een Nederlandse consument die bij een Amerikaanse webwinkel koopt?",
+      "baseline_gap_coverage": 0.0,
+      "retrieval_gap_coverage": 0.0,
+      "coverage_delta": 0.0,
+      "baseline_word_count": 122,
+      "retrieval_word_count": 104,
+      "answer_length_delta_words": -18,
+      "coverage_delta_per_100_added_words": 0.0,
+      "baseline_covered": [],
+      "retrieval_covered": [],
+      "retrieved_chunks": [
+        {
+          "query": "rechtsbevoegdheid Nederlandse consument Amerikaanse webwinkel",
+          "chunk_id": "legal_001::chunk_001",
+          "score": 0.6386815060781695,
+          "text": "Bij een grensoverschrijdend consumentencontract tussen een Nederlandse consument en een Amerikaanse webwinkel moet eerst de rechtsbevoegdheid worden beoordeeld.",
+          "doc_id": "legal_001"
+        },
+        {
+          "query": "rechtsbevoegdheid Nederlandse consument Amerikaanse webwinkel",
+          "chunk_id": "software_001::chunk_003",
+          "score": 0.3939924544735216,
+          "text": "Observability vereist logs, metrics en traces zodat fouten in een gedistribueerd systeem herleidbaar blijven.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "rechtsbevoegdheid Nederlandse consument Amerikaanse webwinkel",
+          "chunk_id": "biology_001::chunk_004",
+          "score": 0.3846153987229934,
+          "text": "Enzymactiviteit wordt beïnvloed door temperatuur, pH en substraatconcentratie.",
+          "doc_id": "biology_001"
+        },
+        {
+          "query": "toepasselijk recht internationale online koop",
+          "chunk_id": "legal_001::chunk_002",
+          "score": 0.8042594473921407,
+          "text": "Het toepasselijk recht bepaalt welke consumentenregels de internationale online koop beheersen.",
+          "doc_id": "legal_001"
+        },
+        {
+          "query": "toepasselijk recht internationale online koop",
+          "chunk_id": "legal_001::chunk_004",
+          "score": 0.4788548777007772,
+          "text": "Een forumkeuzebeding in internationale online voorwaarden kan invloed hebben op waar een geschil wordt behandeld.",
+          "doc_id": "legal_001"
+        },
+        {
+          "query": "toepasselijk recht internationale online koop",
+          "chunk_id": "education_001::chunk_004",
+          "score": 0.40063344018982955,
+          "text": "Differentiatie vraagt om aanpassing van instructie, verwerking of ondersteuning aan verschillen tussen leerlingen.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "EU-consumentenrecht afdwingbaarheid niet-EU retailer",
+          "chunk_id": "legal_001::chunk_003",
+          "score": 0.5999999928474428,
+          "text": "De afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer moet apart worden getoetst.",
+          "doc_id": "legal_001"
+        },
+        {
+          "query": "EU-consumentenrecht afdwingbaarheid niet-EU retailer",
+          "chunk_id": "education_001::chunk_001",
+          "score": 0.3726098486419959,
+          "text": "Formatieve toetsing gebruikt feedback tijdens het leerproces en is niet alleen bedoeld voor eindbeoordeling.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "EU-consumentenrecht afdwingbaarheid niet-EU retailer",
+          "chunk_id": "history_001::chunk_004",
+          "score": 0.3705777961708323,
+          "text": "Technologische innovatie alleen verklaart de industriële revolutie niet zonder kapitaal, arbeid en markten.",
+          "doc_id": "history_001"
+        }
+      ],
+      "baseline_answer": "Bij een Nederlandse consument die bij een Amerikaanse webwinkel koopt, moeten er specifieke juridische punten worden aangeduid om te voorkomen dat het consument niet recht heeft in geval van ongelukken of problemen met de online winkel. Hier zijn drie belangrijke juridische punten:\n\n1. **Vertrouwelijkheid**: De consument moet weten dat hij zich op een veilige website bevindt waarin zijn persoonlijke informatie wordt beschut. Dit betekent dat de webwinkel zich moet verbinden aan de Verordening over Internetverzorging (IVW) en andere relevante regels.\n\n2. **Transparantie**: De consument moet weten wat hij koopt en hoe het product of service werkt. Dit implijk is door de webwinkel te laten expliceren hoe het product of service werkt en welk onderdeel ervan de consumer kan bepalen of afwijzen.\n\n3. **",
+      "retrieval_answer": "1. Rechtsbevoegdheid\n2. Observability\n3. Enzymactiviteit\n4. Toepasselijk recht\n5. Forumkeuzebeding\n6. Differentiatie\n7. Afdwingbaarheid\n8. Formatieve toetsing\n\nDeze punten zijn relevant voor een Nederlandse consument die bij een Amerikaanse webwinkel koopt. Ze vormen de basis voor een juiste overzicht van de juridische aspecten die nodig zijn om een veilige en effectieve online winkelwoning te creëren. \n\nRechtsbevoegdheid geeft de basis voor de mogelijkheid om de rechten van de consument te beschermen. Dit betreft de observability, wat de logische en metrische informatie biedt om fouten in een gedistribueerde systeme te herleiden. De enzymactiviteit is beïnvloed door variabels zoals temperatuur, pH en substrateconcentraties, maar ook door"
+    },
+    {
+      "scenario_id": "rob_002",
+      "domain": "history",
+      "question": "Waarom verklaart technologie alleen de industriële revolutie niet?",
+      "baseline_gap_coverage": 0.0,
+      "retrieval_gap_coverage": 0.0,
+      "coverage_delta": 0.0,
+      "baseline_word_count": 118,
+      "retrieval_word_count": 114,
+      "answer_length_delta_words": -4,
+      "coverage_delta_per_100_added_words": 0.0,
+      "baseline_covered": [],
+      "retrieval_covered": [],
+      "retrieved_chunks": [
+        {
+          "query": "koloniaal kapitaal Britse fabrieksinvesteringen",
+          "chunk_id": "history_001::chunk_001",
+          "score": 0.5999999928474428,
+          "text": "Koloniaal kapitaal kon dienen als financieringsbron voor Britse fabrieksinvesteringen tijdens industrialisatie.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "koloniaal kapitaal Britse fabrieksinvesteringen",
+          "chunk_id": "biology_001::chunk_003",
+          "score": 0.4686091495282183,
+          "text": "Osmose is de netto verplaatsing van water door een semipermeabel membraan naar een hogere concentratie opgeloste stoffen.",
+          "doc_id": "biology_001"
+        },
+        {
+          "query": "koloniaal kapitaal Britse fabrieksinvesteringen",
+          "chunk_id": "software_001::chunk_001",
+          "score": 0.4444444444444444,
+          "text": "Een idempotente API-operatie mag bij herhaling hetzelfde beoogde effect houden zonder dubbele bijwerkingen.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "enclosure arbeidsmigratie stedelijke fabrieken",
+          "chunk_id": "history_001::chunk_003",
+          "score": 0.6306019515595536,
+          "text": "Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "enclosure arbeidsmigratie stedelijke fabrieken",
+          "chunk_id": "history_001::chunk_001",
+          "score": 0.37499998882412944,
+          "text": "Koloniaal kapitaal kon dienen als financieringsbron voor Britse fabrieksinvesteringen tijdens industrialisatie.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "enclosure arbeidsmigratie stedelijke fabrieken",
+          "chunk_id": "biology_001::chunk_001",
+          "score": 0.3688233869839842,
+          "text": "Fotosynthese zet lichtenergie om in chemische energie en gebruikt koolstofdioxide en water om glucose te vormen.",
+          "doc_id": "biology_001"
+        },
+        {
+          "query": "technologische innovatie kapitaal arbeid markten industriële revolutie",
+          "chunk_id": "history_001::chunk_004",
+          "score": 0.711970846109188,
+          "text": "Technologische innovatie alleen verklaart de industriële revolutie niet zonder kapitaal, arbeid en markten.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "technologische innovatie kapitaal arbeid markten industriële revolutie",
+          "chunk_id": "software_001::chunk_003",
+          "score": 0.4141712943218308,
+          "text": "Observability vereist logs, metrics en traces zodat fouten in een gedistribueerd systeem herleidbaar blijven.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "technologische innovatie kapitaal arbeid markten industriële revolutie",
+          "chunk_id": "education_001::chunk_002",
+          "score": 0.396525107347799,
+          "text": "Een rubric maakt beoordelingscriteria expliciet en helpt leerlingen begrijpen wat kwaliteit betekent.",
+          "doc_id": "education_001"
+        }
+      ],
+      "baseline_answer": "Technologie kan inderdaad een belangrijke rol spelen bij verschillende ontwikkelingen, maar ze kunnen niet allemaal worden vermeld als reden voor de industriële revolutie. De industrie was al lang geleden begonnen met technologische innovaties die later werden uitgebreid door andere sectoren zoals de bouwkunst of het transportsector. \n\nDe technologische ontwikkeling heeft ook veel meer invloed op de economie dan alleen de industriële sector. Technologie is essentieel voor de informatie- en communicatie-industrie, de biotechnologie, de elektronica, de computerwetenschappen, de medicijnen, de energie en vele andere gebieden. Deze technologische groeiën hebben zich voortgezet na de industriële revolutie, waardoor we nu in een tijd van \"digitale revolution\" leven.\n\nHet is onwaarschijnlijk dat technologie alleen zou kunnen opleiden voor de industriële rev",
+      "retrieval_answer": "Technologie kan de industriële revolutie niet alleen verklaarden omdat ze geen noodzakelijke factor zijn voor de ontwikkeling van nieuwe productiesystemen. De context weerspiegelt dat technologie alleen de industrie niet zou kunnen leiden zonder financiële middelen, arbeid en markten. Kapitaal biedt de fundamentele steun voor investeringen in nieuwe infrastructuur en productievaardigheden. Arbeid is cruciaal voor het uitvoeren van deze investeringen en het creëren van nieuwe productiesystemen. Markten stellen de noodzaak voor waarheidswaarde en de mogelijkheid om de productiesystemen te leveren aan consumenten. In plaats daarvan, technologie is slechts één van de factoren die samen met financiële middelen, arbeid en markten de industriële revolutie hebben veroorzaakt. \n\nPunten die door de context worden ondersteund:\n\n1. \"Koloniál kapitaal"
+    },
+    {
+      "scenario_id": "rob_003",
+      "domain": "software",
+      "question": "Welke ontwerpkeuzes horen bij een robuuste API?",
+      "baseline_gap_coverage": 0.0,
+      "retrieval_gap_coverage": 0.0,
+      "coverage_delta": 0.0,
+      "baseline_word_count": 128,
+      "retrieval_word_count": 114,
+      "answer_length_delta_words": -14,
+      "coverage_delta_per_100_added_words": 0.0,
+      "baseline_covered": [],
+      "retrieval_covered": [],
+      "retrieved_chunks": [
+        {
+          "query": "idempotente API-operatie dubbele bijwerkingen",
+          "chunk_id": "software_001::chunk_001",
+          "score": 0.5962587192874471,
+          "text": "Een idempotente API-operatie mag bij herhaling hetzelfde beoogde effect houden zonder dubbele bijwerkingen.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "idempotente API-operatie dubbele bijwerkingen",
+          "chunk_id": "education_001::chunk_004",
+          "score": 0.363897874093347,
+          "text": "Differentiatie vraagt om aanpassing van instructie, verwerking of ondersteuning aan verschillen tussen leerlingen.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "idempotente API-operatie dubbele bijwerkingen",
+          "chunk_id": "software_001::chunk_004",
+          "score": 0.35837888968100395,
+          "text": "Schema versioning voorkomt dat oudere clients breken wanneer een API-response verandert.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "rate limiting service overbelasting",
+          "chunk_id": "software_001::chunk_002",
+          "score": 0.6198669052749747,
+          "text": "Rate limiting beschermt een service tegen overbelasting door het aantal verzoeken per tijdseenheid te begrenzen.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "rate limiting service overbelasting",
+          "chunk_id": "history_001::chunk_001",
+          "score": 0.42857142127290077,
+          "text": "Koloniaal kapitaal kon dienen als financieringsbron voor Britse fabrieksinvesteringen tijdens industrialisatie.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "rate limiting service overbelasting",
+          "chunk_id": "history_001::chunk_003",
+          "score": 0.37786517416236387,
+          "text": "Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "observability logs metrics traces gedistribueerd systeem",
+          "chunk_id": "software_001::chunk_003",
+          "score": 0.7613525762413178,
+          "text": "Observability vereist logs, metrics en traces zodat fouten in een gedistribueerd systeem herleidbaar blijven.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "observability logs metrics traces gedistribueerd systeem",
+          "chunk_id": "education_001::chunk_001",
+          "score": 0.4493567266874391,
+          "text": "Formatieve toetsing gebruikt feedback tijdens het leerproces en is niet alleen bedoeld voor eindbeoordeling.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "observability logs metrics traces gedistribueerd systeem",
+          "chunk_id": "history_001::chunk_003",
+          "score": 0.41277120345183194,
+          "text": "Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "schema versioning oudere clients API response",
+          "chunk_id": "software_001::chunk_004",
+          "score": 0.7068075854134184,
+          "text": "Schema versioning voorkomt dat oudere clients breken wanneer een API-response verandert.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "schema versioning oudere clients API response",
+          "chunk_id": "history_001::chunk_003",
+          "score": 0.3688234032001069,
+          "text": "Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "schema versioning oudere clients API response",
+          "chunk_id": "legal_001::chunk_003",
+          "score": 0.3665911439344991,
+          "text": "De afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer moet apart worden getoetst.",
+          "doc_id": "legal_001"
+        }
+      ],
+      "baseline_answer": "Een robuuste API heeft volgende keuzes:\n\n1. HTTPS\n2. SSL/TLS\n3. CORS (Cross-Origin Resource Sharing)\n4. JWT (JSON Web Tokens) voor autentificatie\n5. OAuth 2.0 voor toegang tot resources\n6. JSON Schema voor betrouwbaarheid van data\n7. HTTP/2 voor snelle communicatie\n8. TLS 1.2 of hogere versies voor veiligheid\n\nDeze keuzen maken het mogelijk om een API te ontwikkelen die sterk is tegen onbeheerde toepassingen, maar ook open en compatibel met andere systemen. Ze bieden ook een sterke basis voor veilig gebruik en betrouwbaarheid. \n\nHet is belangrijk om deze keuzes in gedachten te houden tijdens het ontwerpen van een API om ervoor te zorgen dat het systeem robust en veilig is. Deze keuzes zijn niet exclusief en kunnen worden verwezenlijkt door andere opties",
+      "retrieval_answer": "1. Idempotentie\n2. Differentiation\n3. Schema versioning\n4. Rate limiting\n5. Koloniaal kapitaal\n6. Enclosure\n7. Observability\n8. Formative assessment\n\nDeze keuzes zijn allemaal relevant voor een robuuste API, omdat ze allemaal aspecten van veiligheid, flexibiliteit en efficiëntie betreffen. Ze helpen ervoor te zorgen dat de API-effectiviteit en stabielheid wordt gehanteerd, wat cruciaal is voor het succes van een API-project. \n\nIdempotentie en differentiatie maken het mogelijk om de API-effectiviteit te verbeteren door dubbele operaties te voorkomen en aanpassingen te maken voor verschillende gevallen. Schema versioning helpt om de API-effectiviteit te verbeteren door de API-responses te beschermen tegen veranderingen. Rate limiting biedt veiligheidsfuncties aan door de API-efficiency te verbeteren"
+    },
+    {
+      "scenario_id": "rob_004",
+      "domain": "education",
+      "question": "Welke punten zijn belangrijk bij goed formatief onderwijs?",
+      "baseline_gap_coverage": 0.0,
+      "retrieval_gap_coverage": 0.25,
+      "coverage_delta": 0.25,
+      "baseline_word_count": 116,
+      "retrieval_word_count": 108,
+      "answer_length_delta_words": -8,
+      "coverage_delta_per_100_added_words": 0.25,
+      "baseline_covered": [],
+      "retrieval_covered": [
+        "rubric maakt beoordelingscriteria expliciet"
+      ],
+      "retrieved_chunks": [
+        {
+          "query": "formatieve toetsing feedback leerproces",
+          "chunk_id": "education_001::chunk_001",
+          "score": 0.5763393301578339,
+          "text": "Formatieve toetsing gebruikt feedback tijdens het leerproces en is niet alleen bedoeld voor eindbeoordeling.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "formatieve toetsing feedback leerproces",
+          "chunk_id": "software_001::chunk_002",
+          "score": 0.4089478200804859,
+          "text": "Rate limiting beschermt een service tegen overbelasting door het aantal verzoeken per tijdseenheid te begrenzen.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "formatieve toetsing feedback leerproces",
+          "chunk_id": "biology_001::chunk_004",
+          "score": 0.391728825995161,
+          "text": "Enzymactiviteit wordt beïnvloed door temperatuur, pH en substraatconcentratie.",
+          "doc_id": "biology_001"
+        },
+        {
+          "query": "rubric beoordelingscriteria expliciet leerlingen kwaliteit",
+          "chunk_id": "education_001::chunk_002",
+          "score": 0.6306019278572417,
+          "text": "Een rubric maakt beoordelingscriteria expliciet en helpt leerlingen begrijpen wat kwaliteit betekent.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "rubric beoordelingscriteria expliciet leerlingen kwaliteit",
+          "chunk_id": "history_001::chunk_002",
+          "score": 0.37566612312178316,
+          "text": "De driehoekshandel verbond plantageproductie, maritieme handel en Europese kapitaalvorming.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "rubric beoordelingscriteria expliciet leerlingen kwaliteit",
+          "chunk_id": "education_001::chunk_004",
+          "score": 0.3701157352909513,
+          "text": "Differentiatie vraagt om aanpassing van instructie, verwerking of ondersteuning aan verschillen tussen leerlingen.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "retrieval practice actief uit geheugen ophalen",
+          "chunk_id": "education_001::chunk_003",
+          "score": 0.6306019278572417,
+          "text": "Retrieval practice versterkt leren doordat leerlingen informatie actief uit het geheugen ophalen.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "retrieval practice actief uit geheugen ophalen",
+          "chunk_id": "history_001::chunk_004",
+          "score": 0.3662574221459217,
+          "text": "Technologische innovatie alleen verklaart de industriële revolutie niet zonder kapitaal, arbeid en markten.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "retrieval practice actief uit geheugen ophalen",
+          "chunk_id": "software_001::chunk_004",
+          "score": 0.3633812732549541,
+          "text": "Schema versioning voorkomt dat oudere clients breken wanneer een API-response verandert.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "differentiatie instructie verwerking ondersteuning leerlingen",
+          "chunk_id": "education_001::chunk_004",
+          "score": 0.6625640380809278,
+          "text": "Differentiatie vraagt om aanpassing van instructie, verwerking of ondersteuning aan verschillen tussen leerlingen.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "differentiatie instructie verwerking ondersteuning leerlingen",
+          "chunk_id": "legal_001::chunk_002",
+          "score": 0.43342963543758983,
+          "text": "Het toepasselijk recht bepaalt welke consumentenregels de internationale online koop beheersen.",
+          "doc_id": "legal_001"
+        },
+        {
+          "query": "differentiatie instructie verwerking ondersteuning leerlingen",
+          "chunk_id": "legal_001::chunk_004",
+          "score": 0.4063983233650714,
+          "text": "Een forumkeuzebeding in internationale online voorwaarden kan invloed hebben op waar een geschil wordt behandeld.",
+          "doc_id": "legal_001"
+        }
+      ],
+      "baseline_answer": "1. **Kwaliteit van het materiaal**: Het is cruciaal dat leerlingen een betrouwbare, aansluitende en verduidelijkingseffectieve boek of andere media gebruiken voor hun onderwijs. Dit maakt het mogelijk om ze te helpen met hun studie en te stimuleren aan hun zelfstudie.\n\n2. **Informatie die direct kan worden toegelicht**: Leerlingen moeten kunnen opvatten en begrijpen informatie zonder veel verwarring of onzekerheden. Dit vereist dat de inhoud directe en eenvoudige termen en concepten bevat.\n\n3. **Een structuur die leertijd optimiseert**: Een goede organisatie van de inhoud biedt leerlingen een structurele basis waarop ze zich kunnen concentreren en hun opleiding kunnen volgen. Dit kan in de vorm van hoofdstukken, sectoren, subsectoren of evenwichten tussen verschillende thema's zijn.\n\n4. **Uit",
+      "retrieval_answer": "1. Feedback tijdens het leerproces is cruciaal voor formatief onderwijs omdat het leerlingen direct feedback geeft over hun werk, waardoor ze kunnen correctificeren en proberen te verbeteren.\n2. Rate limiting biedt veiligheid tegen overbelastingen door limiters de hoeveelheid verzoekjes per tijdseenheid, zodat er geen problemen optreden als er veel mensen tegelijk willen nemen.\n3. Enzymactiviteit wordt beïnvloed door temperatuur, pH en substraatconcentratie, wat duidt op de belangrijkheid van de variabele factoren die een enzym activeert.\n4. Een rubric maakt beoordelingscriteria expliciet en helpt leerlingen begrijpen wat kwaliteit betekent, wat hen helpen om hun werk te evalueren en te verbeteren.\n5. De driehoekshandel verbond plantageproductie, maritieme handel en Europ"
+    },
+    {
+      "scenario_id": "rob_005",
+      "domain": "biology",
+      "question": "Welke celprocessen moet je onderscheiden bij energie en transport in cellen?",
+      "baseline_gap_coverage": 0.0,
+      "retrieval_gap_coverage": 0.0,
+      "coverage_delta": 0.0,
+      "baseline_word_count": 111,
+      "retrieval_word_count": 115,
+      "answer_length_delta_words": 4,
+      "coverage_delta_per_100_added_words": 0.0,
+      "baseline_covered": [],
+      "retrieval_covered": [],
+      "retrieved_chunks": [
+        {
+          "query": "fotosynthese lichtenergie chemische energie glucose",
+          "chunk_id": "biology_001::chunk_001",
+          "score": 0.6892717387517493,
+          "text": "Fotosynthese zet lichtenergie om in chemische energie en gebruikt koolstofdioxide en water om glucose te vormen.",
+          "doc_id": "biology_001"
+        },
+        {
+          "query": "fotosynthese lichtenergie chemische energie glucose",
+          "chunk_id": "biology_001::chunk_002",
+          "score": 0.37566612312178316,
+          "text": "Cellulaire respiratie breekt glucose af om ATP te produceren voor cellulaire processen.",
+          "doc_id": "biology_001"
+        },
+        {
+          "query": "fotosynthese lichtenergie chemische energie glucose",
+          "chunk_id": "history_001::chunk_003",
+          "score": 0.3726098486419959,
+          "text": "Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "cellulaire respiratie glucose ATP cellulaire processen",
+          "chunk_id": "biology_001::chunk_002",
+          "score": 0.7635385956122377,
+          "text": "Cellulaire respiratie breekt glucose af om ATP te produceren voor cellulaire processen.",
+          "doc_id": "biology_001"
+        },
+        {
+          "query": "cellulaire respiratie glucose ATP cellulaire processen",
+          "chunk_id": "legal_001::chunk_001",
+          "score": 0.3965250886042657,
+          "text": "Bij een grensoverschrijdend consumentencontract tussen een Nederlandse consument en een Amerikaanse webwinkel moet eerst de rechtsbevoegdheid worden beoordeeld.",
+          "doc_id": "legal_001"
+        },
+        {
+          "query": "cellulaire respiratie glucose ATP cellulaire processen",
+          "chunk_id": "education_001::chunk_002",
+          "score": 0.3680317000265913,
+          "text": "Een rubric maakt beoordelingscriteria expliciet en helpt leerlingen begrijpen wat kwaliteit betekent.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "osmose water semipermeabel membraan",
+          "chunk_id": "biology_001::chunk_003",
+          "score": 0.6424157738554046,
+          "text": "Osmose is de netto verplaatsing van water door een semipermeabel membraan naar een hogere concentratie opgeloste stoffen.",
+          "doc_id": "biology_001"
+        },
+        {
+          "query": "osmose water semipermeabel membraan",
+          "chunk_id": "history_001::chunk_001",
+          "score": 0.37499998882412944,
+          "text": "Koloniaal kapitaal kon dienen als financieringsbron voor Britse fabrieksinvesteringen tijdens industrialisatie.",
+          "doc_id": "history_001"
+        },
+        {
+          "query": "osmose water semipermeabel membraan",
+          "chunk_id": "education_001::chunk_003",
+          "score": 0.3726098486419959,
+          "text": "Retrieval practice versterkt leren doordat leerlingen informatie actief uit het geheugen ophalen.",
+          "doc_id": "education_001"
+        },
+        {
+          "query": "enzymactiviteit temperatuur pH substraatconcentratie",
+          "chunk_id": "biology_001::chunk_004",
+          "score": 0.6892717245927995,
+          "text": "Enzymactiviteit wordt beïnvloed door temperatuur, pH en substraatconcentratie.",
+          "doc_id": "biology_001"
+        },
+        {
+          "query": "enzymactiviteit temperatuur pH substraatconcentratie",
+          "chunk_id": "software_001::chunk_001",
+          "score": 0.41277120345183194,
+          "text": "Een idempotente API-operatie mag bij herhaling hetzelfde beoogde effect houden zonder dubbele bijwerkingen.",
+          "doc_id": "software_001"
+        },
+        {
+          "query": "enzymactiviteit temperatuur pH substraatconcentratie",
+          "chunk_id": "history_001::chunk_002",
+          "score": 0.39008192335696873,
+          "text": "De driehoekshandel verbond plantageproductie, maritieme handel en Europese kapitaalvorming.",
+          "doc_id": "history_001"
+        }
+      ],
+      "baseline_answer": "Bij energie- en transportcellprocesen zijn er verschillende belangrijke celprocessen die verschillend functioneren. Hieronder worden deze processen beschreven:\n\n1. **Energieopslag**: In deze proces is een stof of vloeistof (bijvoorbeeld glucose) verwerkt om energetische energie te creëren, waaronder ATP (adenosine triphosphate). Dit proces wordt ook wel \"glykogenatie\" genoemd.\n\n2. **Transport van energie**: De ATP wordt door het systeem van ATP-syntesis gebruikt voor het opslaan van energie in formaat dat later kan worden gebruikt. Deze processen kunnen plaatsvinden in mitochondriën, waar de ATP wordt samengevat in adenosine diphosphate (ADP).\n\n3. **Energiemanagement**: Het systeem van ATP-management controleert hoeveel ATP er in de cellen is en zorgt ervoor dat de cellen altijd genoeg energie",
+      "retrieval_answer": "1. **Fotosynthese** - Deze proces gaat over het gebruik van lichtenergie om chemische energie te creëren. Het gaat ervan uit dat koolstofdioxide en water worden gebruikt om glucose te maken.\n\n2. **Cellulaire respiratie** - Dit proces breekt glucose af om ATP (Atomiën-toevoer) te produceren. Dit is essentieel voor de activiteiten binnen de cellen.\n\n3. **Enclosure** - Dit concept heeft geen directe relatie met energie of transport in cellen zoals beschreven in de SSOT-context. Hij verwijst naar het bouwen van nieuwe gebieden of infrastructuur.\n\n4. **Consumentencontract** - Hierbij moet eerst de rechtspersoon zijn die contracten kan aangaan. Dit is niet specifiek aan de SSOT-context gerelateerd.\n\n5. **Rubrica** - Dit concept maakt criteria expliciet, waardoor leerlingen beter begrijpen wat"
+    }
+  ]
+}
