@@ -44,8 +44,25 @@
     "unsupported_ssl_addition_rate": 0.0,
     "interpretation": "Phase 2 compares the same backend in baseline and SSL-guided revision modes. The fixture backend is a CI smoke test; hf-transformers is the real local model mode. Blind review items are included so human judges can score quality without knowing which answer used SSL."
   },
+  "blind": {
+    "public_suite_version": "blind-0.1-public",
+    "labels_version": "blind-0.1-smoke-labels",
+    "scenario_count": 5,
+    "mean_baseline_gap_coverage": 0.0,
+    "mean_ssl_gap_coverage": 0.8,
+    "mean_coverage_delta": 0.8,
+    "total_unsupported_additions": 0,
+    "total_false_positive_count": 6,
+    "mean_net_benefit": 0.8
+  },
+  "retrieval": null,
+  "retrieval_model": null,
+  "ssot": null,
+  "vectorstore": null,
+  "turn_matrix": [],
+  "manifest": null,
   "semantic": {
-    "promoted_seed_count": 29,
+    "promoted_seed_mentions": 29,
     "by_domain": {
       "geschiedenis en economie": [
         "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
@@ -196,12 +213,15 @@
       "benefit_coverage_delta": 1.0,
       "model_benefit_coverage_delta": 0.9166666666666666,
       "model_unsupported_ssl_addition_rate": 0.0,
+      "blind_coverage_delta": 0.8,
+      "blind_false_positive_count": 6,
       "mean_answer_length_delta_words": 26.666666666666668
     },
     "supporting_observations": [
       "De positieve Gap-Test Suite wordt volledig geraakt.",
       "De false-positive controls blijven schoon op promoted false positives.",
       "De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.",
+      "De blinde smoke-test is aanwezig, maar vraagt nog controle op coverage en false positives.",
       "De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen."
     ],
     "claim_boundary": "Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig."

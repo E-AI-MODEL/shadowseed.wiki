@@ -13,6 +13,7 @@ De fixture-backend laat zien dat de meetketen werkt: baseline coverage stijgt na
 - De positieve Gap-Test Suite wordt volledig geraakt.
 - De false-positive controls blijven schoon op promoted false positives.
 - De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.
+- De blinde smoke-test is aanwezig, maar vraagt nog controle op coverage en false positives.
 - De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen.
 
 ### Grens van de claim
@@ -23,13 +24,15 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 
 | Suite | Belangrijkste uitkomst |
 |---|---:|
-| Gap-Test Suite mean score | 2.00 |
-| Gap-Test Suite promoted hits | 10 |
+| Gap Finder mean score | 2.00 |
+| Gap Finder promoted hits | 10 |
 | False-positive promoted rate | 0.00 |
-| Benefit coverage delta | 1.00 |
-| Model benefit backend | fixture |
-| Model benefit coverage delta | 0.92 |
-| Model benefit unsupported rate | 0.00 |
+| Antwoordwinst coverage delta | 1.00 |
+| Model smoke backend | fixture |
+| Model smoke coverage delta | 0.92 |
+| Model smoke unsupported rate | 0.00 |
+| Blinde smoke coverage delta | 0.80 |
+| Blinde smoke false positives | 6 |
 | Mean answer length delta | 26.67 |
 
 ## Grafieken
@@ -38,9 +41,21 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 
 ![False positives](false_positive.svg)
 
+## Herhalingstest
+
+| Rondes | Mean score | Promoted hits |
+|---:|---:|---:|
+| 1 | 2.00 | 0 |
+| 2 | 2.00 | 0 |
+| 3 | 2.00 | 10 |
+| 5 | 2.00 | 10 |
+| 8 | 2.00 | 10 |
+
 ## Semantische seed-samenvatting
 
-Aantal promoted seeds in geanalyseerde positieve outputs: **29**.
+Aantal promoted seed-vermeldingen in geanalyseerde positieve outputs: **29**.
+
+Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere suites terugkomen.
 
 ### Toptermen
 
@@ -101,10 +116,12 @@ Aantal promoted seeds in geanalyseerde positieve outputs: **29**.
 
 ## Interpretatie
 
-Deze analyse scheidt drie dingen:
+Deze analyse scheidt vijf dingen:
 
 1. of SSL de juiste gaps vindt;
 2. of SSL geen false positives promoot;
-3. of SSL-guided antwoorden meer gevalideerde gap coverage krijgen dan baseline-antwoorden.
+3. of SSL-guided antwoorden meer gevalideerde gap coverage krijgen dan baseline-antwoorden;
+4. of de blinde smoke-test labels gescheiden houdt van detectie;
+5. of herhaalde rondes het gedrag veranderen.
 
 Een positief resultaat betekent dus niet automatisch dat SSL algemeen werkt. Het betekent dat de gemeten suite beter scoort onder de vastgelegde voorwaarden.

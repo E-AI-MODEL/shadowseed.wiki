@@ -1,6 +1,6 @@
 # Latest Test Results
 
-Deze pagina wordt automatisch bijgewerkt na een geslaagde `tests` workflow-run op `main`.
+Deze pagina wordt automatisch bijgewerkt na een geslaagde standaardrun op `main`.
 
 Belangrijkste bestanden:
 
