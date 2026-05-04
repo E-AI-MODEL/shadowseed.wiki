@@ -5,7 +5,7 @@
 | Model | TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
 | Turns | 3 |
 | Max new tokens | 220 |
-| Commit | aa9018925c0e54bd5cfac4a3ea9b6b76debc6aef |
+| Commit | decf434f0ba79261e674f88575a18ab458d49521 |
 
 ## Pages
 

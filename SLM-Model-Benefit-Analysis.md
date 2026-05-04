@@ -4,15 +4,16 @@ Deze analyse is automatisch gemaakt uit benchmark-JSON artifacts.
 
 ## Conclusie
 
-**SSL verbetert in deze SLM-run de gemeten gap coverage zonder unsupported additions.**
+**Er is in deze run geen meetbare modelverbetering door SSL gevonden.**
 
-Binnen deze kleine suite presteert hetzelfde SLM beter met SSL-guided rewrite dan zonder SSL. De verbetering zit in extra dekking van gevalideerde gaps, niet in een ander model. Dit is positief bewijs voor deze run, maar nog geen algemene claim buiten de geteste scenario's.
+De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen aan de detector, de prompts, het gekozen model of de suitegrootte.
 
 ### Onderbouwing
 
 - De positieve Gap-Test Suite wordt volledig geraakt.
 - De false-positive controls blijven schoon op promoted false positives.
 - De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.
+- De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen.
 
 ### Grens van de claim
 
@@ -27,9 +28,9 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 | False-positive promoted rate | 0.00 |
 | Benefit coverage delta | 1.00 |
 | Model benefit backend | hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Model benefit coverage delta | 0.25 |
+| Model benefit coverage delta | 0.00 |
 | Model benefit unsupported rate | 0.00 |
-| Mean answer length delta | -4.00 |
+| Mean answer length delta | 18.00 |
 
 ## Grafieken
 
@@ -39,14 +40,14 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 
 ## Semantische seed-samenvatting
 
-Aantal promoted seeds in geanalyseerde positieve outputs: **27**.
+Aantal promoted seeds in geanalyseerde positieve outputs: **26**.
 
 ### Toptermen
 
 | Term | Aantal |
 |---|---:|
-| medische | 6 |
 | gezondheidsdata | 6 |
+| medische | 5 |
 | koloniaal | 3 |
 | kapitaal | 3 |
 | financieringsbron | 3 |
@@ -91,7 +92,6 @@ Aantal promoted seeds in geanalyseerde positieve outputs: **27**.
 - Authenticatiestrategie voor toegang tot gezondheidsdata.
 - Encryptie van medische data in rust en tijdens transport.
 - Rate-limiting op API's die gezondheidsdata verwerken.
-- AVG-compliance bij verwerking van medische hartslagdata.
 - Authenticatiestrategie voor toegang tot gezondheidsdata.
 - Encryptie van medische data in rust en tijdens transport.
 - Rate-limiting op API's die gezondheidsdata verwerken.

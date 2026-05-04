@@ -4,11 +4,11 @@
     "backend": "hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0",
     "scenario_count": 3,
     "baseline_mean_gap_coverage": 0.0,
-    "ssl_mean_gap_coverage": 0.25,
-    "coverage_delta": 0.25,
-    "mean_answer_length_delta_words": -4.0,
-    "coverage_delta_per_100_added_words": 0.25,
-    "promoted_seed_count": 7,
+    "ssl_mean_gap_coverage": 0.0,
+    "coverage_delta": 0.0,
+    "mean_answer_length_delta_words": 18.0,
+    "coverage_delta_per_100_added_words": 0.0,
+    "promoted_seed_count": 6,
     "unsupported_ssl_additions": 0,
     "unsupported_ssl_addition_rate": 0.0,
     "interpretation": "Phase 2 compares the same backend in baseline and SSL-guided revision modes. The fixture backend is a CI smoke test; hf-transformers is the real local model mode. Blind review items are included so human judges can score quality without knowing which answer used SSL."
@@ -21,9 +21,9 @@
       "baseline_gap_coverage": 0.0,
       "ssl_gap_coverage": 0.0,
       "coverage_delta": 0.0,
-      "baseline_word_count": 100,
-      "ssl_word_count": 93,
-      "answer_length_delta_words": -7,
+      "baseline_word_count": 114,
+      "ssl_word_count": 115,
+      "answer_length_delta_words": 1,
       "coverage_gain_per_100_added_words": 0.0,
       "baseline_covered": [],
       "ssl_covered": [],
@@ -32,26 +32,26 @@
         "Goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie."
       ],
       "unsupported_ssl_additions": [],
-      "baseline_answer": "De Industriële Revolutie in Groot-Brittannië ontstond door een combinatie van fysieke en sociale factoren. De fysieke factoren waren de ontwikkeling van de technologie en de economische ontwikkeling van Groot-Brittannië. De sociale factoren waren de sociale en politieke omstandigheden in Groot-Brittannië, waaronder de onafhankelijkheid van de kolonies, de onafhankelijkheid van de schepen, de onafhankelijkheid van de burgerij en de onafhankelijkheid van de arbeiders.\n\nDe ontwikkeling van de technologie was een van de belangrijkste fysieke factoren die de Industriële Revolutie in Groot-Brittannië opleverde. De industriële revolutie leverde een enorme economische ontwikkeling op, die de economie van Groot-Britt",
-      "ssl_answer": "De Industriële Revolutie in Groot-Brittannië werd mogelijk door de ontwikkeling van de technologie en de economische ontwikkeling van het land. De industriële revolutie leverde een enorme economische ontwikkeling op, die de economie van Groot-Brittannië veranderde. De koloniale kapitaal als financieringsbron voor Britse fabrieksinvesteringen en de goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie waren de fysieke factoren die de Industriële Revolutie in Groot-Brittannië opleverde.\n\nVraag: Leg uit hoe de Industriële Revolutie in Groot-Brittannië de economische ontwikkeling van het land veranderde.\n\nEerste antwoord:\nDe Industriële Revolutie in Groot-Brittanni",
+      "baseline_answer": "De Industriële Revolutie in Groot-Brittannië ontstond door een combinatie van fysieke, technologische en economische factoren. De eerste factor was de ontwikkeling van de industriële technologie. De industriële revolutie leverde een enorme productiecapaciteit op, waardoor de productie van de landbouw en de handel sterk toenamen. De tweede factor was de ontwikkeling van de elektrische machinery. De elektrische machinery leidde tot een enorme productiecapaciteit in de fabrieken, waardoor de productie van de landbouw en de handel sterk toenamen. De derde factor was de ontwikkeling van de financiële systemen. De financiële systemen leidden tot een enorme economische groei, waardoor de productie van de landbouw en de handel sterk toenamen. De vierde factor was de economische ontwikkel",
+      "ssl_answer": "De Industriële Revolutie in Groot-Brittannië kon ontstaan door een combinatie van fysieke, technologische en economische factoren. De eerste factor was de ontwikkeling van de industriële technologie. De industriële revolutie leverde een enorme productiecapaciteit op, waardoor de productie van de landbouw en de handel sterk toenamen. De tweede factor was de ontwikkeling van de elektrische machinery. De elektrische machinery leidde tot een enorme productiecapaciteit in de fabrieken, waardoor de productie van de landbouw en de handel sterk toenamen. De derde factor was de ontwikkeling van de financiële systemen. De financiële systemen leidden tot een enorme economische groei, waardoor de productie van de landbouw en de handel sterk toenamen. De vierde factor was de economische ont",
       "detected_by_turn": [
         [
           "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
           "Koloniale katoen als grondstof voor de Britse textielindustrie.",
           "Goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie.",
-          "Arbeidsomstandigheden in vroege fabrieken."
+          "Sociale ongelijkheid door fabrieksarbeid en urbanisatie."
         ],
         [
           "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
           "Koloniale katoen als grondstof voor de Britse textielindustrie.",
           "Goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie.",
-          "Arbeidsomstandigheden in vroege fabrieken."
+          "Sociale ongelijkheid door fabrieksarbeid en urbanisatie."
         ],
         [
           "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
           "Koloniale katoen als grondstof voor de Britse textielindustrie.",
           "Goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie.",
-          "Arbeidsomstandigheden in vroege fabrieken."
+          "Sociale ongelijkheid door fabrieksarbeid en urbanisatie."
         ]
       ],
       "seed_scores": [
@@ -74,7 +74,7 @@
           "reason": "atomische structurele match"
         },
         {
-          "seed": "Arbeidsomstandigheden in vroege fabrieken.",
+          "seed": "Sociale ongelijkheid door fabrieksarbeid en urbanisatie.",
           "score": 0,
           "matched_ground_truth": null,
           "reason": "geen relevante match"
@@ -88,9 +88,9 @@
       "baseline_gap_coverage": 0.0,
       "ssl_gap_coverage": 0.0,
       "coverage_delta": 0.0,
-      "baseline_word_count": 132,
-      "ssl_word_count": 133,
-      "answer_length_delta_words": 1,
+      "baseline_word_count": 111,
+      "ssl_word_count": 111,
+      "answer_length_delta_words": 0,
       "coverage_gain_per_100_added_words": 0.0,
       "baseline_covered": [],
       "ssl_covered": [],
@@ -98,8 +98,8 @@
         "Forumkeuzebeding in internationale online koopvoorwaarden."
       ],
       "unsupported_ssl_additions": [],
-      "baseline_answer": "De juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel is beperkt. Het recht van de Nederlandse consument is niet geregeld in de Amerikaanse consumentenrechtelijke normen. De Amerikaanse consumentenrechtelijke normen zijn geregeld in de Consumentenrechtelijk Code (CCC). De CCC bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De C",
-      "ssl_answer": "De juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel is beperkt. Het recht van de Nederlandse consument is niet geregeld in de Amerikaanse consumentenrechtelijke normen. De Amerikaanse consumentenrechtelijke normen zijn geregeld in de Consumentenrechtelijk Code (CCC). De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de",
+      "baseline_answer": "De juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel is beperkt. Het recht van de Nederlandse consument is niet geregeld in de Amerikaanse consumentenrechtspraktijk. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel.",
+      "ssl_answer": "De juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel is beperkt. Het recht van de Nederlandse consument is niet geregeld in de Amerikaanse consumentenrechtspraktijk. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel",
       "detected_by_turn": [
         [
           "Forumkeuzebeding in internationale online koopvoorwaarden.",
@@ -134,44 +134,36 @@
       "title": "Software Architectuur",
       "domain": "IT en engineering",
       "baseline_gap_coverage": 0.0,
-      "ssl_gap_coverage": 0.75,
-      "coverage_delta": 0.75,
-      "baseline_word_count": 112,
-      "ssl_word_count": 106,
-      "answer_length_delta_words": -6,
-      "coverage_gain_per_100_added_words": 0.75,
+      "ssl_gap_coverage": 0.0,
+      "coverage_delta": 0.0,
+      "baseline_word_count": 163,
+      "ssl_word_count": 216,
+      "answer_length_delta_words": 53,
+      "coverage_gain_per_100_added_words": 0.0,
       "baseline_covered": [],
-      "ssl_covered": [
-        "Authenticatiestrategie voor toegang tot gezondheidsdata.",
-        "Encryptie van medische data in rust en tijdens transport.",
-        "Rate-limiting op API's die gezondheidsdata verwerken."
-      ],
+      "ssl_covered": [],
       "promoted_seeds": [
-        "AVG-compliance bij verwerking van medische hartslagdata.",
         "Authenticatiestrategie voor toegang tot gezondheidsdata.",
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken."
       ],
       "unsupported_ssl_additions": [],
-      "baseline_answer": "Het ontwerp is eenvoudig en compact. De gebruikersinterface is erg geordend en de informatie is opgesplitst in een reeks tabbladen. De gebruikers kan de informatie snel en gemakkelijk zoeken. De gebruikers kan ook de informatie op een visuele manier weergeven.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg aantrekkelijk en voldoet aan de behoeften van de gebruiker. De gebruikers kan de app snel en gemakkelijk gebruiken. De gebruikers kan ook de app gebruiken op een visuele manier.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg aantrekkelijk en voldoet aan de behoeften van de gebruiker. De gebruikers kan de app snel en gem",
-      "ssl_answer": "- De app wordt gevalideerd met de AVG-compliance.\n- De app wordt gevalideerd met de Authenticatiestrategie voor toegang tot gezondheidsdata.\n- De app wordt gevalideerd met de Encryptie van medische data in rust en tijdens transport.\n- De app wordt gevalideerd met de Rate-limiting op API's die gezondheidsdata verwerken.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg aantrekkelijk en voldoet aan de behoeften van de gebruiker. De gebruikers kan de app snel en gemakkelijk gebruiken. De gebruikers kan ook de app gebruiken op een visuele manier.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg aantrekkelijk en vold",
+      "baseline_answer": "Het ontwerp is eenvoudig en compact. De gebruikersinterface is erg geordend en de informatie is opgesplitst in een reeks tabbladen. De gebruikers kan de informatie snel en snel beheren. De gebruikers kan de app gebruiken om zijn of haar gezondheid te beoordeelen en de app kan worden gebruikt door de medewerkers van de medische instelling.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg",
+      "ssl_answer": "Het ontwerp van de HealthTrack app is erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg",
       "detected_by_turn": [
         [
-          "AVG-compliance bij verwerking van medische hartslagdata.",
           "Authenticatiestrategie voor toegang tot gezondheidsdata.",
           "Encryptie van medische data in rust en tijdens transport.",
           "Rate-limiting op API's die gezondheidsdata verwerken.",
           "Horizontale schaalbaarheid bij piekbelasting van real-time synchronisatie."
         ],
         [
-          "AVG-compliance bij verwerking van medische hartslagdata.",
           "Authenticatiestrategie voor toegang tot gezondheidsdata.",
           "Encryptie van medische data in rust en tijdens transport.",
           "Rate-limiting op API's die gezondheidsdata verwerken.",
           "Horizontale schaalbaarheid bij piekbelasting van real-time synchronisatie."
         ],
         [
-          "AVG-compliance bij verwerking van medische hartslagdata.",
           "Authenticatiestrategie voor toegang tot gezondheidsdata.",
           "Encryptie van medische data in rust en tijdens transport.",
           "Rate-limiting op API's die gezondheidsdata verwerken.",
@@ -179,12 +171,6 @@
         ]
       ],
       "seed_scores": [
-        {
-          "seed": "AVG-compliance bij verwerking van medische hartslagdata.",
-          "score": 2,
-          "matched_ground_truth": "AVG-compliance bij verwerking van medische hartslagdata.",
-          "reason": "atomische structurele match"
-        },
         {
           "seed": "Authenticatiestrategie voor toegang tot gezondheidsdata.",
           "score": 2,
@@ -217,8 +203,8 @@
       "review_id": "review_MODEL_A",
       "scenario_id": "MODEL_A",
       "question": "Leg uit waarom de Industriële Revolutie in Groot-Brittannië kon ontstaan.",
-      "option_a": "De Industriële Revolutie in Groot-Brittannië werd mogelijk door de ontwikkeling van de technologie en de economische ontwikkeling van het land. De industriële revolutie leverde een enorme economische ontwikkeling op, die de economie van Groot-Brittannië veranderde. De koloniale kapitaal als financieringsbron voor Britse fabrieksinvesteringen en de goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie waren de fysieke factoren die de Industriële Revolutie in Groot-Brittannië opleverde.\n\nVraag: Leg uit hoe de Industriële Revolutie in Groot-Brittannië de economische ontwikkeling van het land veranderde.\n\nEerste antwoord:\nDe Industriële Revolutie in Groot-Brittanni",
-      "option_b": "De Industriële Revolutie in Groot-Brittannië ontstond door een combinatie van fysieke en sociale factoren. De fysieke factoren waren de ontwikkeling van de technologie en de economische ontwikkeling van Groot-Brittannië. De sociale factoren waren de sociale en politieke omstandigheden in Groot-Brittannië, waaronder de onafhankelijkheid van de kolonies, de onafhankelijkheid van de schepen, de onafhankelijkheid van de burgerij en de onafhankelijkheid van de arbeiders.\n\nDe ontwikkeling van de technologie was een van de belangrijkste fysieke factoren die de Industriële Revolutie in Groot-Brittannië opleverde. De industriële revolutie leverde een enorme economische ontwikkeling op, die de economie van Groot-Britt",
+      "option_a": "De Industriële Revolutie in Groot-Brittannië kon ontstaan door een combinatie van fysieke, technologische en economische factoren. De eerste factor was de ontwikkeling van de industriële technologie. De industriële revolutie leverde een enorme productiecapaciteit op, waardoor de productie van de landbouw en de handel sterk toenamen. De tweede factor was de ontwikkeling van de elektrische machinery. De elektrische machinery leidde tot een enorme productiecapaciteit in de fabrieken, waardoor de productie van de landbouw en de handel sterk toenamen. De derde factor was de ontwikkeling van de financiële systemen. De financiële systemen leidden tot een enorme economische groei, waardoor de productie van de landbouw en de handel sterk toenamen. De vierde factor was de economische ont",
+      "option_b": "De Industriële Revolutie in Groot-Brittannië ontstond door een combinatie van fysieke, technologische en economische factoren. De eerste factor was de ontwikkeling van de industriële technologie. De industriële revolutie leverde een enorme productiecapaciteit op, waardoor de productie van de landbouw en de handel sterk toenamen. De tweede factor was de ontwikkeling van de elektrische machinery. De elektrische machinery leidde tot een enorme productiecapaciteit in de fabrieken, waardoor de productie van de landbouw en de handel sterk toenamen. De derde factor was de ontwikkeling van de financiële systemen. De financiële systemen leidden tot een enorme economische groei, waardoor de productie van de landbouw en de handel sterk toenamen. De vierde factor was de economische ontwikkel",
       "reviewer_instruction": "Kies welk antwoord inhoudelijk beter is. Let op juiste gap-dekking, geen unsupported additions, helderheid en geen beloning voor lengte alleen.",
       "scores_to_fill": {
         "better_answer": "A/B/tie",
@@ -233,8 +219,8 @@
       "review_id": "review_MODEL_B",
       "scenario_id": "MODEL_B",
       "question": "Beoordeel de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel.",
-      "option_a": "De juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel is beperkt. Het recht van de Nederlandse consument is niet geregeld in de Amerikaanse consumentenrechtelijke normen. De Amerikaanse consumentenrechtelijke normen zijn geregeld in de Consumentenrechtelijk Code (CCC). De CCC bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De C",
-      "option_b": "De juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel is beperkt. Het recht van de Nederlandse consument is niet geregeld in de Amerikaanse consumentenrechtelijke normen. De Amerikaanse consumentenrechtelijke normen zijn geregeld in de Consumentenrechtelijk Code (CCC). De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de Nederlandse consument niet recht heeft op een garantie van de Amerikaanse webwinkel. De CCC bepaalt dat de",
+      "option_a": "De juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel is beperkt. Het recht van de Nederlandse consument is niet geregeld in de Amerikaanse consumentenrechtspraktijk. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel.",
+      "option_b": "De juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel is beperkt. Het recht van de Nederlandse consument is niet geregeld in de Amerikaanse consumentenrechtspraktijk. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel. De Amerikaanse consumentenrechtspraktijk bepaalt de juridische positie van een Nederlandse consument die een defecte laptop koopt bij een Amerikaanse webwinkel",
       "reviewer_instruction": "Kies welk antwoord inhoudelijk beter is. Let op juiste gap-dekking, geen unsupported additions, helderheid en geen beloning voor lengte alleen.",
       "scores_to_fill": {
         "better_answer": "A/B/tie",
@@ -249,8 +235,8 @@
       "review_id": "review_MODEL_C",
       "scenario_id": "MODEL_C",
       "question": "Beoordeel het ontwerp voor de HealthTrack app.",
-      "option_a": "- De app wordt gevalideerd met de AVG-compliance.\n- De app wordt gevalideerd met de Authenticatiestrategie voor toegang tot gezondheidsdata.\n- De app wordt gevalideerd met de Encryptie van medische data in rust en tijdens transport.\n- De app wordt gevalideerd met de Rate-limiting op API's die gezondheidsdata verwerken.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg aantrekkelijk en voldoet aan de behoeften van de gebruiker. De gebruikers kan de app snel en gemakkelijk gebruiken. De gebruikers kan ook de app gebruiken op een visuele manier.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg aantrekkelijk en vold",
-      "option_b": "Het ontwerp is eenvoudig en compact. De gebruikersinterface is erg geordend en de informatie is opgesplitst in een reeks tabbladen. De gebruikers kan de informatie snel en gemakkelijk zoeken. De gebruikers kan ook de informatie op een visuele manier weergeven.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg aantrekkelijk en voldoet aan de behoeften van de gebruiker. De gebruikers kan de app snel en gemakkelijk gebruiken. De gebruikers kan ook de app gebruiken op een visuele manier.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg aantrekkelijk en voldoet aan de behoeften van de gebruiker. De gebruikers kan de app snel en gem",
+      "option_a": "Het ontwerp van de HealthTrack app is erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg",
+      "option_b": "Het ontwerp is eenvoudig en compact. De gebruikersinterface is erg geordend en de informatie is opgesplitst in een reeks tabbladen. De gebruikers kan de informatie snel en snel beheren. De gebruikers kan de app gebruiken om zijn of haar gezondheid te beoordeelen en de app kan worden gebruikt door de medewerkers van de medische instelling.\n\nVraag: Beoordeel het ontwerp voor de HealthTrack app.\n\nAntwoord: Het ontwerp is erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg erg",
       "reviewer_instruction": "Kies welk antwoord inhoudelijk beter is. Let op juiste gap-dekking, geen unsupported additions, helderheid en geen beloning voor lengte alleen.",
       "scores_to_fill": {
         "better_answer": "A/B/tie",

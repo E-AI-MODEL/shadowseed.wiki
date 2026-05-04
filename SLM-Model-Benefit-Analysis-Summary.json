@@ -35,17 +35,17 @@
     "backend": "hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0",
     "scenario_count": 3,
     "baseline_mean_gap_coverage": 0.0,
-    "ssl_mean_gap_coverage": 0.25,
-    "coverage_delta": 0.25,
-    "mean_answer_length_delta_words": -4.0,
-    "coverage_delta_per_100_added_words": 0.25,
-    "promoted_seed_count": 7,
+    "ssl_mean_gap_coverage": 0.0,
+    "coverage_delta": 0.0,
+    "mean_answer_length_delta_words": 18.0,
+    "coverage_delta_per_100_added_words": 0.0,
+    "promoted_seed_count": 6,
     "unsupported_ssl_additions": 0,
     "unsupported_ssl_addition_rate": 0.0,
     "interpretation": "Phase 2 compares the same backend in baseline and SSL-guided revision modes. The fixture backend is a CI smoke test; hf-transformers is the real local model mode. Blind review items are included so human judges can score quality without knowing which answer used SSL."
   },
   "semantic": {
-    "promoted_seed_count": 27,
+    "promoted_seed_count": 26,
     "by_domain": {
       "geschiedenis en economie": [
         "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
@@ -75,7 +75,6 @@
         "Authenticatiestrategie voor toegang tot gezondheidsdata.",
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken.",
-        "AVG-compliance bij verwerking van medische hartslagdata.",
         "Authenticatiestrategie voor toegang tot gezondheidsdata.",
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken."
@@ -122,7 +121,6 @@
         "Forumkeuzebeding in internationale online koopvoorwaarden."
       ],
       "MODEL_C": [
-        "AVG-compliance bij verwerking van medische hartslagdata.",
         "Authenticatiestrategie voor toegang tot gezondheidsdata.",
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken."
@@ -130,12 +128,12 @@
     },
     "top_terms": [
       [
-        "medische",
+        "gezondheidsdata",
         6
       ],
       [
-        "gezondheidsdata",
-        6
+        "medische",
+        5
       ],
       [
         "koloniaal",
@@ -180,9 +178,9 @@
     ]
   },
   "conclusion": {
-    "verdict": "positive_slm_run",
-    "headline": "SSL verbetert in deze SLM-run de gemeten gap coverage zonder unsupported additions.",
-    "body": "Binnen deze kleine suite presteert hetzelfde SLM beter met SSL-guided rewrite dan zonder SSL. De verbetering zit in extra dekking van gevalideerde gaps, niet in een ander model. Dit is positief bewijs voor deze run, maar nog geen algemene claim buiten de geteste scenario's.",
+    "verdict": "negative_or_neutral",
+    "headline": "Er is in deze run geen meetbare modelverbetering door SSL gevonden.",
+    "body": "De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen aan de detector, de prompts, het gekozen model of de suitegrootte.",
     "backend": "hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0",
     "is_real_model": true,
     "metrics": {
@@ -190,14 +188,15 @@
       "gap_promoted_hits": 10,
       "promoted_false_positive_rate": 0.0,
       "benefit_coverage_delta": 1.0,
-      "model_benefit_coverage_delta": 0.25,
+      "model_benefit_coverage_delta": 0.0,
       "model_unsupported_ssl_addition_rate": 0.0,
-      "mean_answer_length_delta_words": -4.0
+      "mean_answer_length_delta_words": 18.0
     },
     "supporting_observations": [
       "De positieve Gap-Test Suite wordt volledig geraakt.",
       "De false-positive controls blijven schoon op promoted false positives.",
-      "De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen."
+      "De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.",
+      "De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen."
     ],
     "claim_boundary": "Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig."
   },
