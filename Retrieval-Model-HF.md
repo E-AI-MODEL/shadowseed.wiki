@@ -12,10 +12,10 @@ Deze pagina gebruikt een echte `hf-transformers` modelrun. De baseline krijgt de
 |---|---|
 | SLM keuze | TinyLlama 1.1B Chat |
 | Hugging Face model | TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Vector backend | memory |
+| Vector backend | faiss |
 | Max new tokens | 220 |
 | Top-k | 3 |
-| Commit | 47f4856404fde9ff0c9ed686b21f4a42642e9092 |
+| Commit | 9ba68fc0b341c009cffe98eb23798a6c39c83429 |
 
 ## Kerncijfers
 
@@ -24,7 +24,7 @@ Deze pagina gebruikt een echte `hf-transformers` modelrun. De baseline krijgt de
 | Baseline mean gap coverage | 0.000 |
 | Retrieval mean gap coverage | 0.100 |
 | Coverage delta | 0.100 |
-| Mean answer length delta words | -20.800 |
+| Mean answer length delta words | -31.400 |
 | Coverage delta per 100 added words | 0.100 |
 
 ## Scenarioresultaten
@@ -34,8 +34,8 @@ Deze pagina gebruikt een echte `hf-transformers` modelrun. De baseline krijgt de
 | rob_001 | legal | 0.000 | 0.000 | 0.000 |
 | rob_002 | history | 0.000 | 0.000 | 0.000 |
 | rob_003 | software | 0.000 | 0.000 | 0.000 |
-| rob_004 | education | 0.000 | 0.250 | 0.250 |
-| rob_005 | biology | 0.000 | 0.250 | 0.250 |
+| rob_004 | education | 0.000 | 0.500 | 0.500 |
+| rob_005 | biology | 0.000 | 0.000 | 0.000 |
 
 ## Grens van de claim
 
