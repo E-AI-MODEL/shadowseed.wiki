@@ -20,7 +20,7 @@
         "doc_id": "legal_protocol_001",
         "source": "test_fixture_upload",
         "trust_level": "user_verified",
-        "created_at": "2026-05-06T06:12:49.093532"
+        "created_at": "2026-05-07T06:18:07.094411"
       }
     ],
     "chunk_ids": [
@@ -35,13 +35,13 @@
     "text": "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
     "embedding": [
       0.0,
+      0.8164965809277261,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
-      0.5,
       0.0,
       0.0,
       0.0,
@@ -53,6 +53,7 @@
       0.0,
       0.0,
       0.0,
+      0.4082482904638631,
       0.0,
       0.0,
       0.0,
@@ -74,7 +75,6 @@
       0.0,
       0.0,
       0.0,
-      0.5,
       0.0,
       0.0,
       0.0,
@@ -107,14 +107,14 @@
       0.0,
       0.0,
       0.0,
+      0.4082482904638631,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
-      0.5,
       0.0,
-      0.5,
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -172,13 +172,13 @@
     "occurrence_count": 3,
     "evidence_count": 0,
     "status": "ACTIVE",
-    "created_at": "2026-05-06T06:12:49.082516",
-    "updated_at": "2026-05-06T06:12:49.090962"
+    "created_at": "2026-05-07T06:18:07.084266",
+    "updated_at": "2026-05-07T06:18:07.091942"
   },
   "retrieved_context": [
     {
       "chunk_id": "legal_protocol_001::chunk_002",
-      "similarity": 0.45972492159813966,
+      "similarity": 0.5419174554413729,
       "metadata": {
         "doc_id": "legal_protocol_001",
         "chunk_index": 2,
@@ -186,7 +186,7 @@
         "source": "test_fixture_upload",
         "trust_level": "user_verified",
         "status": "verified",
-        "created_at": "2026-05-06T06:12:49.093532",
+        "created_at": "2026-05-07T06:18:07.094411",
         "verified_at": null
       }
     },
@@ -200,13 +200,13 @@
         "source": "test_fixture_upload",
         "trust_level": "user_verified",
         "status": "verified",
-        "created_at": "2026-05-06T06:12:49.093532",
+        "created_at": "2026-05-07T06:18:07.094411",
         "verified_at": null
       }
     },
     {
       "chunk_id": "legal_protocol_001::chunk_001",
-      "similarity": 0.39008192335696873,
+      "similarity": 0.42637628283553225,
       "metadata": {
         "doc_id": "legal_protocol_001",
         "chunk_index": 1,
@@ -214,7 +214,7 @@
         "source": "test_fixture_upload",
         "trust_level": "user_verified",
         "status": "verified",
-        "created_at": "2026-05-06T06:12:49.093532",
+        "created_at": "2026-05-07T06:18:07.094411",
         "verified_at": null
       }
     }
@@ -226,28 +226,28 @@
       "applied_evidence": [
         {
           "chunk_id": "legal_protocol_001::chunk_002",
-          "similarity": 0.5238590249409515,
+          "similarity": 0.5178784450573449,
           "gate_result": null,
           "doc_id": "legal_protocol_001",
           "source": "test_fixture_upload"
         },
         {
-          "chunk_id": "legal_protocol_001::chunk_003",
-          "similarity": 0.4444444444444444,
+          "chunk_id": "legal_protocol_001::chunk_001",
+          "similarity": 0.4361302185868887,
           "gate_result": true,
           "doc_id": "legal_protocol_001",
           "source": "test_fixture_upload"
         },
         {
-          "chunk_id": "legal_protocol_001::chunk_001",
-          "similarity": 0.41277120345183194,
+          "chunk_id": "legal_protocol_001::chunk_003",
+          "similarity": 0.4188257830995175,
           "gate_result": true,
           "doc_id": "legal_protocol_001",
           "source": "test_fixture_upload"
         },
         {
           "chunk_id": "legal_protocol_001::chunk_004",
-          "similarity": 0.3588345788114385,
+          "similarity": 0.3333333068423822,
           "gate_result": true,
           "doc_id": "legal_protocol_001",
           "source": "test_fixture_upload"
@@ -258,13 +258,13 @@
         "text": "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
         "embedding": [
           0.0,
+          0.8164965809277261,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          0.5,
           0.0,
           0.0,
           0.0,
@@ -276,6 +276,7 @@
           0.0,
           0.0,
           0.0,
+          0.4082482904638631,
           0.0,
           0.0,
           0.0,
@@ -297,7 +298,6 @@
           0.0,
           0.0,
           0.0,
-          0.5,
           0.0,
           0.0,
           0.0,
@@ -330,14 +330,14 @@
           0.0,
           0.0,
           0.0,
+          0.4082482904638631,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          0.5,
           0.0,
-          0.5,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -395,8 +395,8 @@
         "occurrence_count": 3,
         "evidence_count": 4,
         "status": "PROMOTED",
-        "created_at": "2026-05-06T06:12:49.082516",
-        "updated_at": "2026-05-06T06:12:49.118734"
+        "created_at": "2026-05-07T06:18:07.084266",
+        "updated_at": "2026-05-07T06:18:07.117432"
       }
     }
   ],
@@ -405,13 +405,13 @@
     "text": "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
     "embedding": [
       0.0,
+      0.8164965809277261,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
-      0.5,
       0.0,
       0.0,
       0.0,
@@ -423,6 +423,7 @@
       0.0,
       0.0,
       0.0,
+      0.4082482904638631,
       0.0,
       0.0,
       0.0,
@@ -444,7 +445,6 @@
       0.0,
       0.0,
       0.0,
-      0.5,
       0.0,
       0.0,
       0.0,
@@ -477,14 +477,14 @@
       0.0,
       0.0,
       0.0,
+      0.4082482904638631,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
-      0.5,
       0.0,
-      0.5,
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -542,23 +542,38 @@
     "occurrence_count": 3,
     "evidence_count": 4,
     "status": "PROMOTED",
-    "created_at": "2026-05-06T06:12:49.082516",
-    "updated_at": "2026-05-06T06:12:49.118734"
+    "created_at": "2026-05-07T06:18:07.084266",
+    "updated_at": "2026-05-07T06:18:07.117432"
   },
   "ssl_state": {
+    "config": {
+      "trace_start": 2.0,
+      "half_life_turns": 3.0,
+      "dedup_threshold": 0.85,
+      "promotion_threshold": 0.5,
+      "dormant_threshold": 0.05,
+      "validation_increment": 0.2,
+      "contradiction_penalty": 0.3,
+      "max_trace": 3.0,
+      "reactivation_increment": 2.0,
+      "min_occurrences_for_gate": 3,
+      "min_evidence_for_gate": 2,
+      "min_trace_for_gate": 0.5,
+      "max_seed_words": 18
+    },
     "seeds": [
       {
         "id": "ss_001",
         "text": "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
         "embedding": [
           0.0,
+          0.8164965809277261,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          0.5,
           0.0,
           0.0,
           0.0,
@@ -570,6 +585,7 @@
           0.0,
           0.0,
           0.0,
+          0.4082482904638631,
           0.0,
           0.0,
           0.0,
@@ -591,7 +607,6 @@
           0.0,
           0.0,
           0.0,
-          0.5,
           0.0,
           0.0,
           0.0,
@@ -624,14 +639,14 @@
           0.0,
           0.0,
           0.0,
+          0.4082482904638631,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          0.5,
           0.0,
-          0.5,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -689,11 +704,151 @@
         "occurrence_count": 3,
         "evidence_count": 4,
         "status": "PROMOTED",
-        "created_at": "2026-05-06T06:12:49.082516",
-        "updated_at": "2026-05-06T06:12:49.118734"
+        "created_at": "2026-05-07T06:18:07.084266",
+        "updated_at": "2026-05-07T06:18:07.117432"
       }
     ],
     "constellations": [],
+    "validation_log": [
+      {
+        "seed_id": "ss_001",
+        "status_before": "ACTIVE",
+        "status_after": "ACTIVE",
+        "weight_before": 0.0,
+        "weight_after": 0.0,
+        "occurrence_count": 3,
+        "evidence_count": 1,
+        "internal_recognition_passed": true,
+        "external_evidence_passed": false,
+        "contradiction_free": true,
+        "external_evidence_applied": true,
+        "contradiction_applied": false,
+        "promoted": false,
+        "verdict": "blocked",
+        "created_at": "2026-05-07T06:18:07.109894"
+      },
+      {
+        "seed_id": "ss_001",
+        "status_before": "ACTIVE",
+        "status_after": "ACTIVE",
+        "weight_before": 0.0,
+        "weight_after": 0.2,
+        "occurrence_count": 3,
+        "evidence_count": 2,
+        "internal_recognition_passed": true,
+        "external_evidence_passed": true,
+        "contradiction_free": true,
+        "external_evidence_applied": true,
+        "contradiction_applied": false,
+        "promoted": false,
+        "verdict": "validated",
+        "created_at": "2026-05-07T06:18:07.112410"
+      },
+      {
+        "seed_id": "ss_001",
+        "status_before": "ACTIVE",
+        "status_after": "ACTIVE",
+        "weight_before": 0.2,
+        "weight_after": 0.4,
+        "occurrence_count": 3,
+        "evidence_count": 3,
+        "internal_recognition_passed": true,
+        "external_evidence_passed": true,
+        "contradiction_free": true,
+        "external_evidence_applied": true,
+        "contradiction_applied": false,
+        "promoted": false,
+        "verdict": "validated",
+        "created_at": "2026-05-07T06:18:07.114978"
+      },
+      {
+        "seed_id": "ss_001",
+        "status_before": "ACTIVE",
+        "status_after": "PROMOTED",
+        "weight_before": 0.4,
+        "weight_after": 0.6000000000000001,
+        "occurrence_count": 3,
+        "evidence_count": 4,
+        "internal_recognition_passed": true,
+        "external_evidence_passed": true,
+        "contradiction_free": true,
+        "external_evidence_applied": true,
+        "contradiction_applied": false,
+        "promoted": true,
+        "verdict": "promoted",
+        "created_at": "2026-05-07T06:18:07.117446"
+      }
+    ],
+    "event_log": [
+      {
+        "event_type": "created",
+        "seed_id": "ss_001",
+        "detail": {
+          "text": "Toepasselijk recht bij een grensoverschrijdend consumentencontract."
+        },
+        "created_at": "2026-05-07T06:18:07.084281"
+      },
+      {
+        "event_type": "deduplicated",
+        "seed_id": "ss_001",
+        "detail": {
+          "similarity": 1.0000000000000002,
+          "occurrence_count": 2,
+          "trace": 2.5
+        },
+        "created_at": "2026-05-07T06:18:07.089338"
+      },
+      {
+        "event_type": "deduplicated",
+        "seed_id": "ss_001",
+        "detail": {
+          "similarity": 1.0000000000000002,
+          "occurrence_count": 3,
+          "trace": 3.0
+        },
+        "created_at": "2026-05-07T06:18:07.091951"
+      },
+      {
+        "event_type": "validation_blocked",
+        "seed_id": "ss_001",
+        "detail": {
+          "internal_recognition_passed": true,
+          "external_evidence_passed": false,
+          "contradiction_free": true
+        },
+        "created_at": "2026-05-07T06:18:07.109879"
+      },
+      {
+        "event_type": "validated",
+        "seed_id": "ss_001",
+        "detail": {
+          "promoted": false,
+          "weight_after": 0.2,
+          "evidence_count": 2
+        },
+        "created_at": "2026-05-07T06:18:07.112404"
+      },
+      {
+        "event_type": "validated",
+        "seed_id": "ss_001",
+        "detail": {
+          "promoted": false,
+          "weight_after": 0.4,
+          "evidence_count": 3
+        },
+        "created_at": "2026-05-07T06:18:07.114973"
+      },
+      {
+        "event_type": "validated",
+        "seed_id": "ss_001",
+        "detail": {
+          "promoted": true,
+          "weight_after": 0.6000000000000001,
+          "evidence_count": 4
+        },
+        "created_at": "2026-05-07T06:18:07.117441"
+      }
+    ],
     "vector_constellation": {
       "ids": [
         "ss_001"

@@ -13,8 +13,8 @@ trusted document → SSOT-vectorstore → seed validation → Validation Gate �
 
 | Backend | Passed | Vector passed | Uncertain matches | Promoted weight | Contradicted weight | SSOT passed | SSOT chunks | SSOT hits | Validations | SSOT status | SSOT weight | Evidence |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|
-| memory | False | False | 0 | 0.4 | 0.4 | True | 4 | 3 | 1 | PROMOTED | 0.6000000000000001 | 4 |
-| faiss | False | False | 0 | 0.4 | 0.4 | True | 4 | 3 | 1 | PROMOTED | 0.6000000000000001 | 4 |
+| memory | False | False | 0 | 0.4 | 0.10000000000000003 | False | 4 | 3 | 1 | ACTIVE | 0.4 | 3 |
+| faiss | False | False | 0 | 0.4 | 0.4 | False | 4 | 3 | 1 | ACTIVE | 0.4 | 3 |
 | chroma | False | False | 1 | 0.4 | 0.10000000000000003 | True | 4 | 3 | 1 | PROMOTED | 0.6000000000000001 | 4 |
 
 ## Conclusie
@@ -36,4 +36,4 @@ Deze vergelijking gebruikt smoke-fixtures. Ze test backend-compatibiliteit en li
 
 ## Commit
 
-`04007aedee49f86ea1bad08377cc843b03bfdbfc`
+`517597fd00b6b145af9aaedd0918b618cebb1d57`

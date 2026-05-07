@@ -100,3 +100,5 @@ Voor zulke claims zijn grotere suites, menselijke review en aparte evaluatielage
 > Een seed bevat precies één gap.
 
 SSL is geen prompttruc en geen modeltraining. Het is een laag die gevalideerde afwezigheden gebruikt als toetsbare navigatiesignalen.
+
+- [Backend Comparison](Backend-Comparison)
