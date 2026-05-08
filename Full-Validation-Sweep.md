@@ -34,14 +34,14 @@
 | Backend | Vector smoke | SSOT smoke | hit@k | avg rank | baseline coverage | retrieval coverage | delta |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | memory | False | False | 1 | 1.062 | 0.000 | 0.317 | 0.317 |
-| faiss | False | False | 1 | 1.188 | 0.000 | 0.317 | 0.317 |
-| chroma | False | True | 1 | 1.125 | 0.000 | 0.317 | 0.317 |
+| faiss | False | True | 1 | 1.062 | 0.000 | 0.317 | 0.317 |
+| chroma | False | True | 1 | 1.062 | 0.000 | 0.317 | 0.317 |
 
 ## Interpretatie
 
 De hoogste retrieval→model coverage-delta in deze sweep komt van `memory` met delta `0.317`.
 
-Artifacts blijven beschikbaar als zip. De belangrijkste JSON-resultaten uit de core-suite worden ook naar `results/latest/` in de repo geschreven, zodat je ze direct kunt openen en diffen.
+Artifacts blijven beschikbaar als zip. Gebruik de `full-sweep-core` en backend-artifacts voor detailanalyse; de standaard publish-route blijft de enige bron voor `results/latest` op Wiki en Pages.
 
 ## Waar kijk je bij fouten?
 
@@ -55,4 +55,4 @@ Deze tabel is een compacte run-samenvatting. Gebruik de raw JSON en de losse Wik
 
 ## Commit
 
-`c5c24da832e67cb73779bdaeaefb24f076284845`
+`dd7cb7be81bf7043a315638124f89d2473afabde`
