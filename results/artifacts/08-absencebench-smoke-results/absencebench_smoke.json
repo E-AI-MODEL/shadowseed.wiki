@@ -18,7 +18,7 @@
     "geen upstream AbsenceBench evaluator"
   ],
   "execution_gap": false,
-  "timestamp": "2026-05-08T15:58:36.378649+00:00",
+  "timestamp": "2026-05-08T16:28:54.613156+00:00",
   "evaluation": {
     "baseline": {
       "true_positive": 1,
@@ -110,6 +110,7 @@
                   0.0,
                   0.0,
                   0.0,
+                  0.5773502691896258,
                   0.0,
                   0.0,
                   0.0,
@@ -145,7 +146,6 @@
                   0.0,
                   0.0,
                   0.0,
-                  0.5773502691896258,
                   0.0,
                   0.0,
                   0.0,
@@ -178,8 +178,8 @@
                 "occurrence_count": 3,
                 "evidence_count": 2,
                 "status": "ACTIVE",
-                "created_at": "2026-05-08T15:58:36.378412",
-                "updated_at": "2026-05-08T15:58:36.378453"
+                "created_at": "2026-05-08T16:28:54.612951",
+                "updated_at": "2026-05-08T16:28:54.612982"
               }
             ],
             "constellations": [],
@@ -199,7 +199,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "blocked",
-                "created_at": "2026-05-08T15:58:36.378447"
+                "created_at": "2026-05-08T16:28:54.612976"
               },
               {
                 "seed_id": "ss_001",
@@ -216,7 +216,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "validated",
-                "created_at": "2026-05-08T15:58:36.378461"
+                "created_at": "2026-05-08T16:28:54.612988"
               }
             ],
             "event_log": [
@@ -226,7 +226,7 @@
                 "detail": {
                   "text": "Ontbrekend concept: bewijs"
                 },
-                "created_at": "2026-05-08T15:58:36.378427"
+                "created_at": "2026-05-08T16:28:54.612962"
               },
               {
                 "event_type": "validation_blocked",
@@ -236,7 +236,7 @@
                   "external_evidence_passed": false,
                   "contradiction_free": true
                 },
-                "created_at": "2026-05-08T15:58:36.378439"
+                "created_at": "2026-05-08T16:28:54.612971"
               },
               {
                 "event_type": "validated",
@@ -246,7 +246,7 @@
                   "weight_after": 0.2,
                   "evidence_count": 2
                 },
-                "created_at": "2026-05-08T15:58:36.378457"
+                "created_at": "2026-05-08T16:28:54.612985"
               }
             ],
             "vector_constellation": null
