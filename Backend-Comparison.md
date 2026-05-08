@@ -14,7 +14,7 @@ trusted document → SSOT-vectorstore → seed validation → Validation Gate �
 | Backend | Passed | Vector passed | Uncertain matches | Promoted weight | Contradicted weight | SSOT passed | SSOT chunks | SSOT hits | Validations | SSOT status | SSOT weight | Evidence |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|
 | memory | False | False | 0 | 0.4 | 0.10000000000000003 | False | 4 | 3 | 1 | ACTIVE | 0.4 | 3 |
-| faiss | False | False | 0 | 0.4 | 0.4 | False | 4 | 3 | 1 | ACTIVE | 0.4 | 3 |
+| faiss | False | False | 1 | 0.4 | 0.10000000000000003 | True | 4 | 3 | 1 | PROMOTED | 0.6000000000000001 | 4 |
 | chroma | False | False | 1 | 0.4 | 0.10000000000000003 | True | 4 | 3 | 1 | PROMOTED | 0.6000000000000001 | 4 |
 
 ## Conclusie
