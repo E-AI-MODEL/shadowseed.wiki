@@ -152,7 +152,7 @@
   ],
   "manifest": {
     "source_workflow": "Checks en benchmark-resultaten",
-    "source_run_id": "25567523795",
+    "source_run_id": "25567550398",
     "repository": "E-AI-MODEL/shadowseed",
     "published_via": [
       "analysis-job"
@@ -190,7 +190,7 @@
         "artifact": "06-blind-benchmark-results",
         "source_path": "06-blind-benchmark-results/blind_benchmark.json",
         "results_path": "results/blind_benchmark.json",
-        "bytes": 61125,
+        "bytes": 61145,
         "original_artifact_path": "artifacts/06-blind-benchmark-results/blind_benchmark.json"
       },
       {
@@ -204,14 +204,14 @@
         "artifact": "09-repeat-test-turns-1",
         "source_path": "09-repeat-test-turns-1/ssl45_gap_suite_turns_1.json",
         "results_path": "results/ssl45_gap_suite_turns_1.json",
-        "bytes": 69539,
+        "bytes": 69517,
         "original_artifact_path": "artifacts/09-repeat-test-turns-1/ssl45_gap_suite_turns_1.json"
       },
       {
         "artifact": "09-repeat-test-turns-2",
         "source_path": "09-repeat-test-turns-2/ssl45_gap_suite_turns_2.json",
         "results_path": "results/ssl45_gap_suite_turns_2.json",
-        "bytes": 73591,
+        "bytes": 73580,
         "original_artifact_path": "artifacts/09-repeat-test-turns-2/ssl45_gap_suite_turns_2.json"
       },
       {
@@ -225,14 +225,14 @@
         "artifact": "09-repeat-test-turns-5",
         "source_path": "09-repeat-test-turns-5/ssl45_gap_suite_turns_5.json",
         "results_path": "results/ssl45_gap_suite_turns_5.json",
-        "bytes": 112833,
+        "bytes": 112683,
         "original_artifact_path": "artifacts/09-repeat-test-turns-5/ssl45_gap_suite_turns_5.json"
       },
       {
         "artifact": "09-repeat-test-turns-8",
         "source_path": "09-repeat-test-turns-8/ssl45_gap_suite_turns_8.json",
         "results_path": "results/ssl45_gap_suite_turns_8.json",
-        "bytes": 124254,
+        "bytes": 124337,
         "original_artifact_path": "artifacts/09-repeat-test-turns-8/ssl45_gap_suite_turns_8.json"
       }
     ]
