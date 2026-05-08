@@ -1,6 +1,6 @@
 {
   "source_workflow": "Checks en benchmark-resultaten",
-  "source_run_id": "25567550398",
+  "source_run_id": "25573497485",
   "repository": "E-AI-MODEL/shadowseed",
   "published_via": [
     "analysis-job"
@@ -10,7 +10,7 @@
       "artifact": "02-gap-finder-results",
       "source_path": "02-gap-finder-results/ssl45_gap_suite.json",
       "results_path": "results/ssl45_gap_suite.json",
-      "bytes": 104969,
+      "bytes": 104917,
       "original_artifact_path": "artifacts/02-gap-finder-results/ssl45_gap_suite.json"
     },
     {
@@ -38,7 +38,7 @@
       "artifact": "06-blind-benchmark-results",
       "source_path": "06-blind-benchmark-results/blind_benchmark.json",
       "results_path": "results/blind_benchmark.json",
-      "bytes": 61145,
+      "bytes": 61195,
       "original_artifact_path": "artifacts/06-blind-benchmark-results/blind_benchmark.json"
     },
     {
@@ -52,35 +52,35 @@
       "artifact": "09-repeat-test-turns-1",
       "source_path": "09-repeat-test-turns-1/ssl45_gap_suite_turns_1.json",
       "results_path": "results/ssl45_gap_suite_turns_1.json",
-      "bytes": 69517,
+      "bytes": 69539,
       "original_artifact_path": "artifacts/09-repeat-test-turns-1/ssl45_gap_suite_turns_1.json"
     },
     {
       "artifact": "09-repeat-test-turns-2",
       "source_path": "09-repeat-test-turns-2/ssl45_gap_suite_turns_2.json",
       "results_path": "results/ssl45_gap_suite_turns_2.json",
-      "bytes": 73580,
+      "bytes": 73741,
       "original_artifact_path": "artifacts/09-repeat-test-turns-2/ssl45_gap_suite_turns_2.json"
     },
     {
       "artifact": "09-repeat-test-turns-3",
       "source_path": "09-repeat-test-turns-3/ssl45_gap_suite_turns_3.json",
       "results_path": "results/ssl45_gap_suite_turns_3.json",
-      "bytes": 104969,
+      "bytes": 104999,
       "original_artifact_path": "artifacts/09-repeat-test-turns-3/ssl45_gap_suite_turns_3.json"
     },
     {
       "artifact": "09-repeat-test-turns-5",
       "source_path": "09-repeat-test-turns-5/ssl45_gap_suite_turns_5.json",
       "results_path": "results/ssl45_gap_suite_turns_5.json",
-      "bytes": 112683,
+      "bytes": 112743,
       "original_artifact_path": "artifacts/09-repeat-test-turns-5/ssl45_gap_suite_turns_5.json"
     },
     {
       "artifact": "09-repeat-test-turns-8",
       "source_path": "09-repeat-test-turns-8/ssl45_gap_suite_turns_8.json",
       "results_path": "results/ssl45_gap_suite_turns_8.json",
-      "bytes": 124337,
+      "bytes": 124412,
       "original_artifact_path": "artifacts/09-repeat-test-turns-8/ssl45_gap_suite_turns_8.json"
     }
   ]
