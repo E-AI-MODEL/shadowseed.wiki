@@ -2,6 +2,8 @@
 
 Deze analyse is automatisch gemaakt uit benchmark-JSON artifacts.
 
+Publicatiemodus: **workflow snapshot**.
+
 ## Conclusie
 
 **Er is in deze run geen meetbare modelverbetering door SSL gevonden.**
@@ -17,19 +19,21 @@ De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen a
 
 ### Grens van de claim
 
-Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig.
+Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig.
 
 ## Samenvatting
 
 | Suite | Belangrijkste uitkomst |
 |---|---:|
-| Gap-Test Suite mean score | 2.00 |
-| Gap-Test Suite promoted hits | 10 |
+| Gap Finder mean score | 2.00 |
+| Gap Finder promoted hits | 10 |
 | False-positive promoted rate | 0.00 |
-| Benefit coverage delta | 1.00 |
-| Model benefit backend | hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Model benefit coverage delta | 0.00 |
-| Model benefit unsupported rate | 0.00 |
+| Antwoordwinst coverage delta | 1.00 |
+| Model smoke backend | hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
+| Model smoke coverage delta | 0.00 |
+| Model smoke unsupported rate | 0.00 |
+| Blinde smoke coverage delta | n/a |
+| Blinde smoke false positives | n/a |
 | Mean answer length delta | 18.00 |
 
 ## Grafieken
@@ -38,9 +42,15 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 
 ![False positives](false_positive.svg)
 
+## Herhalingstest
+
+Geen turn-matrix artifact gevonden.
+
 ## Semantische seed-samenvatting
 
-Aantal promoted seeds in geanalyseerde positieve outputs: **26**.
+Aantal promoted seed-vermeldingen in geanalyseerde positieve outputs: **26**.
+
+Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere suites terugkomen.
 
 ### Toptermen
 
@@ -98,10 +108,12 @@ Aantal promoted seeds in geanalyseerde positieve outputs: **26**.
 
 ## Interpretatie
 
-Deze analyse scheidt drie dingen:
+Deze analyse scheidt vijf dingen:
 
 1. of SSL de juiste gaps vindt;
 2. of SSL geen false positives promoot;
-3. of SSL-guided antwoorden meer gevalideerde gap coverage krijgen dan baseline-antwoorden.
+3. of SSL-guided antwoorden meer gevalideerde gap coverage krijgen dan baseline-antwoorden;
+4. of de blinde smoke-test labels gescheiden houdt van detectie;
+5. of herhaalde rondes het gedrag veranderen.
 
 Een positief resultaat betekent dus niet automatisch dat SSL algemeen werkt. Het betekent dat de gemeten suite beter scoort onder de vastgelegde voorwaarden.

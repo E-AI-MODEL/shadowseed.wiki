@@ -102,3 +102,5 @@ Voor zulke claims zijn grotere suites, menselijke review en aparte evaluatielage
 SSL is geen prompttruc en geen modeltraining. Het is een laag die gevalideerde afwezigheden gebruikt als toetsbare navigatiesignalen.
 
 - [Backend Comparison](Backend-Comparison)
+
+- [SLM Model Benefit](SLM-Model-Benefit)

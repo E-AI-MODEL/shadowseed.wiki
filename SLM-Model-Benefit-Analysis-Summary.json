@@ -18,6 +18,14 @@
     "promoted_false_positives": 0,
     "candidate_false_positive_rate": 0.0,
     "promoted_false_positive_rate": 0.0,
+    "adversarial_candidate_count": 9,
+    "baseline_trace_only_promotions": 0,
+    "baseline_trace_without_contradiction_promotions": 0,
+    "gate_promoted_false_positives": 0,
+    "gate_blocked_false_positives": 9,
+    "gate_block_rate_on_adversarial_candidates": 1.0,
+    "gate_vs_trace_only_delta": 0,
+    "gate_vs_trace_without_contradiction_delta": 0,
     "passed": true
   },
   "benefit": {
@@ -44,8 +52,16 @@
     "unsupported_ssl_addition_rate": 0.0,
     "interpretation": "Phase 2 compares the same backend in baseline and SSL-guided revision modes. The fixture backend is a CI smoke test; hf-transformers is the real local model mode. Blind review items are included so human judges can score quality without knowing which answer used SSL."
   },
+  "blind": null,
+  "retrieval": null,
+  "retrieval_model": null,
+  "ssot": null,
+  "vectorstore": null,
+  "turn_matrix": [],
+  "manifest": null,
+  "publish_mode": "workflow snapshot",
   "semantic": {
-    "promoted_seed_count": 26,
+    "promoted_seed_mentions": 26,
     "by_domain": {
       "geschiedenis en economie": [
         "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
@@ -190,6 +206,8 @@
       "benefit_coverage_delta": 1.0,
       "model_benefit_coverage_delta": 0.0,
       "model_unsupported_ssl_addition_rate": 0.0,
+      "blind_coverage_delta": 0.0,
+      "blind_false_positive_count": 0,
       "mean_answer_length_delta_words": 18.0
     },
     "supporting_observations": [
@@ -198,7 +216,7 @@
       "De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.",
       "De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen."
     ],
-    "claim_boundary": "Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig."
+    "claim_boundary": "Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig."
   },
   "charts": [
     "coverage.svg",
