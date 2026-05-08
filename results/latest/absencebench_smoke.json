@@ -18,7 +18,7 @@
     "geen upstream AbsenceBench evaluator"
   ],
   "execution_gap": false,
-  "timestamp": "2026-05-08T16:30:00.982364+00:00",
+  "timestamp": "2026-05-08T16:30:15.452580+00:00",
   "evaluation": {
     "baseline": {
       "true_positive": 1,
@@ -121,43 +121,43 @@
                   0.0,
                   0.0,
                   0.0,
+                  0.5773502691896258,
+                  0.5773502691896258,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
                   0.0,
                   0.0,
                   0.0,
                   0.5773502691896258,
                   0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.5773502691896258,
-                  0.5773502691896258,
                   0.0,
                   0.0,
                   0.0,
@@ -178,8 +178,8 @@
                 "occurrence_count": 3,
                 "evidence_count": 2,
                 "status": "ACTIVE",
-                "created_at": "2026-05-08T16:30:00.982114",
-                "updated_at": "2026-05-08T16:30:00.982156"
+                "created_at": "2026-05-08T16:30:15.452393",
+                "updated_at": "2026-05-08T16:30:15.452421"
               }
             ],
             "constellations": [],
@@ -199,7 +199,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "blocked",
-                "created_at": "2026-05-08T16:30:00.982150"
+                "created_at": "2026-05-08T16:30:15.452416"
               },
               {
                 "seed_id": "ss_001",
@@ -216,7 +216,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "validated",
-                "created_at": "2026-05-08T16:30:00.982163"
+                "created_at": "2026-05-08T16:30:15.452427"
               }
             ],
             "event_log": [
@@ -226,7 +226,7 @@
                 "detail": {
                   "text": "Ontbrekend concept: bewijs"
                 },
-                "created_at": "2026-05-08T16:30:00.982130"
+                "created_at": "2026-05-08T16:30:15.452403"
               },
               {
                 "event_type": "validation_blocked",
@@ -236,7 +236,7 @@
                   "external_evidence_passed": false,
                   "contradiction_free": true
                 },
-                "created_at": "2026-05-08T16:30:00.982141"
+                "created_at": "2026-05-08T16:30:15.452411"
               },
               {
                 "event_type": "validated",
@@ -246,7 +246,7 @@
                   "weight_after": 0.2,
                   "evidence_count": 2
                 },
-                "created_at": "2026-05-08T16:30:00.982160"
+                "created_at": "2026-05-08T16:30:15.452424"
               }
             ],
             "vector_constellation": null
