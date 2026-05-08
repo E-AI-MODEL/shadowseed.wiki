@@ -1,6 +1,6 @@
 {
   "source_workflow": "Checks en benchmark-resultaten",
-  "source_run_id": "25580511002",
+  "source_run_id": "25580514424",
   "repository": "E-AI-MODEL/shadowseed",
   "published_via": [
     "analysis-job"
@@ -10,7 +10,7 @@
       "artifact": "02-gap-finder-results",
       "source_path": "02-gap-finder-results/ssl45_gap_suite.json",
       "results_path": "results/ssl45_gap_suite.json",
-      "bytes": 104939,
+      "bytes": 104969,
       "original_artifact_path": "artifacts/02-gap-finder-results/ssl45_gap_suite.json"
     },
     {
@@ -38,7 +38,7 @@
       "artifact": "06-blind-benchmark-results",
       "source_path": "06-blind-benchmark-results/blind_benchmark.json",
       "results_path": "results/blind_benchmark.json",
-      "bytes": 61110,
+      "bytes": 61180,
       "original_artifact_path": "artifacts/06-blind-benchmark-results/blind_benchmark.json"
     },
     {
@@ -52,14 +52,14 @@
       "artifact": "09-repeat-test-turns-1",
       "source_path": "09-repeat-test-turns-1/ssl45_gap_suite_turns_1.json",
       "results_path": "results/ssl45_gap_suite_turns_1.json",
-      "bytes": 69539,
+      "bytes": 69513,
       "original_artifact_path": "artifacts/09-repeat-test-turns-1/ssl45_gap_suite_turns_1.json"
     },
     {
       "artifact": "09-repeat-test-turns-2",
       "source_path": "09-repeat-test-turns-2/ssl45_gap_suite_turns_2.json",
       "results_path": "results/ssl45_gap_suite_turns_2.json",
-      "bytes": 73606,
+      "bytes": 73666,
       "original_artifact_path": "artifacts/09-repeat-test-turns-2/ssl45_gap_suite_turns_2.json"
     },
     {
@@ -80,7 +80,7 @@
       "artifact": "09-repeat-test-turns-8",
       "source_path": "09-repeat-test-turns-8/ssl45_gap_suite_turns_8.json",
       "results_path": "results/ssl45_gap_suite_turns_8.json",
-      "bytes": 124329,
+      "bytes": 124127,
       "original_artifact_path": "artifacts/09-repeat-test-turns-8/ssl45_gap_suite_turns_8.json"
     }
   ]
