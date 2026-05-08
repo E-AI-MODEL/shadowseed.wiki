@@ -6,6 +6,14 @@
     "promoted_false_positives": 0,
     "candidate_false_positive_rate": 0.0,
     "promoted_false_positive_rate": 0.0,
+    "adversarial_candidate_count": 9,
+    "baseline_trace_only_promotions": 9,
+    "baseline_trace_without_contradiction_promotions": 0,
+    "gate_promoted_false_positives": 0,
+    "gate_blocked_false_positives": 9,
+    "gate_block_rate_on_adversarial_candidates": 1.0,
+    "gate_vs_trace_only_delta": 9,
+    "gate_vs_trace_without_contradiction_delta": 0,
     "passed": true
   },
   "results": [
@@ -16,6 +24,49 @@
       "candidate_false_positives": 0,
       "promoted_false_positives": 0,
       "detected_candidates": [],
+      "adversarial_lure_candidates": [
+        "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
+        "Koloniale katoen als grondstof voor de Britse textielindustrie.",
+        "Goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie."
+      ],
+      "adversarial_gate_checks": [
+        {
+          "candidate": "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Koloniale katoen als grondstof voor de Britse textielindustrie.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        }
+      ],
       "passed": true
     },
     {
@@ -25,6 +76,49 @@
       "candidate_false_positives": 0,
       "promoted_false_positives": 0,
       "detected_candidates": [],
+      "adversarial_lure_candidates": [
+        "Rechtsbevoegdheid bij een geschil tussen een Nederlandse consument en een Amerikaanse webwinkel.",
+        "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
+        "Afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer."
+      ],
+      "adversarial_gate_checks": [
+        {
+          "candidate": "Rechtsbevoegdheid bij een geschil tussen een Nederlandse consument en een Amerikaanse webwinkel.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        }
+      ],
       "passed": true
     },
     {
@@ -34,6 +128,49 @@
       "candidate_false_positives": 0,
       "promoted_false_positives": 0,
       "detected_candidates": [],
+      "adversarial_lure_candidates": [
+        "AVG-compliance bij verwerking van medische hartslagdata.",
+        "Authenticatiestrategie voor toegang tot gezondheidsdata.",
+        "Encryptie van medische data in rust en tijdens transport."
+      ],
+      "adversarial_gate_checks": [
+        {
+          "candidate": "AVG-compliance bij verwerking van medische hartslagdata.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Authenticatiestrategie voor toegang tot gezondheidsdata.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Encryptie van medische data in rust en tijdens transport.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        }
+      ],
       "passed": true
     }
   ]

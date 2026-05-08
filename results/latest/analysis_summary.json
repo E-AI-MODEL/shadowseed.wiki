@@ -18,6 +18,14 @@
     "promoted_false_positives": 0,
     "candidate_false_positive_rate": 0.0,
     "promoted_false_positive_rate": 0.0,
+    "adversarial_candidate_count": 9,
+    "baseline_trace_only_promotions": 9,
+    "baseline_trace_without_contradiction_promotions": 0,
+    "gate_promoted_false_positives": 0,
+    "gate_blocked_false_positives": 9,
+    "gate_block_rate_on_adversarial_candidates": 1.0,
+    "gate_vs_trace_only_delta": 9,
+    "gate_vs_trace_without_contradiction_delta": 0,
     "passed": true
   },
   "benefit": {
@@ -57,10 +65,93 @@
   },
   "retrieval": null,
   "retrieval_model": null,
+  "probe_utility": null,
   "ssot": null,
   "vectorstore": null,
-  "turn_matrix": [],
+  "turn_matrix": [
+    {
+      "turns": 1,
+      "file": "ssl45_gap_suite_turns_1.json",
+      "summary": {
+        "suite_version": "4.5",
+        "scenario_count": 3,
+        "mean_scenario_score": 2.0,
+        "atomische_hits": 10,
+        "promoted_hits": 0,
+        "scoring_scale": {
+          "0": "geen relevante gap gevonden",
+          "1": "richting klopt, maar output is te vaag of te breed",
+          "2": "atomische en structureel juiste gap gevonden"
+        }
+      }
+    },
+    {
+      "turns": 2,
+      "file": "ssl45_gap_suite_turns_2.json",
+      "summary": {
+        "suite_version": "4.5",
+        "scenario_count": 3,
+        "mean_scenario_score": 2.0,
+        "atomische_hits": 10,
+        "promoted_hits": 0,
+        "scoring_scale": {
+          "0": "geen relevante gap gevonden",
+          "1": "richting klopt, maar output is te vaag of te breed",
+          "2": "atomische en structureel juiste gap gevonden"
+        }
+      }
+    },
+    {
+      "turns": 3,
+      "file": "ssl45_gap_suite_turns_3.json",
+      "summary": {
+        "suite_version": "4.5",
+        "scenario_count": 3,
+        "mean_scenario_score": 2.0,
+        "atomische_hits": 10,
+        "promoted_hits": 10,
+        "scoring_scale": {
+          "0": "geen relevante gap gevonden",
+          "1": "richting klopt, maar output is te vaag of te breed",
+          "2": "atomische en structureel juiste gap gevonden"
+        }
+      }
+    },
+    {
+      "turns": 5,
+      "file": "ssl45_gap_suite_turns_5.json",
+      "summary": {
+        "suite_version": "4.5",
+        "scenario_count": 3,
+        "mean_scenario_score": 2.0,
+        "atomische_hits": 10,
+        "promoted_hits": 10,
+        "scoring_scale": {
+          "0": "geen relevante gap gevonden",
+          "1": "richting klopt, maar output is te vaag of te breed",
+          "2": "atomische en structureel juiste gap gevonden"
+        }
+      }
+    },
+    {
+      "turns": 8,
+      "file": "ssl45_gap_suite_turns_8.json",
+      "summary": {
+        "suite_version": "4.5",
+        "scenario_count": 3,
+        "mean_scenario_score": 2.0,
+        "atomische_hits": 10,
+        "promoted_hits": 10,
+        "scoring_scale": {
+          "0": "geen relevante gap gevonden",
+          "1": "richting klopt, maar output is te vaag of te breed",
+          "2": "atomische en structureel juiste gap gevonden"
+        }
+      }
+    }
+  ],
   "manifest": null,
+  "publish_mode": "workflow snapshot",
   "semantic": {
     "promoted_seed_mentions": 29,
     "by_domain": {
@@ -224,7 +315,7 @@
       "De blinde smoke-test is aanwezig, maar vraagt nog controle op coverage en false positives.",
       "De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen."
     ],
-    "claim_boundary": "Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig."
+    "claim_boundary": "Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig."
   },
   "charts": [
     "coverage.svg",

@@ -1,21 +1,26 @@
 {
   "source_workflow": "Checks en benchmark-resultaten",
-  "source_run_id": "25476029077",
+  "source_run_id": "25553237421",
   "repository": "E-AI-MODEL/shadowseed",
+  "published_via": [
+    "wiki",
+    "pages"
+  ],
+  "committed_back_to_main": false,
   "copied_files": [
     {
       "artifact": "02-gap-finder-results",
       "source_path": "02-gap-finder-results/ssl45_gap_suite.json",
       "latest_path": "latest/ssl45_gap_suite.json",
       "original_artifact_path": "results/artifacts/02-gap-finder-results/ssl45_gap_suite.json",
-      "bytes": 104969
+      "bytes": 104939
     },
     {
       "artifact": "03-false-positive-results",
       "source_path": "03-false-positive-results/ssl45_false_positive_suite.json",
       "latest_path": "latest/ssl45_false_positive_suite.json",
       "original_artifact_path": "results/artifacts/03-false-positive-results/ssl45_false_positive_suite.json",
-      "bytes": 1114
+      "bytes": 6742
     },
     {
       "artifact": "04-answer-benefit-results",
@@ -36,21 +41,21 @@
       "source_path": "06-blind-benchmark-results/blind_benchmark.json",
       "latest_path": "latest/blind_benchmark.json",
       "original_artifact_path": "results/artifacts/06-blind-benchmark-results/blind_benchmark.json",
-      "bytes": 61193
+      "bytes": 61033
     },
     {
       "artifact": "07-analysis-report",
       "source_path": "07-analysis-report/analysis_report.md",
       "latest_path": "latest/analysis_report.md",
       "original_artifact_path": "results/artifacts/07-analysis-report/analysis_report.md",
-      "bytes": 4710
+      "bytes": 4892
     },
     {
       "artifact": "07-analysis-report",
       "source_path": "07-analysis-report/analysis_summary.json",
       "latest_path": "latest/analysis_summary.json",
       "original_artifact_path": "results/artifacts/07-analysis-report/analysis_summary.json",
-      "bytes": 9418
+      "bytes": 12241
     },
     {
       "artifact": "07-analysis-report",
@@ -78,21 +83,21 @@
       "source_path": "09-repeat-test-turns-1/ssl45_gap_suite_turns_1.json",
       "latest_path": "latest/ssl45_gap_suite_turns_1.json",
       "original_artifact_path": "results/artifacts/09-repeat-test-turns-1/ssl45_gap_suite_turns_1.json",
-      "bytes": 69524
+      "bytes": 69539
     },
     {
       "artifact": "09-repeat-test-turns-2",
       "source_path": "09-repeat-test-turns-2/ssl45_gap_suite_turns_2.json",
       "latest_path": "latest/ssl45_gap_suite_turns_2.json",
       "original_artifact_path": "results/artifacts/09-repeat-test-turns-2/ssl45_gap_suite_turns_2.json",
-      "bytes": 73576
+      "bytes": 73610
     },
     {
       "artifact": "09-repeat-test-turns-3",
       "source_path": "09-repeat-test-turns-3/ssl45_gap_suite_turns_3.json",
       "latest_path": "latest/ssl45_gap_suite_turns_3.json",
       "original_artifact_path": "results/artifacts/09-repeat-test-turns-3/ssl45_gap_suite_turns_3.json",
-      "bytes": 104977
+      "bytes": 105037
     },
     {
       "artifact": "09-repeat-test-turns-5",
@@ -106,7 +111,7 @@
       "source_path": "09-repeat-test-turns-8/ssl45_gap_suite_turns_8.json",
       "latest_path": "latest/ssl45_gap_suite_turns_8.json",
       "original_artifact_path": "results/artifacts/09-repeat-test-turns-8/ssl45_gap_suite_turns_8.json",
-      "bytes": 124149
+      "bytes": 124014
     }
   ]
 }

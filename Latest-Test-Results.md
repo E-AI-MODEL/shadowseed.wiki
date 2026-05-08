@@ -11,3 +11,5 @@ Belangrijkste bestanden:
 - `results/artifacts/`
 
 `results/latest/manifest.json` laat zien uit welk artifact elk gepubliceerd bestand komt. De `results/artifacts/` map bewaart de originele artifactstructuur.
+
+Deze publicatie werkt via Wiki en Pages. De workflow commit geen resultatensnapshot terug naar `main`.

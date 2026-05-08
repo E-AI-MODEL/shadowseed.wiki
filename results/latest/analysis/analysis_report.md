@@ -2,6 +2,8 @@
 
 Deze analyse is automatisch gemaakt uit benchmark-JSON artifacts.
 
+Publicatiemodus: **wiki/pages snapshot without main write-back**.
+
 ## Conclusie
 
 **De fixture-run bevestigt dat de model-benefit harness werkt.**
@@ -18,7 +20,7 @@ De fixture-backend laat zien dat de meetketen werkt: baseline coverage stijgt na
 
 ### Grens van de claim
 
-Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig.
+Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig.
 
 ## Samenvatting
 

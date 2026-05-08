@@ -2,6 +2,8 @@
 
 Deze analyse is automatisch gemaakt uit benchmark-JSON artifacts.
 
+Publicatiemodus: **workflow snapshot**.
+
 ## Conclusie
 
 **De fixture-run bevestigt dat de model-benefit harness werkt.**
@@ -18,7 +20,7 @@ De fixture-backend laat zien dat de meetketen werkt: baseline coverage stijgt na
 
 ### Grens van de claim
 
-Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig.
+Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig.
 
 ## Samenvatting
 
@@ -43,7 +45,13 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 
 ## Herhalingstest
 
-Geen turn-matrix artifact gevonden.
+| Rondes | Mean score | Promoted hits |
+|---:|---:|---:|
+| 1 | 2.00 | 0 |
+| 2 | 2.00 | 0 |
+| 3 | 2.00 | 10 |
+| 5 | 2.00 | 10 |
+| 8 | 2.00 | 10 |
 
 ## Semantische seed-samenvatting
 
