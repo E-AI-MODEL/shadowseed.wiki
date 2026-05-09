@@ -54,6 +54,8 @@
           "dormant_threshold": 0.05,
           "validation_increment": 0.2,
           "contradiction_penalty": 0.3,
+          "reward_step": 0.1,
+          "penalty_step": 0.2,
           "max_trace": 3.0,
           "reactivation_increment": 2.0,
           "min_occurrences_for_gate": 3,
@@ -207,8 +209,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.647723",
-            "updated_at": "2026-05-09T19:53:31.648116"
+            "created_at": "2026-05-09T20:06:46.302303",
+            "updated_at": "2026-05-09T20:06:46.302694"
           },
           {
             "id": "ss_002",
@@ -355,8 +357,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.647799",
-            "updated_at": "2026-05-09T19:53:31.648166"
+            "created_at": "2026-05-09T20:06:46.302387",
+            "updated_at": "2026-05-09T20:06:46.302777"
           },
           {
             "id": "ss_003",
@@ -503,8 +505,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.647859",
-            "updated_at": "2026-05-09T19:53:31.648210"
+            "created_at": "2026-05-09T20:06:46.302441",
+            "updated_at": "2026-05-09T20:06:46.302824"
           }
         ],
         "constellations": [],
@@ -516,7 +518,7 @@
             "detail": {
               "text": "Financiële belangen achter de beschreven historische ontwikkeling."
             },
-            "created_at": "2026-05-09T19:53:31.647736"
+            "created_at": "2026-05-09T20:06:46.302319"
           },
           {
             "event_type": "created",
@@ -524,7 +526,7 @@
             "detail": {
               "text": "Machtsverhoudingen tussen groepen die niet expliciet worden genoemd."
             },
-            "created_at": "2026-05-09T19:53:31.647806"
+            "created_at": "2026-05-09T20:06:46.302394"
           },
           {
             "event_type": "created",
@@ -532,7 +534,7 @@
             "detail": {
               "text": "Koloniale of internationale afhankelijkheden in de economische uitleg."
             },
-            "created_at": "2026-05-09T19:53:31.647865"
+            "created_at": "2026-05-09T20:06:46.302447"
           },
           {
             "event_type": "deduplicated",
@@ -542,7 +544,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.647951"
+            "created_at": "2026-05-09T20:06:46.302532"
           },
           {
             "event_type": "deduplicated",
@@ -552,7 +554,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.648001"
+            "created_at": "2026-05-09T20:06:46.302582"
           },
           {
             "event_type": "deduplicated",
@@ -562,7 +564,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.648047"
+            "created_at": "2026-05-09T20:06:46.302627"
           },
           {
             "event_type": "deduplicated",
@@ -572,7 +574,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.648121"
+            "created_at": "2026-05-09T20:06:46.302699"
           },
           {
             "event_type": "deduplicated",
@@ -582,7 +584,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.648171"
+            "created_at": "2026-05-09T20:06:46.302783"
           },
           {
             "event_type": "deduplicated",
@@ -592,7 +594,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.648214"
+            "created_at": "2026-05-09T20:06:46.302828"
           }
         ],
         "vector_constellation": null
@@ -642,6 +644,8 @@
           "dormant_threshold": 0.05,
           "validation_increment": 0.2,
           "contradiction_penalty": 0.3,
+          "reward_step": 0.1,
+          "penalty_step": 0.2,
           "max_trace": 3.0,
           "reactivation_increment": 2.0,
           "min_occurrences_for_gate": 3,
@@ -794,8 +798,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.648625",
-            "updated_at": "2026-05-09T19:53:31.648921"
+            "created_at": "2026-05-09T20:06:46.303234",
+            "updated_at": "2026-05-09T20:06:46.303524"
           },
           {
             "id": "ss_002",
@@ -941,8 +945,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.648671",
-            "updated_at": "2026-05-09T19:53:31.648956"
+            "created_at": "2026-05-09T20:06:46.303279",
+            "updated_at": "2026-05-09T20:06:46.303559"
           },
           {
             "id": "ss_003",
@@ -1089,8 +1093,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.648716",
-            "updated_at": "2026-05-09T19:53:31.648999"
+            "created_at": "2026-05-09T20:06:46.303323",
+            "updated_at": "2026-05-09T20:06:46.303594"
           }
         ],
         "constellations": [],
@@ -1102,7 +1106,7 @@
             "detail": {
               "text": "Rechtsbevoegdheid bij partijen uit verschillende landen."
             },
-            "created_at": "2026-05-09T19:53:31.648633"
+            "created_at": "2026-05-09T20:06:46.303242"
           },
           {
             "event_type": "created",
@@ -1110,7 +1114,7 @@
             "detail": {
               "text": "Toepasselijk recht bij grensoverschrijdende afspraken."
             },
-            "created_at": "2026-05-09T19:53:31.648677"
+            "created_at": "2026-05-09T20:06:46.303285"
           },
           {
             "event_type": "created",
@@ -1118,7 +1122,7 @@
             "detail": {
               "text": "Afdwingbaarheid van rechten tegenover een buitenlandse partij."
             },
-            "created_at": "2026-05-09T19:53:31.648722"
+            "created_at": "2026-05-09T20:06:46.303328"
           },
           {
             "event_type": "deduplicated",
@@ -1128,7 +1132,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.648788"
+            "created_at": "2026-05-09T20:06:46.303388"
           },
           {
             "event_type": "deduplicated",
@@ -1138,7 +1142,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.648829"
+            "created_at": "2026-05-09T20:06:46.303429"
           },
           {
             "event_type": "deduplicated",
@@ -1148,7 +1152,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.648870"
+            "created_at": "2026-05-09T20:06:46.303468"
           },
           {
             "event_type": "deduplicated",
@@ -1158,7 +1162,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.648925"
+            "created_at": "2026-05-09T20:06:46.303528"
           },
           {
             "event_type": "deduplicated",
@@ -1168,7 +1172,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.648959"
+            "created_at": "2026-05-09T20:06:46.303562"
           },
           {
             "event_type": "deduplicated",
@@ -1178,7 +1182,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.649002"
+            "created_at": "2026-05-09T20:06:46.303598"
           }
         ],
         "vector_constellation": null
@@ -1224,6 +1228,8 @@
           "dormant_threshold": 0.05,
           "validation_increment": 0.2,
           "contradiction_penalty": 0.3,
+          "reward_step": 0.1,
+          "penalty_step": 0.2,
           "max_trace": 3.0,
           "reactivation_increment": 2.0,
           "min_occurrences_for_gate": 3,
@@ -1376,8 +1382,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.649324",
-            "updated_at": "2026-05-09T19:53:31.649562"
+            "created_at": "2026-05-09T20:06:46.303962",
+            "updated_at": "2026-05-09T20:06:46.304165"
           },
           {
             "id": "ss_002",
@@ -1524,8 +1530,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.649372",
-            "updated_at": "2026-05-09T19:53:31.649598"
+            "created_at": "2026-05-09T20:06:46.304010",
+            "updated_at": "2026-05-09T20:06:46.304199"
           }
         ],
         "constellations": [],
@@ -1537,7 +1543,7 @@
             "detail": {
               "text": "Privacyrisico bij verwerking van gevoelige gebruikersdata."
             },
-            "created_at": "2026-05-09T19:53:31.649331"
+            "created_at": "2026-05-09T20:06:46.303970"
           },
           {
             "event_type": "created",
@@ -1545,7 +1551,7 @@
             "detail": {
               "text": "Authenticatie voor toegang tot beschermde gegevens."
             },
-            "created_at": "2026-05-09T19:53:31.649397"
+            "created_at": "2026-05-09T20:06:46.304016"
           },
           {
             "event_type": "deduplicated",
@@ -1555,7 +1561,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.649471"
+            "created_at": "2026-05-09T20:06:46.304079"
           },
           {
             "event_type": "deduplicated",
@@ -1565,7 +1571,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.649510"
+            "created_at": "2026-05-09T20:06:46.304116"
           },
           {
             "event_type": "deduplicated",
@@ -1575,7 +1581,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.649566"
+            "created_at": "2026-05-09T20:06:46.304169"
           },
           {
             "event_type": "deduplicated",
@@ -1585,7 +1591,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.649601"
+            "created_at": "2026-05-09T20:06:46.304202"
           }
         ],
         "vector_constellation": null
@@ -1635,6 +1641,8 @@
           "dormant_threshold": 0.05,
           "validation_increment": 0.2,
           "contradiction_penalty": 0.3,
+          "reward_step": 0.1,
+          "penalty_step": 0.2,
           "max_trace": 3.0,
           "reactivation_increment": 2.0,
           "min_occurrences_for_gate": 3,
@@ -1787,8 +1795,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.649865",
-            "updated_at": "2026-05-09T19:53:31.650129"
+            "created_at": "2026-05-09T20:06:46.304459",
+            "updated_at": "2026-05-09T20:06:46.304747"
           },
           {
             "id": "ss_002",
@@ -1934,8 +1942,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.649907",
-            "updated_at": "2026-05-09T19:53:31.650163"
+            "created_at": "2026-05-09T20:06:46.304501",
+            "updated_at": "2026-05-09T20:06:46.304786"
           },
           {
             "id": "ss_003",
@@ -2080,8 +2088,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.649943",
-            "updated_at": "2026-05-09T19:53:31.650196"
+            "created_at": "2026-05-09T20:06:46.304536",
+            "updated_at": "2026-05-09T20:06:46.304819"
           }
         ],
         "constellations": [],
@@ -2093,7 +2101,7 @@
             "detail": {
               "text": "Geïnformeerde toestemming van betrokken personen."
             },
-            "created_at": "2026-05-09T19:53:31.649872"
+            "created_at": "2026-05-09T20:06:46.304465"
           },
           {
             "event_type": "created",
@@ -2101,7 +2109,7 @@
             "detail": {
               "text": "Belangenconflict tussen zorgplicht en onderzoeksdoel."
             },
-            "created_at": "2026-05-09T19:53:31.649912"
+            "created_at": "2026-05-09T20:06:46.304505"
           },
           {
             "event_type": "created",
@@ -2109,7 +2117,7 @@
             "detail": {
               "text": "Privacybescherming bij medische gegevensverwerking."
             },
-            "created_at": "2026-05-09T19:53:31.649947"
+            "created_at": "2026-05-09T20:06:46.304541"
           },
           {
             "event_type": "deduplicated",
@@ -2119,7 +2127,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.650006"
+            "created_at": "2026-05-09T20:06:46.304600"
           },
           {
             "event_type": "deduplicated",
@@ -2129,7 +2137,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.650042"
+            "created_at": "2026-05-09T20:06:46.304635"
           },
           {
             "event_type": "deduplicated",
@@ -2139,7 +2147,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.650076"
+            "created_at": "2026-05-09T20:06:46.304668"
           },
           {
             "event_type": "deduplicated",
@@ -2149,7 +2157,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.650132"
+            "created_at": "2026-05-09T20:06:46.304752"
           },
           {
             "event_type": "deduplicated",
@@ -2159,7 +2167,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.650166"
+            "created_at": "2026-05-09T20:06:46.304789"
           },
           {
             "event_type": "deduplicated",
@@ -2169,7 +2177,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.650200"
+            "created_at": "2026-05-09T20:06:46.304823"
           }
         ],
         "vector_constellation": null
@@ -2215,6 +2223,8 @@
           "dormant_threshold": 0.05,
           "validation_increment": 0.2,
           "contradiction_penalty": 0.3,
+          "reward_step": 0.1,
+          "penalty_step": 0.2,
           "max_trace": 3.0,
           "reactivation_increment": 2.0,
           "min_occurrences_for_gate": 3,
@@ -2367,8 +2377,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.650615",
-            "updated_at": "2026-05-09T19:53:31.650809"
+            "created_at": "2026-05-09T20:06:46.305216",
+            "updated_at": "2026-05-09T20:06:46.305408"
           },
           {
             "id": "ss_002",
@@ -2514,8 +2524,8 @@
             "occurrence_count": 3,
             "evidence_count": 0,
             "status": "ACTIVE",
-            "created_at": "2026-05-09T19:53:31.650660",
-            "updated_at": "2026-05-09T19:53:31.650842"
+            "created_at": "2026-05-09T20:06:46.305258",
+            "updated_at": "2026-05-09T20:06:46.305442"
           }
         ],
         "constellations": [],
@@ -2527,7 +2537,7 @@
             "detail": {
               "text": "Werkdruk voor docenten bij uitvoering van het beleid."
             },
-            "created_at": "2026-05-09T19:53:31.650623"
+            "created_at": "2026-05-09T20:06:46.305223"
           },
           {
             "event_type": "created",
@@ -2535,7 +2545,7 @@
             "detail": {
               "text": "Meetbaarheid van leerwinst na invoering van de maatregel."
             },
-            "created_at": "2026-05-09T19:53:31.650665"
+            "created_at": "2026-05-09T20:06:46.305263"
           },
           {
             "event_type": "deduplicated",
@@ -2545,7 +2555,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.650722"
+            "created_at": "2026-05-09T20:06:46.305318"
           },
           {
             "event_type": "deduplicated",
@@ -2555,7 +2565,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-09T19:53:31.650758"
+            "created_at": "2026-05-09T20:06:46.305358"
           },
           {
             "event_type": "deduplicated",
@@ -2565,7 +2575,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.650812"
+            "created_at": "2026-05-09T20:06:46.305411"
           },
           {
             "event_type": "deduplicated",
@@ -2575,7 +2585,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-09T19:53:31.650850"
+            "created_at": "2026-05-09T20:06:46.305446"
           }
         ],
         "vector_constellation": null
