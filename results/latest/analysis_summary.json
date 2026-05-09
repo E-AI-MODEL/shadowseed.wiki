@@ -64,6 +64,7 @@
     "mean_net_benefit": 0.8
   },
   "adversarial_gate": null,
+  "open_set_review": null,
   "retrieval": null,
   "retrieval_model": null,
   "probe_utility": null,
@@ -153,7 +154,7 @@
   ],
   "manifest": {
     "source_workflow": "Checks en benchmark-resultaten",
-    "source_run_id": "25592455255",
+    "source_run_id": "25592858944",
     "repository": "E-AI-MODEL/shadowseed",
     "published_via": [
       "analysis-job"
@@ -388,6 +389,9 @@
       "gap_mean_scenario_score": 2.0,
       "gap_promoted_hits": 10,
       "promoted_false_positive_rate": 0.0,
+      "open_set_seed_acceptance_rate": 0.0,
+      "open_set_unanimous_verdict_rate": 0.0,
+      "open_set_pairwise_decision_agreement_rate": 0.0,
       "adversarial_current_gate_false_promotion_rate": 0.0,
       "adversarial_trace_only_false_promotion_rate": 0.0,
       "adversarial_gate_vs_trace_only_delta": 0.0,

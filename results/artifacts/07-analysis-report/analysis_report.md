@@ -29,6 +29,9 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 | Gap Finder mean score | 2.00 |
 | Gap Finder promoted hits | 10 |
 | False-positive promoted rate | 0.00 |
+| Open-set seed acceptance rate | n/a |
+| Open-set unanimous verdict rate | n/a |
+| Open-set pairwise agreement rate | n/a |
 | Adversarial Gate current FP rate | n/a |
 | Adversarial Gate trace-only FP rate | n/a |
 | Adversarial Gate reduction vs trace-only | n/a |
