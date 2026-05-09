@@ -18,7 +18,7 @@
     "geen upstream AbsenceBench evaluator"
   ],
   "execution_gap": false,
-  "timestamp": "2026-05-09T01:32:42.100549+00:00",
+  "timestamp": "2026-05-09T02:00:53.020301+00:00",
   "evaluation": {
     "baseline": {
       "true_positive": 1,
@@ -106,30 +106,6 @@
                 "text": "Ontbrekend concept: bewijs",
                 "embedding": [
                   0.0,
-                  0.5773502691896258,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
-                  0.0,
                   0.0,
                   0.0,
                   0.0,
@@ -165,7 +141,31 @@
                   0.0,
                   0.5773502691896258,
                   0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
                   0.5773502691896258,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.5773502691896258,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
                   0.0,
                   0.0,
                   0.0
@@ -178,8 +178,8 @@
                 "occurrence_count": 3,
                 "evidence_count": 2,
                 "status": "ACTIVE",
-                "created_at": "2026-05-09T01:32:42.100312",
-                "updated_at": "2026-05-09T01:32:42.100369"
+                "created_at": "2026-05-09T02:00:53.020086",
+                "updated_at": "2026-05-09T02:00:53.020128"
               }
             ],
             "constellations": [],
@@ -199,7 +199,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "blocked",
-                "created_at": "2026-05-09T01:32:42.100350"
+                "created_at": "2026-05-09T02:00:53.020114"
               },
               {
                 "seed_id": "ss_001",
@@ -216,7 +216,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "validated",
-                "created_at": "2026-05-09T01:32:42.100374"
+                "created_at": "2026-05-09T02:00:53.020133"
               }
             ],
             "event_log": [
@@ -226,7 +226,7 @@
                 "detail": {
                   "text": "Ontbrekend concept: bewijs"
                 },
-                "created_at": "2026-05-09T01:32:42.100329"
+                "created_at": "2026-05-09T02:00:53.020098"
               },
               {
                 "event_type": "validation_blocked",
@@ -236,7 +236,7 @@
                   "external_evidence_passed": false,
                   "contradiction_free": true
                 },
-                "created_at": "2026-05-09T01:32:42.100355"
+                "created_at": "2026-05-09T02:00:53.020120"
               },
               {
                 "event_type": "validated",
@@ -246,7 +246,7 @@
                   "weight_after": 0.2,
                   "evidence_count": 2
                 },
-                "created_at": "2026-05-09T01:32:42.100378"
+                "created_at": "2026-05-09T02:00:53.020136"
               }
             ],
             "vector_constellation": null
