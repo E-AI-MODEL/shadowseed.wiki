@@ -8,9 +8,9 @@ De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen a
 
 | Veld | Waarde |
 |---|---|
-| SLM run ID | 25304355584 |
+| SLM run ID | 25539338853 |
 | Backend | hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Commit analyseworkflow | 47f4856404fde9ff0c9ed686b21f4a42642e9092 |
+| Commit analyseworkflow | 7c085807b76e625d3b26d529d7cd2dd2ef47da1a |
 
 ## Kerncijfers
 
@@ -33,7 +33,7 @@ De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen a
 
 ## Grens van de claim
 
-Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen en blind review nodig.
+Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig.
 
 ## Links
 
