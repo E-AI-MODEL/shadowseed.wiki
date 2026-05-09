@@ -4,11 +4,22 @@ Deze analyse is automatisch gemaakt uit benchmark-JSON artifacts.
 
 Publicatiemodus: **workflow snapshot**.
 
+## Wat bekijk je nu?
+
+Deze publicatie combineert, voor zover aanwezig:
+
+- regressie-uitvoer
+- technische en methodologische smoke-tests
+- kleine benchmarklagen
+- aanvullende evidencelagen zoals open-set review, adversarial Gate en probe utility
+
+Lees aanvullende evidencelagen als extra inhoudelijk signaal, niet als volledige eindvalidatie.
+
 ## Conclusie
 
-**De fixture-run bevestigt dat de model-benefit harness werkt.**
+**De standaardpublicatie combineert de basislaag nu met een zichtbare adversarial Gate-laag.**
 
-De fixture-backend laat zien dat de meetketen werkt: baseline coverage stijgt na SSL-guided rewrite zonder unsupported additions. Dit is een technische smoke-test, geen echte SLM-claim.
+De repo laat niet alleen zien dat de meetketen werkt, maar ook of de huidige Gate misleidende lure-seeds beter blokkeert dan zwakkere regels. Dat is aanvullend bewijs, geen volledige eindvalidatie.
 
 ### Onderbouwing
 
@@ -21,7 +32,7 @@ De fixture-backend laat zien dat de meetketen werkt: baseline coverage stijgt na
 
 ### Grens van de claim
 
-Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig.
+Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kleine benchmarks en eventuele aanvullende evidencelagen. Voor een brede algemene claim zijn meer scenario's, meerdere modellen, sterkere open-set review, transfer en bredere menselijke beoordeling nodig.
 
 ## Samenvatting
 
@@ -75,7 +86,7 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 | Gate reductie vs trace-only | 1.00 |
 | Gate reductie vs trace zonder contradictiecheck | 1.00 |
 
-Deze laag blijft een deterministische scaffold, maar laat nu expliciet zien hoeveel lure-promoties de Gate voorkomt ten opzichte van zwakkere regels.
+Deze laag laat zien hoeveel lure-promoties de Gate voorkomt ten opzichte van zwakkere regels.
 
 ## Semantische seed-samenvatting
 
@@ -142,14 +153,11 @@ Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere 
 
 ## Interpretatie
 
-Deze analyse scheidt vijf dingen:
+Lees deze analyse in lagen:
 
-1. of SSL de juiste gaps vindt;
-2. of SSL geen false positives promoot;
-3. of SSL-guided antwoorden meer gevalideerde gap coverage krijgen dan baseline-antwoorden;
-4. of de blinde smoke-test labels gescheiden houdt van detectie;
-5. of herhaalde rondes het gedrag veranderen.
+1. werkt de basis nog;
+2. zie je winst op kleine benchmarks;
+3. zie je aanvullende evidencelagen buiten alleen smoke en scenario-suites;
+4. blijft de claimgrens expliciet genoeg.
 
-Een positief resultaat betekent dus niet automatisch dat SSL algemeen werkt. Het betekent dat de gemeten suite beter scoort onder de vastgelegde voorwaarden.
-
-De probe-utility laag is optioneel. Als die aanwezig is, laat een positieve delta alleen zien dat seed-geleide vervolgacties scherper zijn dan brede baselines binnen deze lokale scaffold.
+De probe-utility laag is aanvullend bewijs. Een positieve delta betekent hier alleen dat seed-geleide vervolgacties scherper zijn dan brede baselines binnen deze lokale scaffold.
