@@ -100,3 +100,5 @@ SSL is geen prompttruc en geen modeltraining. Het is een laag die gevalideerde a
 - [SLM First Conclusion](SLM-First-Conclusion)
 
 - [SLM Model Benefit](SLM-Model-Benefit)
+
+- [Retrieval Model Comparison](Retrieval-Model-Comparison)
