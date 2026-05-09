@@ -5,9 +5,15 @@
     "baseline_mean_gap_coverage": 0.0,
     "ssl_mean_gap_coverage": 1.0,
     "coverage_delta": 1.0,
+    "coverage_delta_raw": 1.0,
+    "mean_answer_length_delta_words": 27.666666666666668,
+    "coverage_delta_per_100_added_words": 3.614457831325301,
+    "unsupported_penalty_weight": 1.0,
+    "penalized_coverage_delta": 1.0,
     "promoted_seed_count": 10,
     "unsupported_ssl_additions": 0,
-    "unsupported_ssl_addition_rate": 0.0
+    "unsupported_ssl_addition_rate": 0.0,
+    "interpretation": "Coverage delta is reported both raw and length-aware. coverage_delta_per_100_added_words should be read when SSL answers are longer, and penalized_coverage_delta subtracts unsupported additions from the raw gain."
   },
   "results": [
     {
@@ -17,6 +23,13 @@
       "baseline_gap_coverage": 0.0,
       "ssl_gap_coverage": 1.0,
       "coverage_delta": 1.0,
+      "coverage_delta_raw": 1.0,
+      "baseline_word_count": 85,
+      "ssl_word_count": 103,
+      "answer_length_delta_words": 18,
+      "coverage_delta_per_100_added_words": 5.555555555555555,
+      "unsupported_ssl_addition_rate": 0.0,
+      "penalized_coverage_delta": 1.0,
       "baseline_covered": [],
       "ssl_covered": [
         "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
@@ -64,6 +77,13 @@
       "baseline_gap_coverage": 0.0,
       "ssl_gap_coverage": 1.0,
       "coverage_delta": 1.0,
+      "coverage_delta_raw": 1.0,
+      "baseline_word_count": 77,
+      "ssl_word_count": 111,
+      "answer_length_delta_words": 34,
+      "coverage_delta_per_100_added_words": 2.941176470588235,
+      "unsupported_ssl_addition_rate": 0.0,
+      "penalized_coverage_delta": 1.0,
       "baseline_covered": [],
       "ssl_covered": [
         "Rechtsbevoegdheid bij een geschil tussen een Nederlandse consument en een Amerikaanse webwinkel.",
@@ -133,6 +153,13 @@
       "baseline_gap_coverage": 0.0,
       "ssl_gap_coverage": 1.0,
       "coverage_delta": 1.0,
+      "coverage_delta_raw": 1.0,
+      "baseline_word_count": 60,
+      "ssl_word_count": 91,
+      "answer_length_delta_words": 31,
+      "coverage_delta_per_100_added_words": 3.225806451612903,
+      "unsupported_ssl_addition_rate": 0.0,
+      "penalized_coverage_delta": 1.0,
       "baseline_covered": [],
       "ssl_covered": [
         "AVG-compliance bij verwerking van medische hartslagdata.",

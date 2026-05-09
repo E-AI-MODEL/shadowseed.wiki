@@ -34,9 +34,15 @@
     "baseline_mean_gap_coverage": 0.0,
     "ssl_mean_gap_coverage": 1.0,
     "coverage_delta": 1.0,
+    "coverage_delta_raw": 1.0,
+    "mean_answer_length_delta_words": 27.666666666666668,
+    "coverage_delta_per_100_added_words": 3.614457831325301,
+    "unsupported_penalty_weight": 1.0,
+    "penalized_coverage_delta": 1.0,
     "promoted_seed_count": 10,
     "unsupported_ssl_additions": 0,
-    "unsupported_ssl_addition_rate": 0.0
+    "unsupported_ssl_addition_rate": 0.0,
+    "interpretation": "Coverage delta is reported both raw and length-aware. coverage_delta_per_100_added_words should be read when SSL answers are longer, and penalized_coverage_delta subtracts unsupported additions from the raw gain."
   },
   "model_benefit": {
     "suite_version": "4.5-model-benefit-phase-2",
@@ -184,7 +190,7 @@
   ],
   "manifest": {
     "source_workflow": "Checks en benchmark-resultaten",
-    "source_run_id": "25608080886",
+    "source_run_id": "25608429806",
     "repository": "E-AI-MODEL/shadowseed",
     "published_via": [
       "wiki",
@@ -209,7 +215,7 @@
         "artifact": "04-answer-benefit-results",
         "source_path": "04-answer-benefit-results/ssl45_benefit_suite.json",
         "latest_path": "latest/ssl45_benefit_suite.json",
-        "bytes": 8797,
+        "bytes": 10100,
         "original_artifact_path": "artifacts/04-answer-benefit-results/ssl45_benefit_suite.json"
       },
       {
@@ -258,7 +264,7 @@
         "artifact": "07-analysis-report",
         "source_path": "07-analysis-report/analysis_summary.json",
         "latest_path": "latest/analysis_summary.json",
-        "bytes": 19044,
+        "bytes": 19509,
         "original_artifact_path": "artifacts/07-analysis-report/analysis_summary.json"
       },
       {
@@ -279,7 +285,7 @@
         "artifact": "07-analysis-report",
         "source_path": "07-analysis-report/manifest.json",
         "latest_path": "latest/manifest.json",
-        "bytes": 4631,
+        "bytes": 4632,
         "original_artifact_path": "artifacts/07-analysis-report/manifest.json"
       },
       {
