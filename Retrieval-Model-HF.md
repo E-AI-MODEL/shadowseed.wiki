@@ -2,7 +2,7 @@
 
 ## Conclusie
 
-**Retrieval + SSOT verhoogt in deze echte HF-run de gemeten gap coverage.**
+**Retrieval + SSOT geeft in deze echte HF-run geen meetbaar coverageverschil.**
 
 Deze pagina gebruikt een echte `hf-transformers` modelrun. De baseline krijgt dezelfde vraag zonder broncontext. De retrieval-conditie krijgt relevante SSOT-context.
 
@@ -10,22 +10,22 @@ Deze pagina gebruikt een echte `hf-transformers` modelrun. De baseline krijgt de
 
 | Veld | Waarde |
 |---|---|
-| SLM keuze | Qwen2.5 1.5B Instruct |
-| Hugging Face model | Qwen/Qwen2.5-1.5B-Instruct |
+| SLM keuze | Qwen2.5 0.5B Instruct |
+| Hugging Face model | Qwen/Qwen2.5-0.5B-Instruct |
 | Vector backend | chroma |
-| Max new tokens | 220 |
+| Max new tokens | 500 |
 | Top-k | 5 |
-| Commit | 7c085807b76e625d3b26d529d7cd2dd2ef47da1a |
+| Commit | 5fced7a59ccae569389a70ab9215edfefa86e91a |
 
 ## Kerncijfers
 
 | Metric | Waarde |
 |---|---:|
 | Baseline mean gap coverage | 0.000 |
-| Retrieval mean gap coverage | 0.050 |
-| Coverage delta | 0.050 |
-| Mean answer length delta words | -1.000 |
-| Coverage delta per 100 added words | 0.050 |
+| Retrieval mean gap coverage | 0.000 |
+| Coverage delta | 0.000 |
+| Mean answer length delta words | -40.200 |
+| Coverage delta per 100 added words | 0.000 |
 
 ## Scenarioresultaten
 
@@ -34,7 +34,7 @@ Deze pagina gebruikt een echte `hf-transformers` modelrun. De baseline krijgt de
 | rob_001 | legal | 0.000 | 0.000 | 0.000 |
 | rob_002 | history | 0.000 | 0.000 | 0.000 |
 | rob_003 | software | 0.000 | 0.000 | 0.000 |
-| rob_004 | education | 0.000 | 0.250 | 0.250 |
+| rob_004 | education | 0.000 | 0.000 | 0.000 |
 | rob_005 | biology | 0.000 | 0.000 | 0.000 |
 
 ## Grens van de claim
