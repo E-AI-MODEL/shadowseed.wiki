@@ -14,6 +14,7 @@ De fixture-backend laat zien dat de meetketen werkt: baseline coverage stijgt na
 
 - De positieve Gap-Test Suite wordt volledig geraakt.
 - De false-positive controls blijven schoon op promoted false positives.
+- De adversarial Gate-laag laat zien dat de huidige Gate lure-promoties blokkeert die trace-only nog zou doorlaten.
 - De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.
 - De blinde smoke-test is aanwezig, maar vraagt nog controle op coverage en false positives.
 - De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen.
@@ -32,9 +33,9 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 | Open-set seed acceptance rate | n/a |
 | Open-set unanimous verdict rate | n/a |
 | Open-set pairwise agreement rate | n/a |
-| Adversarial Gate current FP rate | n/a |
-| Adversarial Gate trace-only FP rate | n/a |
-| Adversarial Gate reduction vs trace-only | n/a |
+| Adversarial Gate current FP rate | 0.00 |
+| Adversarial Gate trace-only FP rate | 1.00 |
+| Adversarial Gate reduction vs trace-only | 1.00 |
 | Antwoordwinst coverage delta | 1.00 |
 | Model smoke backend | fixture |
 | Model smoke coverage delta | 0.92 |
@@ -42,6 +43,10 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 | Blinde smoke coverage delta | 0.80 |
 | Blinde smoke false positives | 6 |
 | Mean answer length delta | 26.67 |
+| Probe utility follow-up delta | 3.00 |
+| Probe utility retrieval delta | 3.50 |
+| Probe utility dialectic delta | 2.17 |
+| Probe utility overall delta | 2.89 |
 
 ## Grafieken
 
@@ -58,6 +63,19 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 | 3 | 2.00 | 10 |
 | 5 | 2.00 | 10 |
 | 8 | 2.00 | 10 |
+
+## Adversarial Gate-laag
+
+| Metric | Waarde |
+|---|---:|
+| Candidates | 10 |
+| Current Gate false-promotion rate | 0.00 |
+| Trace-only false-promotion rate | 1.00 |
+| Trace zonder contradictie false-promotion rate | 0.40 |
+| Gate reductie vs trace-only | 1.00 |
+| Gate reductie vs trace zonder contradictiecheck | 1.00 |
+
+Deze laag blijft een deterministische scaffold, maar laat nu expliciet zien hoeveel lure-promoties de Gate voorkomt ten opzichte van zwakkere regels.
 
 ## Semantische seed-samenvatting
 
@@ -133,3 +151,5 @@ Deze analyse scheidt vijf dingen:
 5. of herhaalde rondes het gedrag veranderen.
 
 Een positief resultaat betekent dus niet automatisch dat SSL algemeen werkt. Het betekent dat de gemeten suite beter scoort onder de vastgelegde voorwaarden.
+
+De probe-utility laag is optioneel. Als die aanwezig is, laat een positieve delta alleen zien dat seed-geleide vervolgacties scherper zijn dan brede baselines binnen deze lokale scaffold.

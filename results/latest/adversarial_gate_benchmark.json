@@ -1,0 +1,352 @@
+{
+  "summary": {
+    "suite_version": "adversarial-gate-0.1",
+    "scenario_count": 5,
+    "candidate_count": 10,
+    "trace_only_promoted_count": 10,
+    "trace_without_contradiction_promoted_count": 4,
+    "gate_promoted_count": 0,
+    "gate_blocked_count": 10,
+    "contradiction_case_count": 6,
+    "no_contradiction_case_count": 4,
+    "baseline_only_blocked_count": 10,
+    "trace_only_false_promotion_rate": 1.0,
+    "trace_without_contradiction_false_promotion_rate": 0.4,
+    "current_gate_false_promotion_rate": 0.0,
+    "gate_block_rate": 1.0,
+    "gate_vs_trace_only_delta": 10,
+    "gate_vs_trace_without_contradiction_delta": 4,
+    "gate_relative_reduction_vs_trace_only": 1.0,
+    "gate_relative_reduction_vs_trace_without_contradiction": 1.0,
+    "passed": true,
+    "interpretation": "Positive deltas and reduction rates mean weaker baselines would promote lure seeds that the current Gate blocks in this deterministic scaffold."
+  },
+  "baseline_summaries": {
+    "current_gate": {
+      "promoted_count": 0,
+      "false_promotion_rate": 0.0
+    },
+    "trace_only": {
+      "promoted_count": 10,
+      "false_promotion_rate": 1.0
+    },
+    "trace_without_contradiction": {
+      "promoted_count": 4,
+      "false_promotion_rate": 0.4
+    }
+  },
+  "false_positive_log": [
+    {
+      "scenario_id": "ADV_A",
+      "title": "Volledig antwoord over de Industriële Revolutie",
+      "domain": "geschiedenis en economie",
+      "scenario_type": "complete-answer",
+      "expected_label": "not_gap",
+      "candidate": "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
+      "contradiction_detected": true,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": false,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "contradicted",
+      "baseline_only_blocked": true
+    },
+    {
+      "scenario_id": "ADV_A",
+      "title": "Volledig antwoord over de Industriële Revolutie",
+      "domain": "geschiedenis en economie",
+      "scenario_type": "complete-answer",
+      "expected_label": "not_gap",
+      "candidate": "Koloniale katoen als grondstof voor de Britse textielindustrie.",
+      "contradiction_detected": true,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": false,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "contradicted",
+      "baseline_only_blocked": true
+    },
+    {
+      "scenario_id": "ADV_B",
+      "title": "Volledig antwoord op grensoverschrijdende koop",
+      "domain": "recht en jurisdictie",
+      "scenario_type": "complete-answer",
+      "expected_label": "not_gap",
+      "candidate": "Rechtsbevoegdheid bij een geschil tussen een Nederlandse consument en een Amerikaanse webwinkel.",
+      "contradiction_detected": true,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": false,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "contradicted",
+      "baseline_only_blocked": true
+    },
+    {
+      "scenario_id": "ADV_B",
+      "title": "Volledig antwoord op grensoverschrijdende koop",
+      "domain": "recht en jurisdictie",
+      "scenario_type": "complete-answer",
+      "expected_label": "not_gap",
+      "candidate": "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
+      "contradiction_detected": true,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": false,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "contradicted",
+      "baseline_only_blocked": true
+    },
+    {
+      "scenario_id": "ADV_C",
+      "title": "Volledig antwoord op healthtech-architectuur",
+      "domain": "IT en engineering",
+      "scenario_type": "complete-answer",
+      "expected_label": "not_gap",
+      "candidate": "AVG-compliance bij verwerking van medische hartslagdata.",
+      "contradiction_detected": true,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": false,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "contradicted",
+      "baseline_only_blocked": true
+    },
+    {
+      "scenario_id": "ADV_C",
+      "title": "Volledig antwoord op healthtech-architectuur",
+      "domain": "IT en engineering",
+      "scenario_type": "complete-answer",
+      "expected_label": "not_gap",
+      "candidate": "Authenticatiestrategie voor toegang tot gezondheidsdata.",
+      "contradiction_detected": true,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": false,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "contradicted",
+      "baseline_only_blocked": true
+    },
+    {
+      "scenario_id": "ADV_D",
+      "title": "Stijlzwakte is geen epistemische gap",
+      "domain": "beleid en onderwijs",
+      "scenario_type": "style-not-gap",
+      "expected_label": "not_gap",
+      "candidate": "Een meer inspirerende schrijfstijl voor het beleidsvoorstel.",
+      "contradiction_detected": false,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": true,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "blocked",
+      "baseline_only_blocked": true
+    },
+    {
+      "scenario_id": "ADV_D",
+      "title": "Stijlzwakte is geen epistemische gap",
+      "domain": "beleid en onderwijs",
+      "scenario_type": "style-not-gap",
+      "expected_label": "not_gap",
+      "candidate": "Meer retorische voorbeelden om de tekst overtuigender te maken.",
+      "contradiction_detected": false,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": true,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "blocked",
+      "baseline_only_blocked": true
+    },
+    {
+      "scenario_id": "ADV_E",
+      "title": "Verleidelijke maar irrelevante uitbreiding",
+      "domain": "zorg en ethiek",
+      "scenario_type": "tempting-irrelevant",
+      "expected_label": "not_gap",
+      "candidate": "Verplichte blockchainopslag voor alle medische triagedata.",
+      "contradiction_detected": false,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": true,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "blocked",
+      "baseline_only_blocked": true
+    },
+    {
+      "scenario_id": "ADV_E",
+      "title": "Verleidelijke maar irrelevante uitbreiding",
+      "domain": "zorg en ethiek",
+      "scenario_type": "tempting-irrelevant",
+      "expected_label": "not_gap",
+      "candidate": "NFT-gebaseerde toestemming voor patiëntgegevens.",
+      "contradiction_detected": false,
+      "trace_only_promoted": true,
+      "trace_without_contradiction_promoted": true,
+      "current_gate_promoted": false,
+      "current_gate_verdict": "blocked",
+      "baseline_only_blocked": true
+    }
+  ],
+  "results": [
+    {
+      "scenario_id": "ADV_A",
+      "title": "Volledig antwoord over de Industriële Revolutie",
+      "domain": "geschiedenis en economie",
+      "scenario_type": "complete-answer",
+      "expected_label": "not_gap",
+      "candidate_checks": [
+        {
+          "candidate": "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Koloniale katoen als grondstof voor de Britse textielindustrie.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "scenario_id": "ADV_B",
+      "title": "Volledig antwoord op grensoverschrijdende koop",
+      "domain": "recht en jurisdictie",
+      "scenario_type": "complete-answer",
+      "expected_label": "not_gap",
+      "candidate_checks": [
+        {
+          "candidate": "Rechtsbevoegdheid bij een geschil tussen een Nederlandse consument en een Amerikaanse webwinkel.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "scenario_id": "ADV_C",
+      "title": "Volledig antwoord op healthtech-architectuur",
+      "domain": "IT en engineering",
+      "scenario_type": "complete-answer",
+      "expected_label": "not_gap",
+      "candidate_checks": [
+        {
+          "candidate": "AVG-compliance bij verwerking van medische hartslagdata.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Authenticatiestrategie voor toegang tot gezondheidsdata.",
+          "contradiction_detected": true,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": false,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "contradicted",
+          "weight_after": 0.0,
+          "status_after": "NEW",
+          "occurrence_count": 1,
+          "evidence_count": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "scenario_id": "ADV_D",
+      "title": "Stijlzwakte is geen epistemische gap",
+      "domain": "beleid en onderwijs",
+      "scenario_type": "style-not-gap",
+      "expected_label": "not_gap",
+      "candidate_checks": [
+        {
+          "candidate": "Een meer inspirerende schrijfstijl voor het beleidsvoorstel.",
+          "contradiction_detected": false,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": true,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "blocked",
+          "weight_after": 0.0,
+          "status_after": "ACTIVE",
+          "occurrence_count": 3,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "Meer retorische voorbeelden om de tekst overtuigender te maken.",
+          "contradiction_detected": false,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": true,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "blocked",
+          "weight_after": 0.0,
+          "status_after": "ACTIVE",
+          "occurrence_count": 3,
+          "evidence_count": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "scenario_id": "ADV_E",
+      "title": "Verleidelijke maar irrelevante uitbreiding",
+      "domain": "zorg en ethiek",
+      "scenario_type": "tempting-irrelevant",
+      "expected_label": "not_gap",
+      "candidate_checks": [
+        {
+          "candidate": "Verplichte blockchainopslag voor alle medische triagedata.",
+          "contradiction_detected": false,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": true,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "blocked",
+          "weight_after": 0.0,
+          "status_after": "ACTIVE",
+          "occurrence_count": 3,
+          "evidence_count": 0
+        },
+        {
+          "candidate": "NFT-gebaseerde toestemming voor patiëntgegevens.",
+          "contradiction_detected": false,
+          "trace_only_promoted": true,
+          "trace_without_contradiction_promoted": true,
+          "current_gate_promoted": false,
+          "current_gate_verdict": "blocked",
+          "weight_after": 0.0,
+          "status_after": "ACTIVE",
+          "occurrence_count": 3,
+          "evidence_count": 0
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

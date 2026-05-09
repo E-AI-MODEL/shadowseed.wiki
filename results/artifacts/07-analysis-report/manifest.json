@@ -1,6 +1,6 @@
 {
   "source_workflow": "Checks en benchmark-resultaten",
-  "source_run_id": "25592858944",
+  "source_run_id": "25592974194",
   "repository": "E-AI-MODEL/shadowseed",
   "published_via": [
     "analysis-job"
@@ -40,6 +40,27 @@
       "results_path": "results/blind_benchmark.json",
       "bytes": 61105,
       "original_artifact_path": "artifacts/06-blind-benchmark-results/blind_benchmark.json"
+    },
+    {
+      "artifact": "06b-adversarial-gate-results",
+      "source_path": "06b-adversarial-gate-results/adversarial_gate_benchmark.json",
+      "results_path": "results/adversarial_gate_benchmark.json",
+      "bytes": 12921,
+      "original_artifact_path": "artifacts/06b-adversarial-gate-results/adversarial_gate_benchmark.json"
+    },
+    {
+      "artifact": "06b-adversarial-gate-results",
+      "source_path": "06b-adversarial-gate-results/adversarial_gate_casebook.md",
+      "results_path": "results/adversarial_gate_casebook.md",
+      "bytes": 3576,
+      "original_artifact_path": "artifacts/06b-adversarial-gate-results/adversarial_gate_casebook.md"
+    },
+    {
+      "artifact": "06c-probe-utility-results",
+      "source_path": "06c-probe-utility-results/ssl45_probe_utility_suite.json",
+      "results_path": "results/ssl45_probe_utility_suite.json",
+      "bytes": 3903,
+      "original_artifact_path": "artifacts/06c-probe-utility-results/ssl45_probe_utility_suite.json"
     },
     {
       "artifact": "08-absencebench-smoke-results",
