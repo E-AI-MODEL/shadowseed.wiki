@@ -2,7 +2,23 @@
 
 Deze pagina wordt automatisch bijgewerkt na een geslaagde standaardrun op `main`.
 
-Belangrijkste bestanden:
+## Wat bekijk je nu?
+
+Dit is de laatste publieke snapshot van:
+
+- regressietests
+- technische en methodologische smoke-tests
+- kleine benchmarklagen
+- aanvullende evidencelagen voor adversarial Gate en probe utility
+
+## Leesvolgorde
+
+1. `SSL 4.5 Analysis` voor de korte samenvatting
+2. `results/latest/summary.json` voor machineleesbare kerncijfers
+3. `results/latest/manifest.json` om herkomst van bestanden te controleren
+4. `results/artifacts/` voor de originele artifactstructuur
+
+## Belangrijke links
 
 - [SSL 4.5 Analysis](SSL-45-Analysis)
 - [SSL 4.5 Analysis Summary JSON](SSL-45-Analysis-Summary)
@@ -10,6 +26,8 @@ Belangrijkste bestanden:
 - `results/latest/`
 - `results/artifacts/`
 
-`results/latest/manifest.json` laat zien uit welk artifact elk gepubliceerd bestand komt. De `results/artifacts/` map bewaart de originele artifactstructuur.
+## Wat dit wel en niet betekent
 
-Deze publicatie werkt via Wiki en Pages. De workflow commit geen resultatensnapshot terug naar `main`.
+Deze pagina laat zien hoe de huidige standaardpublicatie eruitziet.
+Ze laat niet automatisch zien dat het hele SSL-programma al volledig gevalideerd is.
+Lees aanvullende evidencelagen dus als extra inhoudelijk signaal, niet als volledige eindclaim.

@@ -1,9 +1,14 @@
 # Latest test artifacts
 
-Deze map is tijdens de publish-workflow opgebouwd uit de meest recente geslaagde standaardrun `Checks en benchmark-resultaten`.
+Deze map is opgebouwd uit de meest recente geslaagde standaardrun `Checks en benchmark-resultaten`.
 
-De map bevat een platte kopie van de belangrijkste JSON-, Markdown- en SVG-bestanden uit de test-artifacts. Gebruik `manifest.json` om te zien uit welk artifact elk bestand komt.
+Wat je hier ziet:
 
-Bij dubbele bestandsnamen krijgt het latere bestand een prefix met de artifactnaam. De originele artifactstructuur blijft behouden in `results/artifacts/`.
+- regressie-uitvoer
+- smoke-uitvoer
+- kleine benchmarkuitvoer
+- aanvullende evidencelagen voor adversarial Gate en probe utility
 
-Deze snapshot wordt gepubliceerd via Wiki en Pages en niet teruggecommit naar `main`.
+Gebruik `manifest.json` om te zien uit welk artifact elk bestand komt.
+De originele artifactstructuur blijft zichtbaar in `results/artifacts/`.
+Deze snapshot wordt gepubliceerd via Wiki en Pages en niet teruggeschreven naar `main`.
