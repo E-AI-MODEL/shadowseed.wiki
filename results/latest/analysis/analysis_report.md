@@ -29,6 +29,9 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 | Gap Finder mean score | 2.00 |
 | Gap Finder promoted hits | 10 |
 | False-positive promoted rate | 0.00 |
+| Adversarial Gate current FP rate | n/a |
+| Adversarial Gate trace-only FP rate | n/a |
+| Adversarial Gate reduction vs trace-only | n/a |
 | Antwoordwinst coverage delta | 1.00 |
 | Model smoke backend | fixture |
 | Model smoke coverage delta | 0.92 |
