@@ -4,7 +4,7 @@ De complete Vector + SSOT-run is niet volledig geslaagd.
 
 ## Backend
 
-`memory`
+`chroma`
 
 ## Conclusie
 
@@ -15,18 +15,18 @@ Minstens één onderdeel van de keten is niet geslaagd. Controleer het ruwe JSON
 | Onderdeel | Metric | Waarde |
 |---|---|---:|
 | Vectorstore | passed | False |
-| Vectorstore | uncertain matches | 0 |
+| Vectorstore | uncertain matches | 1 |
 | Vectorstore | promoted status | ACTIVE |
 | Vectorstore | promoted weight | 0.4 |
-| Vectorstore | contradicted weight | 0.4 |
-| SSOT | passed | False |
+| Vectorstore | contradicted weight | 0.10000000000000003 |
+| SSOT | passed | True |
 | SSOT | documents | 1 |
 | SSOT | chunks | 4 |
 | SSOT | retrieved context hits | 3 |
 | SSOT | validations | 1 |
-| SSOT | after status | ACTIVE |
-| SSOT | after weight | 0.4 |
-| SSOT | after evidence count | 3 |
+| SSOT | after status | PROMOTED |
+| SSOT | after weight | 0.6000000000000001 |
+| SSOT | after evidence count | 4 |
 
 ## Wat deze complete run bewijst
 
@@ -49,4 +49,4 @@ De gekozen backend is een zoekindex. De bron van waarheid blijft `SSLManager.see
 
 ## Commit
 
-`9e2af0e6b165f1201c706717ccc8304143d7782b`
+`5fced7a59ccae569389a70ab9215edfefa86e91a`
