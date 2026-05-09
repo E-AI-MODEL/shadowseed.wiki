@@ -10,11 +10,11 @@ Deze pagina gebruikt een echte `hf-transformers` modelrun. De baseline krijgt de
 
 | Veld | Waarde |
 |---|---|
-| SLM keuze | TinyLlama 1.1B Chat |
-| Hugging Face model | TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Vector backend | faiss |
+| SLM keuze | Qwen2.5 1.5B Instruct |
+| Hugging Face model | Qwen/Qwen2.5-1.5B-Instruct |
+| Vector backend | chroma |
 | Max new tokens | 220 |
-| Top-k | 3 |
+| Top-k | 5 |
 | Commit | 7c085807b76e625d3b26d529d7cd2dd2ef47da1a |
 
 ## Kerncijfers
@@ -22,20 +22,20 @@ Deze pagina gebruikt een echte `hf-transformers` modelrun. De baseline krijgt de
 | Metric | Waarde |
 |---|---:|
 | Baseline mean gap coverage | 0.000 |
-| Retrieval mean gap coverage | 0.167 |
-| Coverage delta | 0.167 |
-| Mean answer length delta words | -23.200 |
-| Coverage delta per 100 added words | 0.167 |
+| Retrieval mean gap coverage | 0.050 |
+| Coverage delta | 0.050 |
+| Mean answer length delta words | -1.000 |
+| Coverage delta per 100 added words | 0.050 |
 
 ## Scenarioresultaten
 
 | Scenario | Domein | Baseline | Retrieval | Delta |
 |---|---|---:|---:|---:|
 | rob_001 | legal | 0.000 | 0.000 | 0.000 |
-| rob_002 | history | 0.000 | 0.333 | 0.333 |
+| rob_002 | history | 0.000 | 0.000 | 0.000 |
 | rob_003 | software | 0.000 | 0.000 | 0.000 |
 | rob_004 | education | 0.000 | 0.250 | 0.250 |
-| rob_005 | biology | 0.000 | 0.250 | 0.250 |
+| rob_005 | biology | 0.000 | 0.000 | 0.000 |
 
 ## Grens van de claim
 
