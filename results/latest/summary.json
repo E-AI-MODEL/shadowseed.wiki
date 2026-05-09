@@ -51,12 +51,15 @@
     "baseline_mean_gap_coverage": 0.0,
     "ssl_mean_gap_coverage": 0.9166666666666666,
     "coverage_delta": 0.9166666666666666,
+    "coverage_delta_raw": 0.9166666666666666,
     "mean_answer_length_delta_words": 26.666666666666668,
     "coverage_delta_per_100_added_words": 3.4374999999999996,
+    "unsupported_penalty_weight": 1.0,
+    "penalized_coverage_delta": 0.9166666666666666,
     "promoted_seed_count": 9,
     "unsupported_ssl_additions": 0,
     "unsupported_ssl_addition_rate": 0.0,
-    "interpretation": "Phase 2 compares the same backend in baseline and SSL-guided revision modes. The fixture backend is a CI smoke test; hf-transformers is the real local model mode. Blind review items are included so human judges can score quality without knowing which answer used SSL."
+    "interpretation": "Phase 2 compares the same backend in baseline and SSL-guided revision modes. Coverage delta is reported raw and length-aware; length-aware values must be read when SSL answers are longer. The fixture backend is a CI smoke test; hf-transformers is the real local model mode. Blind review items are included so human judges can score quality without knowing which answer used SSL."
   },
   "blind": {
     "public_suite_version": "blind-0.1-public",
@@ -190,7 +193,7 @@
   ],
   "manifest": {
     "source_workflow": "Checks en benchmark-resultaten",
-    "source_run_id": "25608429806",
+    "source_run_id": "25610323246",
     "repository": "E-AI-MODEL/shadowseed",
     "published_via": [
       "wiki",
@@ -222,7 +225,7 @@
         "artifact": "05-model-smoke-results",
         "source_path": "05-model-smoke-results/ssl45_model_benefit_suite.json",
         "latest_path": "latest/ssl45_model_benefit_suite.json",
-        "bytes": 16572,
+        "bytes": 17173,
         "original_artifact_path": "artifacts/05-model-smoke-results/ssl45_model_benefit_suite.json"
       },
       {
@@ -264,7 +267,7 @@
         "artifact": "07-analysis-report",
         "source_path": "07-analysis-report/analysis_summary.json",
         "latest_path": "latest/analysis_summary.json",
-        "bytes": 19509,
+        "bytes": 19757,
         "original_artifact_path": "artifacts/07-analysis-report/analysis_summary.json"
       },
       {
