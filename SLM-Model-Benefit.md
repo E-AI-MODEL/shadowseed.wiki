@@ -3,9 +3,9 @@
 | Field | Value |
 |---|---|
 | Model | TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Turns | 3 |
-| Max new tokens | 220 |
-| Commit | 7c085807b76e625d3b26d529d7cd2dd2ef47da1a |
+| Turns | 9 |
+| Max new tokens | 600 |
+| Commit | 5fced7a59ccae569389a70ab9215edfefa86e91a |
 
 ## Pages
 

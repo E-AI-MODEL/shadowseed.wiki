@@ -100,3 +100,5 @@ SSL is geen prompttruc en geen modeltraining. Het is een laag die gevalideerde a
 - [Complete Vector + SSOT Run](Complete-Vector-SSOT-Run)
 
 - [Retrieval Model Comparison](Retrieval-Model-Comparison)
+
+- [SLM Model Benefit](SLM-Model-Benefit)

@@ -45,15 +45,16 @@
     "baseline_mean_gap_coverage": 0.0,
     "ssl_mean_gap_coverage": 0.0,
     "coverage_delta": 0.0,
-    "mean_answer_length_delta_words": 18.0,
+    "mean_answer_length_delta_words": -1.6666666666666667,
     "coverage_delta_per_100_added_words": 0.0,
-    "promoted_seed_count": 6,
+    "promoted_seed_count": 7,
     "unsupported_ssl_additions": 0,
     "unsupported_ssl_addition_rate": 0.0,
     "interpretation": "Phase 2 compares the same backend in baseline and SSL-guided revision modes. The fixture backend is a CI smoke test; hf-transformers is the real local model mode. Blind review items are included so human judges can score quality without knowing which answer used SSL."
   },
   "blind": null,
   "adversarial_gate": null,
+  "open_set_review": null,
   "retrieval": null,
   "retrieval_model": null,
   "probe_utility": null,
@@ -63,7 +64,7 @@
   "manifest": null,
   "publish_mode": "workflow snapshot",
   "semantic": {
-    "promoted_seed_mentions": 26,
+    "promoted_seed_mentions": 27,
     "by_domain": {
       "geschiedenis en economie": [
         "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen.",
@@ -93,6 +94,7 @@
         "Authenticatiestrategie voor toegang tot gezondheidsdata.",
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken.",
+        "AVG-compliance bij verwerking van medische hartslagdata.",
         "Authenticatiestrategie voor toegang tot gezondheidsdata.",
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken."
@@ -139,6 +141,7 @@
         "Forumkeuzebeding in internationale online koopvoorwaarden."
       ],
       "MODEL_C": [
+        "AVG-compliance bij verwerking van medische hartslagdata.",
         "Authenticatiestrategie voor toegang tot gezondheidsdata.",
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken."
@@ -146,12 +149,12 @@
     },
     "top_terms": [
       [
-        "gezondheidsdata",
+        "medische",
         6
       ],
       [
-        "medische",
-        5
+        "gezondheidsdata",
+        6
       ],
       [
         "koloniaal",
@@ -205,6 +208,9 @@
       "gap_mean_scenario_score": 2.0,
       "gap_promoted_hits": 10,
       "promoted_false_positive_rate": 0.0,
+      "open_set_seed_acceptance_rate": 0.0,
+      "open_set_unanimous_verdict_rate": 0.0,
+      "open_set_pairwise_decision_agreement_rate": 0.0,
       "adversarial_current_gate_false_promotion_rate": 0.0,
       "adversarial_trace_only_false_promotion_rate": 0.0,
       "adversarial_gate_vs_trace_only_delta": 0.0,
@@ -213,13 +219,12 @@
       "model_unsupported_ssl_addition_rate": 0.0,
       "blind_coverage_delta": 0.0,
       "blind_false_positive_count": 0,
-      "mean_answer_length_delta_words": 18.0
+      "mean_answer_length_delta_words": -1.6666666666666667
     },
     "supporting_observations": [
       "De positieve Gap-Test Suite wordt volledig geraakt.",
       "De false-positive controls blijven schoon op promoted false positives.",
-      "De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.",
-      "De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen."
+      "De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen."
     ],
     "claim_boundary": "Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig."
   },

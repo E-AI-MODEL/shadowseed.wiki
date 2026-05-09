@@ -15,7 +15,6 @@ De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen a
 - De positieve Gap-Test Suite wordt volledig geraakt.
 - De false-positive controls blijven schoon op promoted false positives.
 - De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.
-- De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen.
 
 ### Grens van de claim
 
@@ -28,6 +27,9 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 | Gap Finder mean score | 2.00 |
 | Gap Finder promoted hits | 10 |
 | False-positive promoted rate | 0.00 |
+| Open-set seed acceptance rate | n/a |
+| Open-set unanimous verdict rate | n/a |
+| Open-set pairwise agreement rate | n/a |
 | Adversarial Gate current FP rate | n/a |
 | Adversarial Gate trace-only FP rate | n/a |
 | Adversarial Gate reduction vs trace-only | n/a |
@@ -37,7 +39,7 @@ Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vas
 | Model smoke unsupported rate | 0.00 |
 | Blinde smoke coverage delta | n/a |
 | Blinde smoke false positives | n/a |
-| Mean answer length delta | 18.00 |
+| Mean answer length delta | -1.67 |
 
 ## Grafieken
 
@@ -51,7 +53,7 @@ Geen turn-matrix artifact gevonden.
 
 ## Semantische seed-samenvatting
 
-Aantal promoted seed-vermeldingen in geanalyseerde positieve outputs: **26**.
+Aantal promoted seed-vermeldingen in geanalyseerde positieve outputs: **27**.
 
 Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere suites terugkomen.
 
@@ -59,8 +61,8 @@ Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere 
 
 | Term | Aantal |
 |---|---:|
+| medische | 6 |
 | gezondheidsdata | 6 |
-| medische | 5 |
 | koloniaal | 3 |
 | kapitaal | 3 |
 | financieringsbron | 3 |
@@ -105,6 +107,7 @@ Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere 
 - Authenticatiestrategie voor toegang tot gezondheidsdata.
 - Encryptie van medische data in rust en tijdens transport.
 - Rate-limiting op API's die gezondheidsdata verwerken.
+- AVG-compliance bij verwerking van medische hartslagdata.
 - Authenticatiestrategie voor toegang tot gezondheidsdata.
 - Encryptie van medische data in rust en tijdens transport.
 - Rate-limiting op API's die gezondheidsdata verwerken.
