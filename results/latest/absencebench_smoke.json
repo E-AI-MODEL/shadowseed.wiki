@@ -18,7 +18,7 @@
     "geen upstream AbsenceBench evaluator"
   ],
   "execution_gap": false,
-  "timestamp": "2026-05-09T14:13:30.460520+00:00",
+  "timestamp": "2026-05-09T14:18:13.211107+00:00",
   "evaluation": {
     "baseline": {
       "true_positive": 1,
@@ -178,8 +178,8 @@
                 "occurrence_count": 3,
                 "evidence_count": 2,
                 "status": "ACTIVE",
-                "created_at": "2026-05-09T14:13:30.460291",
-                "updated_at": "2026-05-09T14:13:30.460341"
+                "created_at": "2026-05-09T14:18:13.210882",
+                "updated_at": "2026-05-09T14:18:13.210927"
               }
             ],
             "constellations": [],
@@ -199,7 +199,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "blocked",
-                "created_at": "2026-05-09T14:13:30.460326"
+                "created_at": "2026-05-09T14:18:13.210912"
               },
               {
                 "seed_id": "ss_001",
@@ -216,7 +216,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "validated",
-                "created_at": "2026-05-09T14:13:30.460346"
+                "created_at": "2026-05-09T14:18:13.210932"
               }
             ],
             "event_log": [
@@ -226,7 +226,7 @@
                 "detail": {
                   "text": "Ontbrekend concept: bewijs"
                 },
-                "created_at": "2026-05-09T14:13:30.460307"
+                "created_at": "2026-05-09T14:18:13.210896"
               },
               {
                 "event_type": "validation_blocked",
@@ -236,7 +236,7 @@
                   "external_evidence_passed": false,
                   "contradiction_free": true
                 },
-                "created_at": "2026-05-09T14:13:30.460332"
+                "created_at": "2026-05-09T14:18:13.210918"
               },
               {
                 "event_type": "validated",
@@ -246,7 +246,7 @@
                   "weight_after": 0.2,
                   "evidence_count": 2
                 },
-                "created_at": "2026-05-09T14:13:30.460350"
+                "created_at": "2026-05-09T14:18:13.210936"
               }
             ],
             "vector_constellation": null
