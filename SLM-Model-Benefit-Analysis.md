@@ -17,9 +17,9 @@ Lees aanvullende evidencelagen als extra inhoudelijk signaal, niet als volledige
 
 ## Conclusie
 
-**SSL verbetert in deze modelrun de gemeten gap coverage zonder unsupported additions.**
+**Er is in deze run geen meetbare modelverbetering door SSL gevonden.**
 
-Binnen deze kleine suite presteert hetzelfde model beter met SSL-guided rewrite dan zonder SSL. Dit is positief bewijs voor deze run, maar geen brede claim buiten de geteste scenario's.
+De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen aan de detector, de prompts, het gekozen model of de suitegrootte.
 
 ### Onderbouwing
 
@@ -47,11 +47,11 @@ Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kl
 | Adversarial Gate reduction vs trace-only | n/a |
 | Antwoordwinst coverage delta | 1.00 |
 | Model smoke backend | hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Model smoke coverage delta | 0.17 |
+| Model smoke coverage delta | 0.00 |
 | Model smoke unsupported rate | 0.00 |
 | Blinde smoke coverage delta | n/a |
 | Blinde smoke false positives | n/a |
-| Mean answer length delta | 21.33 |
+| Mean answer length delta | 12.00 |
 
 ## Grafieken
 
