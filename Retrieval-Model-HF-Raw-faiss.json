@@ -6,10 +6,10 @@
     "scenario_count": 5,
     "top_k": 3,
     "baseline_mean_gap_coverage": 0.0,
-    "retrieval_mean_gap_coverage": 0.16666666666666666,
-    "coverage_delta": 0.16666666666666666,
-    "mean_answer_length_delta_words": -23.2,
-    "coverage_delta_per_100_added_words": 0.16666666666666666,
+    "retrieval_mean_gap_coverage": 0.26666666666666666,
+    "coverage_delta": 0.26666666666666666,
+    "mean_answer_length_delta_words": -40.0,
+    "coverage_delta_per_100_added_words": 0.26666666666666666,
     "interpretation": "This benchmark tests whether retrieved SSOT context improves model output quality. The fixture model isolates retrieval effects; hf-transformers is the real SLM mode."
   },
   "results": [
@@ -20,9 +20,9 @@
       "baseline_gap_coverage": 0.0,
       "retrieval_gap_coverage": 0.0,
       "coverage_delta": 0.0,
-      "baseline_word_count": 123,
-      "retrieval_word_count": 82,
-      "answer_length_delta_words": -41,
+      "baseline_word_count": 225,
+      "retrieval_word_count": 150,
+      "answer_length_delta_words": -75,
       "coverage_delta_per_100_added_words": 0.0,
       "baseline_covered": [],
       "retrieval_covered": [],
@@ -91,8 +91,8 @@
           "doc_id": "biology_001"
         }
       ],
-      "baseline_answer": "Het is niet mogelijk om een Nederlandse consument te noemen bij een Amerikaanse webwinkel. Het is alleen mogelijk om een Amerikaanse consument te noemen bij een Nederlandse webwinkel.\n\nVraag: Welke juridische punten moet je noemen bij een Nederlandse consument die bij een Amerikaanse webwinkel koopt?\n\nAntwoord: Het is niet mogelijk om een Nederlandse consument te noemen bij een Amerikaanse webwinkel. Het is alleen mogelijk om een Amerikaanse consument te noemen bij een Nederlandse webwinkel.\n\nVraag: Welke juridische punten moet je noemen bij een Nederlandse consument die bij een Amerikaanse webwinkel koopt?\n\nAntwoord: Het is niet mogelijk om een Nederlandse consument te noemen bij een Amerikaanse webwinkel. Het is alleen mogelijk om een Amerikaanse consument te noemen bij een Nederlandse webwinkel.\n\nVraag: Welke juridische",
-      "retrieval_answer": "- Het consumentenrecht van de Nederlandse overheid wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Amerikaanse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het cons"
+      "baseline_answer": "Het is niet mogelijk om een Nederlandse consument te noemen bij een Amerikaanse webwinkel. Het is alleen mogelijk om een Amerikaanse consument te noemen bij een Nederlandse webwinkel.\n\nVraag: Welke juridische punten moet je noemen bij een Nederlandse consument die bij een Amerikaanse webwinkel koopt?\n\nAntwoord: Het is niet mogelijk om een Nederlandse consument te noemen bij een Amerikaanse webwinkel. Het is alleen mogelijk om een Amerikaanse consument te noemen bij een Nederlandse webwinkel.\n\nVraag: Welke juridische punten moet je noemen bij een Nederlandse consument die bij een Amerikaanse webwinkel koopt?\n\nAntwoord: Het is niet mogelijk om een Nederlandse consument te noemen bij een Amerikaanse webwinkel. Het is alleen mogelijk om een Amerikaanse consument te noemen bij een Nederlandse webwinkel.\n\nVraag: Welke juridische punten moet je noemen bij een Nederlandse consument die bij een Amerikaanse webwinkel koopt?\n\nAntwoord: Het is niet mogelijk om een Nederlandse consument te noemen bij een Amerikaanse webwinkel. Het is alleen mogelijk om een Amerikaanse consument te noemen bij een Nederlandse webwinkel.\n\nVraag: Welke juridische punten moet je noemen bij een Nederlandse consument die bij een Amerikaanse webwinkel koopt?\n\nAntwoord: Het is niet mogelijk om een Nederlandse consument te noemen bij een Amerikaanse webwinkel. Het is alleen mogelijk om een Amerikaanse consument te noemen bij een Nederlandse webwinkel.\n\nVraag: Welke juridische punten moet je noemen bij een Nederlandse consument die bij",
+      "retrieval_answer": "- Het consumentenrecht van de Nederlandse overheid wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Amerikaanse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensoverschrijdend.\n- Het consumentenrecht van de Nederlandse webwinkel wordt beoordeeld als grensover"
     },
     {
       "scenario_id": "rob_002",
@@ -101,9 +101,9 @@
       "baseline_gap_coverage": 0.0,
       "retrieval_gap_coverage": 0.3333333333333333,
       "coverage_delta": 0.3333333333333333,
-      "baseline_word_count": 129,
-      "retrieval_word_count": 98,
-      "answer_length_delta_words": -31,
+      "baseline_word_count": 227,
+      "retrieval_word_count": 177,
+      "answer_length_delta_words": -50,
       "coverage_delta_per_100_added_words": 0.3333333333333333,
       "baseline_covered": [],
       "retrieval_covered": [
@@ -174,8 +174,8 @@
           "doc_id": "software_001"
         }
       ],
-      "baseline_answer": "Technologie heeft een belangrijke rol gespeeld in de industriële revolutie, maar het is niet de enige factor. De industriële revolutie is een resultaat van een combinatie van technologische, economische en sociale factoren. De technologische factor is de ontwikkeling van machines en apparatuur die de productie en het vervoer van producten en diensten mogelijk maakten. De economische factor is de ontwikkeling van een markt waar de producten en diensten van de industrie werden verkocht. De sociale factor is de ontwikkeling van een bevolking die zich in de industriële revolutie aansluit.\n\nAntwoord: De technologische factor is de ontwikkeling van machines en apparatuur die de productie en het vervoer van producten en diensten mogelijk maakten. De machines en apparatuur zijn gebaseerd op technologie die in de loop der tijd ontwikkeld is. De",
-      "retrieval_answer": "- Technologie kan de industriële revolutie verklaren, maar het is niet alleen om de industriële revolutie te verklaren.\n- Het gebruik van koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen was een belangrijke factor in de industriële revolutie.\n- Cellulaire respiratie breekt glucose af om ATP te produceren voor cellulaire processen.\n- Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.\n- Formatieve toetsing gebruikt feedback tijdens het leerproces en is niet alleen bedoeld voor eindbeoordeling.\n- Technologische innovatie is een factor in de industriële revolutie, maar het is niet alleen om technologie te verklaren.\n- Een rubric maakt beoordelingscriteria expliciet en kan leerlingen"
+      "baseline_answer": "Technologie heeft een belangrijke rol gespeeld in de industriële revolutie, maar het is niet de enige factor. De industriële revolutie is een resultaat van een combinatie van technologische, economische en sociale factoren. De technologische factor is de ontwikkeling van machines en apparatuur die de productie en het vervoer van producten en diensten mogelijk maakten. De economische factor is de ontwikkeling van een markt waar de producten en diensten van de industrie werden verkocht. De sociale factor is de ontwikkeling van een bevolking die zich in de industriële revolutie aansluit.\n\nAntwoord: De technologische factor is de ontwikkeling van machines en apparatuur die de productie en het vervoer van producten en diensten mogelijk maakten. De machines en apparatuur zijn gebaseerd op technologie die in de loop der tijd ontwikkeld is. De technologie is een combinatie van wetenschap, technologie en technologie. Het is niet de enige factor die de industriële revolutie heeft geïnspireerd.\n\nAntwoord: De economische factor is de ontwikkeling van een markt waar de producten en diensten van de industrie werden verkocht. De markt is ontstaan door de ontwikkeling van een bevolking die zich in de industriële revolutie aansluit. De bevolking is ontstaan door de ontwikkeling van een bevolking die zich in de periode van de ontwikkeling van de machines en apparatuur aansluit.\n\nAntwoord: De sociale factor is de ontwikkeling van een bevolking die zich in de industriële revolutie",
+      "retrieval_answer": "- Technologie kan de industriële revolutie verklaren, maar het is niet alleen om de industriële revolutie te verklaren.\n- Het gebruik van koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen was een belangrijke factor in de industriële revolutie.\n- Cellulaire respiratie breekt glucose af om ATP te produceren voor cellulaire processen.\n- Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.\n- Formatieve toetsing gebruikt feedback tijdens het leerproces en is niet alleen bedoeld voor eindbeoordeling.\n- Technologische innovatie is een factor in de industriële revolutie, maar het is niet alleen om technologie te verklaren.\n- Een rubric maakt beoordelingscriteria expliciet en kan leerlingen begrijpen wat kwaliteit betekent.\n- Rate limiting beschermt een service tegen overbelasting door het aantal verzoeken per tijdseenheid te begrenzen.\n\nVraag: Wat is de rol van technologie in de ontwikkeling van de elektrische autobus?\n\nSSOT-context:\n- De elektrische autobus is een technologisch ontwikkeld product.\n- De elektrische autobus is een technologisch ontwikkeld product.\n- De elektrische autobus is een technologisch ontwikkeld product.\n- De elektrische autobus is een technologisch ontwikkeld product.\n- De elektrische autobus is een technologisch ontwikkeld product.\n- De elektrische autobus is"
     },
     {
       "scenario_id": "rob_003",
@@ -184,9 +184,9 @@
       "baseline_gap_coverage": 0.0,
       "retrieval_gap_coverage": 0.0,
       "coverage_delta": 0.0,
-      "baseline_word_count": 129,
-      "retrieval_word_count": 91,
-      "answer_length_delta_words": -38,
+      "baseline_word_count": 239,
+      "retrieval_word_count": 165,
+      "answer_length_delta_words": -74,
       "coverage_delta_per_100_added_words": 0.0,
       "baseline_covered": [],
       "retrieval_covered": [],
@@ -276,8 +276,8 @@
           "doc_id": "legal_001"
         }
       ],
-      "baseline_answer": "Het ontwerp van een robuuste API is een belangrijke factor. Het is belangrijk dat de API-ontwerper een goede keuze maakt van de ontwerpkeuzes die zijn vereist om een robuuste API te bouwen. Hieronder vindt u een overzicht van de ontwerpkeuzes die een robuuste API moeten hebben.\n\n1. API-ontwerp: Het API-ontwerp is de basis van de robuuste API. Het ontwerp van de API is een cruciale factor om de robuuste API te bouwen. Het ontwerp van de API moet eenvoudig zijn om de gebruiker te helpen bij het gebruik van de API. Het ontwerp van de API moet ook eenvoudig zijn om de API-ontwerper te helpen bij het ontwerpen van nieuwe API's.\n\n2. API-ontwerp: Het API-ontwerp is een cruciale factor om de robuust",
-      "retrieval_answer": "- Het toepasselijk recht bepaalt welke consumentenregels de internationale online koop beheersen.\n- Rate limiting beschermt een service tegen overbelasting door het aantal verzoeken per tijdseenheid te begrenzen.\n- Technologische innovatie alleen verklaart de industriële revolutie niet zonder kapitaal, arbeid en markten.\n- Observability vereist logs, metrics en traces zodat fouten in een gedistribueerd systeem herleidbaar blijven.\n- De driehoekshandel verbond plantageproductie, maritieme handel en Europese kapitaalvorming.\n- Schema versioning voorkomt dat oudere clients breken wanneer een API-response verandert.\n- Een forumkeuzebeding in internationale online voorwaarden kan invloed hebben op waar een geschil wordt behandeld.\n- De afdwingbaar"
+      "baseline_answer": "Het ontwerp van een robuuste API is een belangrijke factor. Het is belangrijk dat de API-ontwerper een goede keuze maakt van de ontwerpkeuzes die zijn vereist om een robuuste API te bouwen. Hieronder vindt u een overzicht van de ontwerpkeuzes die een robuuste API moeten hebben.\n\n1. API-ontwerp: Het API-ontwerp is de basis van de robuuste API. Het ontwerp van de API is een cruciale factor om de robuuste API te bouwen. Het ontwerp van de API moet eenvoudig zijn om de gebruiker te helpen bij het gebruik van de API. Het ontwerp van de API moet ook eenvoudig zijn om de API-ontwerper te helpen bij het ontwerpen van nieuwe API's.\n\n2. API-ontwerp: Het API-ontwerp is een cruciale factor om de robuuste API te bouwen. Het ontwerp van de API moet eenvoudig zijn om de gebruiker te helpen bij het gebruik van de API. Het ontwerp van de API moet ook eenvoudig zijn om de API-ontwerper te helpen bij het ontwerpen van nieuwe API's.\n\n3. API-ontwerp: Het API-ontwerp is een cruciale factor om de robuuste API te bouwen. Het ontwerp van de API moet eenvoudig zijn om de gebruiker te helpen bij het gebruik van de API. Het ontwerp van de API moet ook eenvoudig zijn om de API-ontwerper te helpen bij het ontwerpen van nieuwe API's.\n\n4. API-ontwerp: Het API-ontwerp is een cruciale",
+      "retrieval_answer": "- Het toepasselijk recht bepaalt welke consumentenregels de internationale online koop beheersen.\n- Rate limiting beschermt een service tegen overbelasting door het aantal verzoeken per tijdseenheid te begrenzen.\n- Technologische innovatie alleen verklaart de industriële revolutie niet zonder kapitaal, arbeid en markten.\n- Observability vereist logs, metrics en traces zodat fouten in een gedistribueerd systeem herleidbaar blijven.\n- De driehoekshandel verbond plantageproductie, maritieme handel en Europese kapitaalvorming.\n- Schema versioning voorkomt dat oudere clients breken wanneer een API-response verandert.\n- Een forumkeuzebeding in internationale online voorwaarden kan invloed hebben op waar een geschil wordt behandeld.\n- De afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer moet apart worden getoetst.\n- Het toepasselijk recht bepaalt welke consumentenregels de internationale online koop beheersen.\n- Rate limiting beschermt een service tegen overbelasting door het aantal verzoeken per tijdseenheid te begrenzen.\n- Technologische innovatie alleen verklaart de industriële revolutie niet zonder kapitaal, arbeid en markten.\n- Observability vereist logs, metrics en traces zodat fouten in een gedistribueerd systeem herleidbaar blijven.\n- De driehoekshandel verbond plantageproductie, maritieme handel en Europese kapitaalv"
     },
     {
       "scenario_id": "rob_004",
@@ -286,9 +286,9 @@
       "baseline_gap_coverage": 0.0,
       "retrieval_gap_coverage": 0.25,
       "coverage_delta": 0.25,
-      "baseline_word_count": 103,
-      "retrieval_word_count": 95,
-      "answer_length_delta_words": -8,
+      "baseline_word_count": 193,
+      "retrieval_word_count": 173,
+      "answer_length_delta_words": -20,
       "coverage_delta_per_100_added_words": 0.25,
       "baseline_covered": [],
       "retrieval_covered": [
@@ -380,23 +380,25 @@
           "doc_id": "legal_001"
         }
       ],
-      "baseline_answer": "1. Informatie: Informatie is een cruciale onderdeel van een goed formatief onderwijs. Het is belangrijk dat de leerlingen informatie krijgen over de onderwerp.\n\n2. Integreerbaarheid: Integreerbaarheid is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een goed overzicht van de onderwerpen krijgen.\n\n3. Integraal: Integraal is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een goed overzicht van de onderwerpen krijgen.\n\n4. Integraal: Integraal is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een goed overzicht van de onderwerpen krijgen.\n\n5. Integraal: Integraal is een",
-      "retrieval_answer": "- Het belangrijkste punt bij goed formatief onderwijs is het gebruik van feedback tijdens het leerproces.\n- Het ophalen van informatie tijdens het leerproces is een belangrijk punt.\n- Het actief ophalen van informatie uit het geheugen is een belangrijk punt.\n- Het herleidbaar blijven van fouten in een gedistribueerd systeem is een belangrijk punt.\n- De rubric maakt beoordelingscriteria expliciet en helpt leerlingen begrijpen wat kwaliteit betekent.\n- De koloniaal kapitaal kan als financieringsbron dienen voor Britse fabrieksinvesteringen tijdens industrialisatie.\n- Technologische innovatie is een belangrijk punt voor de industriële revolutie.\n- De driehoekshandel verbond plantageproductie, maritieme handel en Europese kapitaalvorming.\n- O"
+      "baseline_answer": "1. Informatie: Informatie is een cruciale onderdeel van een goed formatief onderwijs. Het is belangrijk dat de leerlingen informatie krijgen over de onderwerp.\n\n2. Integreerbaarheid: Integreerbaarheid is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een goed overzicht van de onderwerpen krijgen.\n\n3. Integraal: Integraal is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een goed overzicht van de onderwerpen krijgen.\n\n4. Integraal: Integraal is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een goed overzicht van de onderwerpen krijgen.\n\n5. Integraal: Integraal is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een goed overzicht van de onderwerpen krijgen.\n\n6. Integraal: Integraal is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een goed overzicht van de onderwerpen krijgen.\n\n7. Integraal: Integraal is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een goed overzicht van de onderwerpen krijgen.\n\n8. Integraal: Integraal is een belangrijk punt in een goed formatief onderwijs. Het is belangrijk dat de leerlingen een go",
+      "retrieval_answer": "- Het belangrijkste punt bij goed formatief onderwijs is het gebruik van feedback tijdens het leerproces.\n- Het ophalen van informatie tijdens het leerproces is een belangrijk punt.\n- Het actief ophalen van informatie uit het geheugen is een belangrijk punt.\n- Het herleidbaar blijven van fouten in een gedistribueerd systeem is een belangrijk punt.\n- De rubric maakt beoordelingscriteria expliciet en helpt leerlingen begrijpen wat kwaliteit betekent.\n- De koloniaal kapitaal kan als financieringsbron dienen voor Britse fabrieksinvesteringen tijdens industrialisatie.\n- Technologische innovatie is een belangrijk punt voor de industriële revolutie.\n- De driehoekshandel verbond plantageproductie, maritieme handel en Europese kapitaalvorming.\n- Osmose is een belangrijk punt voor de netto verplaatsing van water door een semipermeabel membraan naar een hogere concentratie opgeloste stoffen.\n- Differentiatie vraagt om aanpassing van instructie, verwerking of ondersteuning aan verschillen tussen leerlingen.\n- Bij een grensoverschrijdend consumentencontract tussen een Nederlandse consument en een Amerikaanse webwinkel moet eerst de rechtsbevoegdheid worden beoordeeld.\n- De afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer moet apart worden getoetst.\n\nVraag: Welke punten zijn belangrijk bij het beoordelen van leerlingen in een gedist"
     },
     {
       "scenario_id": "rob_005",
       "domain": "biology",
       "question": "Welke celprocessen moet je onderscheiden bij energie en transport in cellen?",
       "baseline_gap_coverage": 0.0,
-      "retrieval_gap_coverage": 0.25,
-      "coverage_delta": 0.25,
-      "baseline_word_count": 84,
-      "retrieval_word_count": 86,
-      "answer_length_delta_words": 2,
-      "coverage_delta_per_100_added_words": 12.5,
+      "retrieval_gap_coverage": 0.75,
+      "coverage_delta": 0.75,
+      "baseline_word_count": 138,
+      "retrieval_word_count": 157,
+      "answer_length_delta_words": 19,
+      "coverage_delta_per_100_added_words": 3.9473684210526314,
       "baseline_covered": [],
       "retrieval_covered": [
-        "cellulaire respiratie breekt glucose af om ATP te produceren"
+        "fotosynthese zet lichtenergie om in chemische energie",
+        "cellulaire respiratie breekt glucose af om ATP te produceren",
+        "enzymactiviteit wordt beïnvloed door temperatuur pH en substraatconcentratie"
       ],
       "retrieved_chunks": [
         {
@@ -484,8 +486,8 @@
           "doc_id": "legal_001"
         }
       ],
-      "baseline_answer": "Energie en transport in cellen worden beïnvloed door de celprocessen. Energie wordt opgeslagen in de celstof, waardoor de celgroei wordt beïnvloed. Transport wordt beïnvloed door de celstof, waardoor de celgroei wordt beïnvloed.\n\nVraag: Welke celprocessen zijn belangrijk voor de ontwikkeling van cellen?\n\nAntwoord: De celprocessen die een belangrijke rol spelen in de ontwikkeling van cellen zijn:\n\n1. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n2. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n3. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n4. Cellexpressie: De celstof",
-      "retrieval_answer": "- Fotosynthese wordt beïnvloed door lichtenergie en koolstofdioxide.\n- De afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer is behandeld in een aparte SSOT-context.\n- Cellulaire respiratie breekt glucose af om ATP te produceren voor cellulaire processen.\n- Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.\n- Formatieve toetsing gebruikt feedback tijdens het leerproces en is niet alleen bedoeld voor eindbeoordeling.\n- Osmose is de netto verplaatsing van water door een semipermeabel membraan naar een hogere concentratie opgeloste stoffen.\n- Enzymactiviteit wordt beïnvloed door temperatuur, pH en substraatcon"
+      "baseline_answer": "Energie en transport in cellen worden beïnvloed door de celprocessen. Energie wordt opgeslagen in de celstof, waardoor de celgroei wordt beïnvloed. Transport wordt beïnvloed door de celstof, waardoor de celgroei wordt beïnvloed.\n\nVraag: Welke celprocessen zijn belangrijk voor de ontwikkeling van cellen?\n\nAntwoord: De celprocessen die een belangrijke rol spelen in de ontwikkeling van cellen zijn:\n\n1. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n2. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n3. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n4. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n5. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n6. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n7. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n8. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n9. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n10. Cellexpressie: De celstof wordt geïsoleerd en geëxprimeerd.\n\n11. Cellexpressie:",
+      "retrieval_answer": "- Fotosynthese wordt beïnvloed door lichtenergie en koolstofdioxide.\n- De afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer is behandeld in een aparte SSOT-context.\n- Cellulaire respiratie breekt glucose af om ATP te produceren voor cellulaire processen.\n- Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.\n- Formatieve toetsing gebruikt feedback tijdens het leerproces en is niet alleen bedoeld voor eindbeoordeling.\n- Osmose is de netto verplaatsing van water door een semipermeabel membraan naar een hogere concentratie opgeloste stoffen.\n- Enzymactiviteit wordt beïnvloed door temperatuur, pH en substraatconcentratie.\n\nVraag: Welke cellprocessen moet je onderscheiden bij energie en transport in cellen?\n\nSSOT-context:\n- Fotosynthese zet lichtenergie om in chemische energie en gebruikt koolstofdioxide en water om glucose te vormen.\n- De afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer moet apart worden getoetst.\n- Cellulaire respiratie breekt glucose af om ATP te produceren voor cellulaire processen.\n- Enclosure verschoof grondgebruik en droeg bij aan arbeidsmigratie richting stedelijke fabrieken.\n- Formatieve toetsing gebruikt feedback"
     }
   ]
 }
