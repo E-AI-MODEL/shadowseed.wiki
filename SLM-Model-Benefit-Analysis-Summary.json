@@ -34,9 +34,15 @@
     "baseline_mean_gap_coverage": 0.0,
     "ssl_mean_gap_coverage": 1.0,
     "coverage_delta": 1.0,
+    "coverage_delta_raw": 1.0,
+    "mean_answer_length_delta_words": 27.666666666666668,
+    "coverage_delta_per_100_added_words": 3.614457831325301,
+    "unsupported_penalty_weight": 1.0,
+    "penalized_coverage_delta": 1.0,
     "promoted_seed_count": 10,
     "unsupported_ssl_additions": 0,
-    "unsupported_ssl_addition_rate": 0.0
+    "unsupported_ssl_addition_rate": 0.0,
+    "interpretation": "Coverage delta is reported both raw and length-aware. coverage_delta_per_100_added_words should be read when SSL answers are longer, and penalized_coverage_delta subtracts unsupported additions from the raw gain."
   },
   "model_benefit": {
     "suite_version": "4.5-model-benefit-phase-2",
@@ -226,7 +232,7 @@
       "De false-positive controls blijven schoon op promoted false positives.",
       "De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen."
     ],
-    "claim_boundary": "Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig."
+    "claim_boundary": "Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kleine benchmarks en eventuele aanvullende evidencelagen. Voor een brede algemene claim zijn meer scenario's, meerdere modellen, sterkere open-set review, transfer en bredere menselijke beoordeling nodig."
   },
   "charts": [
     "coverage.svg",

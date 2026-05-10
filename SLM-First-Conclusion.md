@@ -8,9 +8,9 @@ De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen a
 
 | Veld | Waarde |
 |---|---|
-| SLM run ID | 25591478372 |
+| SLM run ID | 25599356782 |
 | Backend | hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Commit analyseworkflow | 7c085807b76e625d3b26d529d7cd2dd2ef47da1a |
+| Commit analyseworkflow | 84033d80dd7edbd0af35f0676049b2f082746652 |
 
 ## Kerncijfers
 
@@ -22,18 +22,17 @@ De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen a
 | Benefit coverage delta | 1.0 |
 | Model benefit coverage delta | 0.0 |
 | Model unsupported SSL addition rate | 0.0 |
-| Mean answer length delta words | 18.0 |
+| Mean answer length delta words | -1.6666666666666667 |
 
 ## Onderbouwing
 
 - De positieve Gap-Test Suite wordt volledig geraakt.
 - De false-positive controls blijven schoon op promoted false positives.
 - De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.
-- De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen.
 
 ## Grens van de claim
 
-Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig.
+Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kleine benchmarks en eventuele aanvullende evidencelagen. Voor een brede algemene claim zijn meer scenario's, meerdere modellen, sterkere open-set review, transfer en bredere menselijke beoordeling nodig.
 
 ## Links
 

@@ -78,3 +78,5 @@ Dat principe houdt SSL tegelijk simpel en complex:
 
 - simpel, omdat elke seed klein en toetsbaar moet blijven;
 - complex, omdat de totale keten daarna detectie, validatie, retrieval, falsificatie en rapportage kan combineren.
+
+- [SLM First Conclusion](SLM-First-Conclusion)

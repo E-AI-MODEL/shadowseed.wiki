@@ -4,6 +4,17 @@ Deze analyse is automatisch gemaakt uit benchmark-JSON artifacts.
 
 Publicatiemodus: **workflow snapshot**.
 
+## Wat bekijk je nu?
+
+Deze publicatie combineert, voor zover aanwezig:
+
+- regressie-uitvoer
+- technische en methodologische smoke-tests
+- kleine benchmarklagen
+- aanvullende evidencelagen zoals open-set review, adversarial Gate en probe utility
+
+Lees aanvullende evidencelagen als extra inhoudelijk signaal, niet als volledige eindvalidatie.
+
 ## Conclusie
 
 **Er is in deze run geen meetbare modelverbetering door SSL gevonden.**
@@ -18,7 +29,7 @@ De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen a
 
 ### Grens van de claim
 
-Deze conclusie geldt alleen voor de huidige suite, het gebruikte model en de vastgelegde prompts. Voor een algemene claim zijn meer scenario's, meerdere modellen, sterkere adversarial evaluatie en blind review nodig.
+Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kleine benchmarks en eventuele aanvullende evidencelagen. Voor een brede algemene claim zijn meer scenario's, meerdere modellen, sterkere open-set review, transfer en bredere menselijke beoordeling nodig.
 
 ## Samenvatting
 
@@ -114,12 +125,9 @@ Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere 
 
 ## Interpretatie
 
-Deze analyse scheidt vijf dingen:
+Lees deze analyse in lagen:
 
-1. of SSL de juiste gaps vindt;
-2. of SSL geen false positives promoot;
-3. of SSL-guided antwoorden meer gevalideerde gap coverage krijgen dan baseline-antwoorden;
-4. of de blinde smoke-test labels gescheiden houdt van detectie;
-5. of herhaalde rondes het gedrag veranderen.
-
-Een positief resultaat betekent dus niet automatisch dat SSL algemeen werkt. Het betekent dat de gemeten suite beter scoort onder de vastgelegde voorwaarden.
+1. werkt de basis nog;
+2. zie je winst op kleine benchmarks;
+3. zie je aanvullende evidencelagen buiten alleen smoke en scenario-suites;
+4. blijft de claimgrens expliciet genoeg.
