@@ -80,8 +80,8 @@ Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kl
 
 | Metric | Waarde |
 |---|---:|
-| Review packets | 0 |
-| Unique seeds | 0 |
+| Review packets | 120 |
+| Unique seeds | 60 |
 | Seed acceptance rate | 0.00 |
 | Seed rejection rate | 0.00 |
 | Agreement-eligible seeds | 0 |
