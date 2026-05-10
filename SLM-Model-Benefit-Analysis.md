@@ -17,15 +17,16 @@ Lees aanvullende evidencelagen als extra inhoudelijk signaal, niet als volledige
 
 ## Conclusie
 
-**Er is in deze run geen meetbare modelverbetering door SSL gevonden.**
+**SSL verbetert in deze modelrun de gemeten gap coverage zonder unsupported additions.**
 
-De SSL-conditie scoort niet beter dan baseline op gap coverage. Dit kan liggen aan de detector, de prompts, het gekozen model of de suitegrootte.
+Binnen deze kleine suite presteert hetzelfde model beter met SSL-guided rewrite dan zonder SSL. Dit is positief bewijs voor deze run, maar geen brede claim buiten de geteste scenario's.
 
 ### Onderbouwing
 
 - De positieve Gap-Test Suite wordt volledig geraakt.
 - De false-positive controls blijven schoon op promoted false positives.
 - De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.
+- De SSL-antwoorden zijn langer; daarom moet coverage-winst samen met lengtecorrectie en unsupported additions worden gelezen.
 
 ### Grens van de claim
 
@@ -46,11 +47,11 @@ Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kl
 | Adversarial Gate reduction vs trace-only | n/a |
 | Antwoordwinst coverage delta | 1.00 |
 | Model smoke backend | hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Model smoke coverage delta | 0.00 |
+| Model smoke coverage delta | 0.17 |
 | Model smoke unsupported rate | 0.00 |
 | Blinde smoke coverage delta | n/a |
 | Blinde smoke false positives | n/a |
-| Mean answer length delta | -1.67 |
+| Mean answer length delta | 21.33 |
 
 ## Grafieken
 
@@ -64,7 +65,7 @@ Geen turn-matrix artifact gevonden.
 
 ## Semantische seed-samenvatting
 
-Aantal promoted seed-vermeldingen in geanalyseerde positieve outputs: **27**.
+Aantal promoted seed-vermeldingen in geanalyseerde positieve outputs: **26**.
 
 Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere suites terugkomen.
 
@@ -72,8 +73,8 @@ Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere 
 
 | Term | Aantal |
 |---|---:|
-| medische | 6 |
 | gezondheidsdata | 6 |
+| medische | 5 |
 | koloniaal | 3 |
 | kapitaal | 3 |
 | financieringsbron | 3 |
@@ -118,7 +119,6 @@ Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere 
 - Authenticatiestrategie voor toegang tot gezondheidsdata.
 - Encryptie van medische data in rust en tijdens transport.
 - Rate-limiting op API's die gezondheidsdata verwerken.
-- AVG-compliance bij verwerking van medische hartslagdata.
 - Authenticatiestrategie voor toegang tot gezondheidsdata.
 - Encryptie van medische data in rust en tijdens transport.
 - Rate-limiting op API's die gezondheidsdata verwerken.
