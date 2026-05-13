@@ -18,7 +18,7 @@
     "geen upstream AbsenceBench evaluator"
   ],
   "execution_gap": false,
-  "timestamp": "2026-05-12T21:44:07.414888+00:00",
+  "timestamp": "2026-05-13T21:32:17.023452+00:00",
   "evaluation": {
     "baseline": {
       "true_positive": 1,
@@ -182,9 +182,10 @@
                 "weight": 0.2,
                 "occurrence_count": 3,
                 "evidence_count": 2,
+                "contradiction_score": 0.0,
                 "status": "ACTIVE",
-                "created_at": "2026-05-12T21:44:07.414656",
-                "updated_at": "2026-05-12T21:44:07.414700"
+                "created_at": "2026-05-13T21:32:17.023170",
+                "updated_at": "2026-05-13T21:32:17.023222"
               }
             ],
             "constellations": [],
@@ -204,7 +205,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "blocked",
-                "created_at": "2026-05-12T21:44:07.414687"
+                "created_at": "2026-05-13T21:32:17.023207"
               },
               {
                 "seed_id": "ss_001",
@@ -221,7 +222,7 @@
                 "contradiction_applied": false,
                 "promoted": false,
                 "verdict": "validated",
-                "created_at": "2026-05-12T21:44:07.414705"
+                "created_at": "2026-05-13T21:32:17.023227"
               }
             ],
             "event_log": [
@@ -231,7 +232,7 @@
                 "detail": {
                   "text": "Ontbrekend concept: bewijs"
                 },
-                "created_at": "2026-05-12T21:44:07.414669"
+                "created_at": "2026-05-13T21:32:17.023185"
               },
               {
                 "event_type": "validation_blocked",
@@ -241,7 +242,7 @@
                   "external_evidence_passed": false,
                   "contradiction_free": true
                 },
-                "created_at": "2026-05-12T21:44:07.414692"
+                "created_at": "2026-05-13T21:32:17.023212"
               },
               {
                 "event_type": "validated",
@@ -251,7 +252,7 @@
                   "weight_after": 0.2,
                   "evidence_count": 2
                 },
-                "created_at": "2026-05-12T21:44:07.414709"
+                "created_at": "2026-05-13T21:32:17.023231"
               }
             ],
             "feedback_log": [],

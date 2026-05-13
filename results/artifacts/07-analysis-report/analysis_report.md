@@ -17,15 +17,15 @@ Lees aanvullende evidencelagen als extra inhoudelijk signaal, niet als volledige
 
 ## Conclusie
 
-**De standaardpublicatie laat nu meer zien dan alleen regressie en smoke-tests.**
+**De standaardpublicatie combineert de basislaag nu met een zichtbare adversarial Gate-laag.**
 
-Naast de stabiele basislaag bevat deze publicatie nu ook aanvullende evidencelagen voor open-set seedkwaliteit en adversarial Gate-gedrag. Dat maakt de repo inhoudelijk sterker en eerlijker, zonder al te doen alsof het hele SSL-programma volledig gevalideerd is.
+De repo laat niet alleen zien dat de meetketen werkt, maar ook of de huidige Gate misleidende lure-seeds beter blokkeert dan zwakkere regels. Dat is aanvullend bewijs, geen volledige eindvalidatie.
 
 ### Onderbouwing
 
 - De positieve Gap-Test Suite wordt volledig geraakt.
 - De false-positive controls blijven schoon op promoted false positives.
-- De open-set review is aanwezig, maar laat nog geen overtuigende geaccepteerde seeds zien.
+- De open-set reviewroute is aanwezig, maar de huidige summary is nog niet volledig two-reviewer afgerond en telt daarom nog niet als voltooide evidencelaag.
 - De adversarial Gate-laag laat zien dat de huidige Gate lure-promoties blokkeert die trace-only nog zou doorlaten.
 - De benefit-suite laat hogere gap coverage zien na SSL-toevoegingen.
 - De blinde smoke-test is aanwezig, maar vraagt nog controle op coverage en false positives.
@@ -80,7 +80,10 @@ Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kl
 
 | Metric | Waarde |
 |---|---:|
+| Review status | review_in_progress |
 | Review packets | 120 |
+| Fully reviewed seeds | n/a |
+| Invalid packets | n/a |
 | Unique seeds | 60 |
 | Seed acceptance rate | 0.00 |
 | Seed rejection rate | 0.00 |
