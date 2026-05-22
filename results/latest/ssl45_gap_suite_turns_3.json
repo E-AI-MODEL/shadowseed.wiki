@@ -192,8 +192,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.835361",
-          "updated_at": "2026-05-22T09:58:21.835805"
+          "created_at": "2026-05-22T11:11:59.452024",
+          "updated_at": "2026-05-22T11:11:59.452446"
         },
         {
           "id": "ss_002",
@@ -341,8 +341,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.835435",
-          "updated_at": "2026-05-22T09:58:21.835882"
+          "created_at": "2026-05-22T11:11:59.452098",
+          "updated_at": "2026-05-22T11:11:59.452516"
         }
       ],
       "ssl_state": {
@@ -510,8 +510,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.835361",
-            "updated_at": "2026-05-22T09:58:21.835805"
+            "created_at": "2026-05-22T11:11:59.452024",
+            "updated_at": "2026-05-22T11:11:59.452446"
           },
           {
             "id": "ss_002",
@@ -659,8 +659,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.835435",
-            "updated_at": "2026-05-22T09:58:21.835882"
+            "created_at": "2026-05-22T11:11:59.452098",
+            "updated_at": "2026-05-22T11:11:59.452516"
           }
         ],
         "constellations": [],
@@ -680,7 +680,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.835777"
+            "created_at": "2026-05-22T11:11:59.452414"
           },
           {
             "seed_id": "ss_001",
@@ -697,7 +697,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.835793"
+            "created_at": "2026-05-22T11:11:59.452434"
           },
           {
             "seed_id": "ss_001",
@@ -714,7 +714,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.835813"
+            "created_at": "2026-05-22T11:11:59.452450"
           },
           {
             "seed_id": "ss_002",
@@ -731,7 +731,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.835861"
+            "created_at": "2026-05-22T11:11:59.452496"
           },
           {
             "seed_id": "ss_002",
@@ -748,7 +748,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.835874"
+            "created_at": "2026-05-22T11:11:59.452508"
           },
           {
             "seed_id": "ss_002",
@@ -765,7 +765,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.835885"
+            "created_at": "2026-05-22T11:11:59.452519"
           }
         ],
         "event_log": [
@@ -775,7 +775,7 @@
             "detail": {
               "text": "Koloniaal kapitaal als financieringsbron voor Britse fabrieksinvesteringen."
             },
-            "created_at": "2026-05-22T09:58:21.835375"
+            "created_at": "2026-05-22T11:11:59.452042"
           },
           {
             "event_type": "created",
@@ -783,7 +783,7 @@
             "detail": {
               "text": "Goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie."
             },
-            "created_at": "2026-05-22T09:58:21.835441"
+            "created_at": "2026-05-22T11:11:59.452103"
           },
           {
             "event_type": "deduplicated",
@@ -793,7 +793,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.835543"
+            "created_at": "2026-05-22T11:11:59.452200"
           },
           {
             "event_type": "deduplicated",
@@ -803,7 +803,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.835588"
+            "created_at": "2026-05-22T11:11:59.452237"
           },
           {
             "event_type": "deduplicated",
@@ -813,7 +813,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.835674"
+            "created_at": "2026-05-22T11:11:59.452312"
           },
           {
             "event_type": "deduplicated",
@@ -823,7 +823,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.835721"
+            "created_at": "2026-05-22T11:11:59.452349"
           },
           {
             "event_type": "validated",
@@ -833,7 +833,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.835782"
+            "created_at": "2026-05-22T11:11:59.452423"
           },
           {
             "event_type": "validated",
@@ -843,7 +843,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.835798"
+            "created_at": "2026-05-22T11:11:59.452440"
           },
           {
             "event_type": "validated",
@@ -853,7 +853,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.835816"
+            "created_at": "2026-05-22T11:11:59.452453"
           },
           {
             "event_type": "validated",
@@ -863,7 +863,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.835865"
+            "created_at": "2026-05-22T11:11:59.452500"
           },
           {
             "event_type": "validated",
@@ -873,7 +873,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.835877"
+            "created_at": "2026-05-22T11:11:59.452511"
           },
           {
             "event_type": "validated",
@@ -883,7 +883,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.835889"
+            "created_at": "2026-05-22T11:11:59.452522"
           }
         ],
         "feedback_log": [],
@@ -1088,8 +1088,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.836482",
-          "updated_at": "2026-05-22T09:58:21.837132"
+          "created_at": "2026-05-22T11:11:59.453073",
+          "updated_at": "2026-05-22T11:11:59.453606"
         },
         {
           "id": "ss_002",
@@ -1236,8 +1236,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.836543",
-          "updated_at": "2026-05-22T09:58:21.837197"
+          "created_at": "2026-05-22T11:11:59.453128",
+          "updated_at": "2026-05-22T11:11:59.453666"
         },
         {
           "id": "ss_003",
@@ -1385,8 +1385,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.836588",
-          "updated_at": "2026-05-22T09:58:21.837256"
+          "created_at": "2026-05-22T11:11:59.453167",
+          "updated_at": "2026-05-22T11:11:59.453720"
         },
         {
           "id": "ss_004",
@@ -1533,8 +1533,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.836627",
-          "updated_at": "2026-05-22T09:58:21.837310"
+          "created_at": "2026-05-22T11:11:59.453199",
+          "updated_at": "2026-05-22T11:11:59.453771"
         }
       ],
       "ssl_state": {
@@ -1702,8 +1702,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.836482",
-            "updated_at": "2026-05-22T09:58:21.837132"
+            "created_at": "2026-05-22T11:11:59.453073",
+            "updated_at": "2026-05-22T11:11:59.453606"
           },
           {
             "id": "ss_002",
@@ -1850,8 +1850,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.836543",
-            "updated_at": "2026-05-22T09:58:21.837197"
+            "created_at": "2026-05-22T11:11:59.453128",
+            "updated_at": "2026-05-22T11:11:59.453666"
           },
           {
             "id": "ss_003",
@@ -1999,8 +1999,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.836588",
-            "updated_at": "2026-05-22T09:58:21.837256"
+            "created_at": "2026-05-22T11:11:59.453167",
+            "updated_at": "2026-05-22T11:11:59.453720"
           },
           {
             "id": "ss_004",
@@ -2147,8 +2147,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.836627",
-            "updated_at": "2026-05-22T09:58:21.837310"
+            "created_at": "2026-05-22T11:11:59.453199",
+            "updated_at": "2026-05-22T11:11:59.453771"
           }
         ],
         "constellations": [],
@@ -2168,7 +2168,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.837101"
+            "created_at": "2026-05-22T11:11:59.453577"
           },
           {
             "seed_id": "ss_001",
@@ -2185,7 +2185,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.837122"
+            "created_at": "2026-05-22T11:11:59.453596"
           },
           {
             "seed_id": "ss_001",
@@ -2202,7 +2202,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.837135"
+            "created_at": "2026-05-22T11:11:59.453610"
           },
           {
             "seed_id": "ss_002",
@@ -2219,7 +2219,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.837175"
+            "created_at": "2026-05-22T11:11:59.453649"
           },
           {
             "seed_id": "ss_002",
@@ -2236,7 +2236,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.837185"
+            "created_at": "2026-05-22T11:11:59.453659"
           },
           {
             "seed_id": "ss_002",
@@ -2253,7 +2253,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.837200"
+            "created_at": "2026-05-22T11:11:59.453669"
           },
           {
             "seed_id": "ss_003",
@@ -2270,7 +2270,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.837239"
+            "created_at": "2026-05-22T11:11:59.453704"
           },
           {
             "seed_id": "ss_003",
@@ -2287,7 +2287,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.837250"
+            "created_at": "2026-05-22T11:11:59.453713"
           },
           {
             "seed_id": "ss_003",
@@ -2304,7 +2304,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.837259"
+            "created_at": "2026-05-22T11:11:59.453722"
           },
           {
             "seed_id": "ss_004",
@@ -2321,7 +2321,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.837294"
+            "created_at": "2026-05-22T11:11:59.453756"
           },
           {
             "seed_id": "ss_004",
@@ -2338,7 +2338,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.837304"
+            "created_at": "2026-05-22T11:11:59.453765"
           },
           {
             "seed_id": "ss_004",
@@ -2355,7 +2355,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.837316"
+            "created_at": "2026-05-22T11:11:59.453773"
           }
         ],
         "event_log": [
@@ -2365,7 +2365,7 @@
             "detail": {
               "text": "Rechtsbevoegdheid bij een geschil tussen een Nederlandse consument en een Amerikaanse webwinkel."
             },
-            "created_at": "2026-05-22T09:58:21.836490"
+            "created_at": "2026-05-22T11:11:59.453081"
           },
           {
             "event_type": "created",
@@ -2373,7 +2373,7 @@
             "detail": {
               "text": "Toepasselijk recht bij een grensoverschrijdend consumentencontract."
             },
-            "created_at": "2026-05-22T09:58:21.836549"
+            "created_at": "2026-05-22T11:11:59.453133"
           },
           {
             "event_type": "created",
@@ -2381,7 +2381,7 @@
             "detail": {
               "text": "Afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer."
             },
-            "created_at": "2026-05-22T09:58:21.836594"
+            "created_at": "2026-05-22T11:11:59.453171"
           },
           {
             "event_type": "created",
@@ -2389,7 +2389,7 @@
             "detail": {
               "text": "Forumkeuzebeding in internationale online koopvoorwaarden."
             },
-            "created_at": "2026-05-22T09:58:21.836632"
+            "created_at": "2026-05-22T11:11:59.453203"
           },
           {
             "event_type": "deduplicated",
@@ -2399,7 +2399,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.836728"
+            "created_at": "2026-05-22T11:11:59.453288"
           },
           {
             "event_type": "deduplicated",
@@ -2409,7 +2409,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.836765"
+            "created_at": "2026-05-22T11:11:59.453316"
           },
           {
             "event_type": "deduplicated",
@@ -2419,7 +2419,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.836804"
+            "created_at": "2026-05-22T11:11:59.453346"
           },
           {
             "event_type": "deduplicated",
@@ -2429,7 +2429,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.836840"
+            "created_at": "2026-05-22T11:11:59.453375"
           },
           {
             "event_type": "deduplicated",
@@ -2439,7 +2439,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.836926"
+            "created_at": "2026-05-22T11:11:59.453448"
           },
           {
             "event_type": "deduplicated",
@@ -2449,7 +2449,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.836959"
+            "created_at": "2026-05-22T11:11:59.453477"
           },
           {
             "event_type": "deduplicated",
@@ -2459,7 +2459,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.836994"
+            "created_at": "2026-05-22T11:11:59.453505"
           },
           {
             "event_type": "deduplicated",
@@ -2469,7 +2469,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.837026"
+            "created_at": "2026-05-22T11:11:59.453530"
           },
           {
             "event_type": "validated",
@@ -2479,7 +2479,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837106"
+            "created_at": "2026-05-22T11:11:59.453581"
           },
           {
             "event_type": "validated",
@@ -2489,7 +2489,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837126"
+            "created_at": "2026-05-22T11:11:59.453601"
           },
           {
             "event_type": "validated",
@@ -2499,7 +2499,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837138"
+            "created_at": "2026-05-22T11:11:59.453613"
           },
           {
             "event_type": "validated",
@@ -2509,7 +2509,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837178"
+            "created_at": "2026-05-22T11:11:59.453652"
           },
           {
             "event_type": "validated",
@@ -2519,7 +2519,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837192"
+            "created_at": "2026-05-22T11:11:59.453662"
           },
           {
             "event_type": "validated",
@@ -2529,7 +2529,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837203"
+            "created_at": "2026-05-22T11:11:59.453671"
           },
           {
             "event_type": "validated",
@@ -2539,7 +2539,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837242"
+            "created_at": "2026-05-22T11:11:59.453707"
           },
           {
             "event_type": "validated",
@@ -2549,7 +2549,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837252"
+            "created_at": "2026-05-22T11:11:59.453716"
           },
           {
             "event_type": "validated",
@@ -2559,7 +2559,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837262"
+            "created_at": "2026-05-22T11:11:59.453725"
           },
           {
             "event_type": "validated",
@@ -2569,7 +2569,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837297"
+            "created_at": "2026-05-22T11:11:59.453758"
           },
           {
             "event_type": "validated",
@@ -2579,7 +2579,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837307"
+            "created_at": "2026-05-22T11:11:59.453767"
           },
           {
             "event_type": "validated",
@@ -2589,7 +2589,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.837318"
+            "created_at": "2026-05-22T11:11:59.453776"
           }
         ],
         "feedback_log": [],
@@ -2794,8 +2794,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.838111",
-          "updated_at": "2026-05-22T09:58:21.838659"
+          "created_at": "2026-05-22T11:11:59.454530",
+          "updated_at": "2026-05-22T11:11:59.455005"
         },
         {
           "id": "ss_002",
@@ -2942,8 +2942,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.838156",
-          "updated_at": "2026-05-22T09:58:21.838728"
+          "created_at": "2026-05-22T11:11:59.454566",
+          "updated_at": "2026-05-22T11:11:59.455067"
         },
         {
           "id": "ss_003",
@@ -3091,8 +3091,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.838199",
-          "updated_at": "2026-05-22T09:58:21.838797"
+          "created_at": "2026-05-22T11:11:59.454600",
+          "updated_at": "2026-05-22T11:11:59.455130"
         },
         {
           "id": "ss_004",
@@ -3240,8 +3240,8 @@
           "evidence_count": 2,
           "contradiction_score": 0.0,
           "status": "PROMOTED",
-          "created_at": "2026-05-22T09:58:21.838238",
-          "updated_at": "2026-05-22T09:58:21.838863"
+          "created_at": "2026-05-22T11:11:59.454632",
+          "updated_at": "2026-05-22T11:11:59.455190"
         }
       ],
       "ssl_state": {
@@ -3409,8 +3409,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.838111",
-            "updated_at": "2026-05-22T09:58:21.838659"
+            "created_at": "2026-05-22T11:11:59.454530",
+            "updated_at": "2026-05-22T11:11:59.455005"
           },
           {
             "id": "ss_002",
@@ -3557,8 +3557,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.838156",
-            "updated_at": "2026-05-22T09:58:21.838728"
+            "created_at": "2026-05-22T11:11:59.454566",
+            "updated_at": "2026-05-22T11:11:59.455067"
           },
           {
             "id": "ss_003",
@@ -3706,8 +3706,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.838199",
-            "updated_at": "2026-05-22T09:58:21.838797"
+            "created_at": "2026-05-22T11:11:59.454600",
+            "updated_at": "2026-05-22T11:11:59.455130"
           },
           {
             "id": "ss_004",
@@ -3855,8 +3855,8 @@
             "evidence_count": 2,
             "contradiction_score": 0.0,
             "status": "PROMOTED",
-            "created_at": "2026-05-22T09:58:21.838238",
-            "updated_at": "2026-05-22T09:58:21.838863"
+            "created_at": "2026-05-22T11:11:59.454632",
+            "updated_at": "2026-05-22T11:11:59.455190"
           }
         ],
         "constellations": [],
@@ -3876,7 +3876,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.838640"
+            "created_at": "2026-05-22T11:11:59.454983"
           },
           {
             "seed_id": "ss_001",
@@ -3893,7 +3893,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.838652"
+            "created_at": "2026-05-22T11:11:59.454995"
           },
           {
             "seed_id": "ss_001",
@@ -3910,7 +3910,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.838662"
+            "created_at": "2026-05-22T11:11:59.455008"
           },
           {
             "seed_id": "ss_002",
@@ -3927,7 +3927,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.838711"
+            "created_at": "2026-05-22T11:11:59.455052"
           },
           {
             "seed_id": "ss_002",
@@ -3944,7 +3944,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.838721"
+            "created_at": "2026-05-22T11:11:59.455061"
           },
           {
             "seed_id": "ss_002",
@@ -3961,7 +3961,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.838730"
+            "created_at": "2026-05-22T11:11:59.455070"
           },
           {
             "seed_id": "ss_003",
@@ -3978,7 +3978,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.838781"
+            "created_at": "2026-05-22T11:11:59.455115"
           },
           {
             "seed_id": "ss_003",
@@ -3995,7 +3995,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.838790"
+            "created_at": "2026-05-22T11:11:59.455124"
           },
           {
             "seed_id": "ss_003",
@@ -4012,7 +4012,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.838799"
+            "created_at": "2026-05-22T11:11:59.455132"
           },
           {
             "seed_id": "ss_004",
@@ -4029,7 +4029,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.838847"
+            "created_at": "2026-05-22T11:11:59.455175"
           },
           {
             "seed_id": "ss_004",
@@ -4046,7 +4046,7 @@
             "contradiction_applied": false,
             "promoted": false,
             "verdict": "validated",
-            "created_at": "2026-05-22T09:58:21.838857"
+            "created_at": "2026-05-22T11:11:59.455184"
           },
           {
             "seed_id": "ss_004",
@@ -4063,7 +4063,7 @@
             "contradiction_applied": false,
             "promoted": true,
             "verdict": "promoted",
-            "created_at": "2026-05-22T09:58:21.838866"
+            "created_at": "2026-05-22T11:11:59.455193"
           }
         ],
         "event_log": [
@@ -4073,7 +4073,7 @@
             "detail": {
               "text": "AVG-compliance bij verwerking van medische hartslagdata."
             },
-            "created_at": "2026-05-22T09:58:21.838118"
+            "created_at": "2026-05-22T11:11:59.454537"
           },
           {
             "event_type": "created",
@@ -4081,7 +4081,7 @@
             "detail": {
               "text": "Authenticatiestrategie voor toegang tot gezondheidsdata."
             },
-            "created_at": "2026-05-22T09:58:21.838162"
+            "created_at": "2026-05-22T11:11:59.454571"
           },
           {
             "event_type": "created",
@@ -4089,7 +4089,7 @@
             "detail": {
               "text": "Encryptie van medische data in rust en tijdens transport."
             },
-            "created_at": "2026-05-22T09:58:21.838203"
+            "created_at": "2026-05-22T11:11:59.454604"
           },
           {
             "event_type": "created",
@@ -4097,7 +4097,7 @@
             "detail": {
               "text": "Rate-limiting op API's die gezondheidsdata verwerken."
             },
-            "created_at": "2026-05-22T09:58:21.838242"
+            "created_at": "2026-05-22T11:11:59.454635"
           },
           {
             "event_type": "deduplicated",
@@ -4107,7 +4107,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.838318"
+            "created_at": "2026-05-22T11:11:59.454695"
           },
           {
             "event_type": "deduplicated",
@@ -4117,7 +4117,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.838350"
+            "created_at": "2026-05-22T11:11:59.454721"
           },
           {
             "event_type": "deduplicated",
@@ -4127,7 +4127,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.838387"
+            "created_at": "2026-05-22T11:11:59.454751"
           },
           {
             "event_type": "deduplicated",
@@ -4137,7 +4137,7 @@
               "occurrence_count": 2,
               "trace": 2.5
             },
-            "created_at": "2026-05-22T09:58:21.838423"
+            "created_at": "2026-05-22T11:11:59.454780"
           },
           {
             "event_type": "deduplicated",
@@ -4147,7 +4147,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.838488"
+            "created_at": "2026-05-22T11:11:59.454837"
           },
           {
             "event_type": "deduplicated",
@@ -4157,7 +4157,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.838518"
+            "created_at": "2026-05-22T11:11:59.454861"
           },
           {
             "event_type": "deduplicated",
@@ -4167,7 +4167,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.838553"
+            "created_at": "2026-05-22T11:11:59.454904"
           },
           {
             "event_type": "deduplicated",
@@ -4177,7 +4177,7 @@
               "occurrence_count": 3,
               "trace": 3.0
             },
-            "created_at": "2026-05-22T09:58:21.838587"
+            "created_at": "2026-05-22T11:11:59.454932"
           },
           {
             "event_type": "validated",
@@ -4187,7 +4187,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838643"
+            "created_at": "2026-05-22T11:11:59.454987"
           },
           {
             "event_type": "validated",
@@ -4197,7 +4197,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838655"
+            "created_at": "2026-05-22T11:11:59.455001"
           },
           {
             "event_type": "validated",
@@ -4207,7 +4207,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838664"
+            "created_at": "2026-05-22T11:11:59.455011"
           },
           {
             "event_type": "validated",
@@ -4217,7 +4217,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838714"
+            "created_at": "2026-05-22T11:11:59.455054"
           },
           {
             "event_type": "validated",
@@ -4227,7 +4227,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838724"
+            "created_at": "2026-05-22T11:11:59.455063"
           },
           {
             "event_type": "validated",
@@ -4237,7 +4237,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838735"
+            "created_at": "2026-05-22T11:11:59.455072"
           },
           {
             "event_type": "validated",
@@ -4247,7 +4247,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838783"
+            "created_at": "2026-05-22T11:11:59.455117"
           },
           {
             "event_type": "validated",
@@ -4257,7 +4257,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838793"
+            "created_at": "2026-05-22T11:11:59.455126"
           },
           {
             "event_type": "validated",
@@ -4267,7 +4267,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838802"
+            "created_at": "2026-05-22T11:11:59.455135"
           },
           {
             "event_type": "validated",
@@ -4277,7 +4277,7 @@
               "weight_after": 0.2,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838850"
+            "created_at": "2026-05-22T11:11:59.455178"
           },
           {
             "event_type": "validated",
@@ -4287,7 +4287,7 @@
               "weight_after": 0.4,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838859"
+            "created_at": "2026-05-22T11:11:59.455187"
           },
           {
             "event_type": "validated",
@@ -4297,7 +4297,7 @@
               "weight_after": 0.6000000000000001,
               "evidence_count": 2
             },
-            "created_at": "2026-05-22T09:58:21.838868"
+            "created_at": "2026-05-22T11:11:59.455195"
           }
         ],
         "feedback_log": [],

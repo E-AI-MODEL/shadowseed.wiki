@@ -47,7 +47,7 @@ Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kl
 | Open-set pairwise agreement rate | 0.00 |
 | Adversarial Gate current FP rate | 0.00 |
 | Adversarial Gate trace-only FP rate | 1.00 |
-| Adversarial Gate reduction vs trace-only | 1.00 |
+| Adversarial Gate reduction vs trace-only | 0.86 |
 | Antwoordwinst coverage delta | 1.00 |
 | Model smoke backend | fixture |
 | Model smoke coverage delta | 0.92 |
@@ -97,12 +97,12 @@ Deze laag maakt zichtbaar hoeveel open-set seeds reviewbaar overeind blijven, en
 
 | Metric | Waarde |
 |---|---:|
-| Candidates | 10 |
+| Candidates | 21 |
 | Current Gate false-promotion rate | 0.00 |
 | Trace-only false-promotion rate | 1.00 |
-| Trace zonder contradictie false-promotion rate | 0.40 |
-| Gate reductie vs trace-only | 1.00 |
-| Gate reductie vs trace zonder contradictiecheck | 1.00 |
+| Trace zonder contradictie false-promotion rate | 0.44 |
+| Gate reductie vs trace-only | 0.86 |
+| Gate reductie vs trace zonder contradictiecheck | 0.75 |
 
 Deze laag laat zien hoeveel lure-promoties de Gate voorkomt ten opzichte van zwakkere regels.
 
