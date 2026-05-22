@@ -110,19 +110,19 @@
   },
   "open_set_review": {
     "evidence_layer": "open_set_seed_quality",
-    "packet_count": 120,
+    "packet_count": 132,
     "completed_packet_count": 0,
-    "pending_packet_count": 120,
+    "pending_packet_count": 132,
     "invalid_packet_count": 0,
     "accepted_packet_count": 0,
     "rejected_packet_count": 0,
     "packet_acceptance_rate": 0.0,
-    "unique_seed_count": 60,
+    "unique_seed_count": 59,
     "completed_seed_count": 0,
     "accepted_seed_count": 0,
     "rejected_seed_count": 0,
     "mixed_seed_count": 0,
-    "pending_seed_count": 60,
+    "pending_seed_count": 59,
     "invalid_seed_count": 0,
     "agreement_eligible_seed_count": 0,
     "unanimous_seed_count": 0,
@@ -150,8 +150,7 @@
       "reviewer_b"
     ],
     "domain_seed_counts": {
-      "nieuws - Business": 5,
-      "nieuws - Sci/Tech": 55
+      "nieuws - Sci/Tech": 59
     },
     "status": "review_in_progress",
     "artifacts": {
@@ -258,7 +257,7 @@
   ],
   "manifest": {
     "source_workflow": "Checks en benchmark-resultaten",
-    "source_run_id": "26310949967",
+    "source_run_id": "26312211790",
     "repository": "E-AI-MODEL/shadowseed",
     "published_via": [
       "analysis-job"
@@ -366,7 +365,7 @@
         "artifact": "open-set-passthrough",
         "source_path": "open-set-passthrough/open_set_seed_review_summary.json",
         "results_path": "results/open_set_seed_review_summary.json",
-        "bytes": 107154,
+        "bytes": 111629,
         "original_artifact_path": "artifacts/open-set-passthrough/open_set_seed_review_summary.json"
       }
     ]
