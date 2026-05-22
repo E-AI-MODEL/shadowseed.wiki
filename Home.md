@@ -84,3 +84,5 @@ Dat principe houdt SSL tegelijk simpel en streng:
 
 - simpel, omdat elke seed klein en toetsbaar moet blijven;
 - streng, omdat de totale keten daarna detectie, validatie, retrieval, falsificatie en rapportage moet verantwoorden.
+
+- [SLM Model Benefit](SLM-Model-Benefit)
