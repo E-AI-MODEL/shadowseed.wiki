@@ -81,10 +81,10 @@ Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kl
 | Metric | Waarde |
 |---|---:|
 | Review status | review_in_progress |
-| Review packets | 122 |
+| Review packets | 124 |
 | Fully reviewed seeds | 0 |
 | Invalid packets | 0 |
-| Unique seeds | 61 |
+| Unique seeds | 62 |
 | Seed acceptance rate | 0.00 |
 | Seed rejection rate | 0.00 |
 | Agreement-eligible seeds | 0 |
