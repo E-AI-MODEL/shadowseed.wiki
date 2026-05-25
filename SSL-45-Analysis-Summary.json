@@ -121,6 +121,52 @@
     "passed": true,
     "interpretation": "Positive deltas mean the seed-guided probes are lexically and structurally sharper than the broad baseline probes in this local scaffold."
   },
+  "probe_feedback_behavior": {
+    "suite_version": "probe-feedback-behavior-0.1",
+    "scenario_count": 10,
+    "correct_outcome_count": 10,
+    "correct_outcome_rate": 1.0,
+    "per_category": {
+      "strengthen": {
+        "total": 1,
+        "correct": 1
+      },
+      "weaken": {
+        "total": 1,
+        "correct": 1
+      },
+      "clamp_upper": {
+        "total": 1,
+        "correct": 1
+      },
+      "clamp_lower": {
+        "total": 1,
+        "correct": 1
+      },
+      "demotion": {
+        "total": 1,
+        "correct": 1
+      },
+      "status_block": {
+        "total": 2,
+        "correct": 2
+      },
+      "neutral": {
+        "total": 1,
+        "correct": 1
+      },
+      "promotion_block": {
+        "total": 1,
+        "correct": 1
+      },
+      "mixed": {
+        "total": 1,
+        "correct": 1
+      }
+    },
+    "passed": true,
+    "interpretation": "Each scenario forces a seed into a known state and applies a sequence of probe outcomes. Correct outcome means the resulting weight, status, demotion flag and skip count match the expected lifecycle behavior per docs/00_shadow_seed_learning_4_6.md."
+  },
   "ssot": null,
   "vectorstore": null,
   "turn_matrix": [
@@ -207,7 +253,7 @@
   ],
   "manifest": {
     "source_workflow": "Checks en benchmark-resultaten",
-    "source_run_id": "26408114729",
+    "source_run_id": "26418117605",
     "repository": "E-AI-MODEL/shadowseed",
     "published_via": [
       "wiki",
@@ -265,6 +311,13 @@
       },
       {
         "artifact": "06c-probe-utility-results",
+        "source_path": "06c-probe-utility-results/probe_feedback_behavior_suite.json",
+        "latest_path": "latest/probe_feedback_behavior_suite.json",
+        "bytes": 17361,
+        "original_artifact_path": "artifacts/06c-probe-utility-results/probe_feedback_behavior_suite.json"
+      },
+      {
+        "artifact": "06c-probe-utility-results",
         "source_path": "06c-probe-utility-results/ssl45_probe_utility_suite.json",
         "latest_path": "latest/ssl45_probe_utility_suite.json",
         "bytes": 3903,
@@ -274,14 +327,14 @@
         "artifact": "07-analysis-report",
         "source_path": "07-analysis-report/analysis_report.md",
         "latest_path": "latest/analysis_report.md",
-        "bytes": 6909,
+        "bytes": 7484,
         "original_artifact_path": "artifacts/07-analysis-report/analysis_report.md"
       },
       {
         "artifact": "07-analysis-report",
         "source_path": "07-analysis-report/analysis_summary.json",
         "latest_path": "latest/analysis_summary.json",
-        "bytes": 22345,
+        "bytes": 23982,
         "original_artifact_path": "artifacts/07-analysis-report/analysis_summary.json"
       },
       {
@@ -302,7 +355,7 @@
         "artifact": "07-analysis-report",
         "source_path": "07-analysis-report/manifest.json",
         "latest_path": "latest/manifest.json",
-        "bytes": 4955,
+        "bytes": 5295,
         "original_artifact_path": "artifacts/07-analysis-report/manifest.json"
       },
       {
@@ -506,6 +559,9 @@
       "adversarial_current_gate_false_promotion_rate": 0.0,
       "adversarial_trace_only_false_promotion_rate": 1.0,
       "adversarial_gate_vs_trace_only_delta": 18.0,
+      "adversarial_current_gate_f1": 1.0,
+      "adversarial_correct_outcome_rate": 1.0,
+      "probe_feedback_correct_outcome_rate": 1.0,
       "benefit_coverage_delta": 1.0,
       "model_benefit_coverage_delta": 0.9166666666666666,
       "model_unsupported_ssl_addition_rate": 0.0,

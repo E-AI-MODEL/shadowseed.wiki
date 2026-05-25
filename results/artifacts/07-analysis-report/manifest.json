@@ -1,6 +1,6 @@
 {
   "source_workflow": "Checks en benchmark-resultaten",
-  "source_run_id": "26408114729",
+  "source_run_id": "26418117605",
   "repository": "E-AI-MODEL/shadowseed",
   "published_via": [
     "analysis-job"
@@ -54,6 +54,13 @@
       "results_path": "results/adversarial_gate_casebook.md",
       "bytes": 8474,
       "original_artifact_path": "artifacts/06b-adversarial-gate-results/adversarial_gate_casebook.md"
+    },
+    {
+      "artifact": "06c-probe-utility-results",
+      "source_path": "06c-probe-utility-results/probe_feedback_behavior_suite.json",
+      "results_path": "results/probe_feedback_behavior_suite.json",
+      "bytes": 17361,
+      "original_artifact_path": "artifacts/06c-probe-utility-results/probe_feedback_behavior_suite.json"
     },
     {
       "artifact": "06c-probe-utility-results",

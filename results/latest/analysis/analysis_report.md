@@ -85,8 +85,22 @@ Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kl
 | Trace zonder contradictie false-promotion rate | 0.44 |
 | Gate reductie vs trace-only | 0.86 |
 | Gate reductie vs trace zonder contradictiecheck | 0.75 |
+| Gate precision | 1.00 |
+| Gate recall (cases met evidence) | 1.00 |
+| Gate F1 | 1.00 |
+| Correcte uitkomsten | 1.00 |
 
-Deze laag laat zien hoeveel lure-promoties de Gate voorkomt ten opzichte van zwakkere regels.
+Deze laag laat zien dat de Gate discrimineert: hij blokkeert lures en promoot legitieme gaps met evidence. Precision/recall/F1 zijn alleen zinvol als de fixture positieve controles bevat.
+
+## Probe feedback behavioral-laag
+
+| Metric | Waarde |
+|---|---:|
+| Scenarios | 10 |
+| Correcte lifecycle-uitkomsten | 10 |
+| Correct-outcome rate | 1.00 |
+
+Deze laag controleert of de probe-feedback lifecycle (reward, penalty, clamping, demotie, status-block) zich gedraagt zoals de 4.6-spec claimt. Het meet mechaniek, niet bruikbaarheid in echte workflows.
 
 ## Semantische seed-samenvatting
 
