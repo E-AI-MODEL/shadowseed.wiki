@@ -21,7 +21,7 @@ Dit bewaakt het verschil tussen gewone retrieval en SSL met gecontroleerde valid
 
 ```text
 ...                                                                      [100%]
-3 passed in 0.17s
+3 passed in 0.18s
 ```
 
 ## Grens van de claim
@@ -30,4 +30,4 @@ Deze run gebruikt kleine unit/integratietests. Hij bewijst dat de veiligheidsreg
 
 ## Commit
 
-`25d077814ffcedf81c919d176cedf01a7c7529f5`
+`512dd703211708a44ad133ea916733421fede456`
