@@ -28,5 +28,3 @@ Als een pagina resultaatcijfers toont, let eerst op de **bewijssoort**:
 regressie, smoke, kleine benchmark, of aanvullende evidencelaag. Niet elke
 pagina draagt dezelfde claim. De volledige uitsplitsing staat in
 [Huidige Evidence-Status](Huidige-Evidence-Status).
-
-- [SSOT Falsification](SSOT-Falsification)
