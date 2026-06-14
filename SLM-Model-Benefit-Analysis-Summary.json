@@ -46,16 +46,16 @@
   },
   "model_benefit": {
     "suite_version": "4.5-model-benefit-phase-2",
-    "backend": "hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "backend": "hf-transformers:microsoft/Phi-3.5-mini-instruct",
     "scenario_count": 3,
     "baseline_mean_gap_coverage": 0.0,
-    "ssl_mean_gap_coverage": 0.25,
-    "coverage_delta": 0.25,
-    "coverage_delta_raw": 0.25,
-    "mean_answer_length_delta_words": -4.0,
-    "coverage_delta_per_100_added_words": 0.25,
+    "ssl_mean_gap_coverage": 0.16666666666666666,
+    "coverage_delta": 0.16666666666666666,
+    "coverage_delta_raw": 0.16666666666666666,
+    "mean_answer_length_delta_words": -2.6666666666666665,
+    "coverage_delta_per_100_added_words": 0.16666666666666666,
     "unsupported_penalty_weight": 1.0,
-    "penalized_coverage_delta": 0.25,
+    "penalized_coverage_delta": 0.16666666666666666,
     "promoted_seed_count": 7,
     "unsupported_ssl_additions": 0,
     "unsupported_ssl_addition_rate": 0.0,
@@ -67,6 +67,7 @@
   "retrieval": null,
   "retrieval_model": null,
   "probe_utility": null,
+  "probe_feedback_behavior": null,
   "ssot": null,
   "vectorstore": null,
   "turn_matrix": [],
@@ -92,7 +93,8 @@
         "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
         "Afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer.",
         "Forumkeuzebeding in internationale online koopvoorwaarden.",
-        "Forumkeuzebeding in internationale online koopvoorwaarden."
+        "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
+        "Afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer."
       ],
       "IT en engineering": [
         "AVG-compliance bij verwerking van medische hartslagdata.",
@@ -104,7 +106,6 @@
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken.",
         "AVG-compliance bij verwerking van medische hartslagdata.",
-        "Authenticatiestrategie voor toegang tot gezondheidsdata.",
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken."
       ]
@@ -147,11 +148,11 @@
         "Goedkope koloniale grondstoffen als voorwaarde voor schaalvergroting van productie."
       ],
       "MODEL_B": [
-        "Forumkeuzebeding in internationale online koopvoorwaarden."
+        "Toepasselijk recht bij een grensoverschrijdend consumentencontract.",
+        "Afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer."
       ],
       "MODEL_C": [
         "AVG-compliance bij verwerking van medische hartslagdata.",
-        "Authenticatiestrategie voor toegang tot gezondheidsdata.",
         "Encryptie van medische data in rust en tijdens transport.",
         "Rate-limiting op API's die gezondheidsdata verwerken."
       ]
@@ -163,7 +164,7 @@
       ],
       [
         "gezondheidsdata",
-        6
+        5
       ],
       [
         "koloniaal",
@@ -211,7 +212,7 @@
     "verdict": "positive_slm_run",
     "headline": "SSL verbetert in deze modelrun de gemeten gap coverage zonder unsupported additions.",
     "body": "Binnen deze kleine suite presteert hetzelfde model beter met SSL-guided rewrite dan zonder SSL. Dit is positief bewijs voor deze run, maar geen brede claim buiten de geteste scenario's.",
-    "backend": "hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "backend": "hf-transformers:microsoft/Phi-3.5-mini-instruct",
     "is_real_model": true,
     "metrics": {
       "gap_mean_scenario_score": 2.0,
@@ -223,12 +224,15 @@
       "adversarial_current_gate_false_promotion_rate": 0.0,
       "adversarial_trace_only_false_promotion_rate": 0.0,
       "adversarial_gate_vs_trace_only_delta": 0.0,
+      "adversarial_current_gate_f1": 0.0,
+      "adversarial_correct_outcome_rate": 0.0,
+      "probe_feedback_correct_outcome_rate": 0.0,
       "benefit_coverage_delta": 1.0,
-      "model_benefit_coverage_delta": 0.25,
+      "model_benefit_coverage_delta": 0.16666666666666666,
       "model_unsupported_ssl_addition_rate": 0.0,
       "blind_coverage_delta": 0.0,
       "blind_false_positive_count": 0,
-      "mean_answer_length_delta_words": -4.0
+      "mean_answer_length_delta_words": -2.6666666666666665
     },
     "supporting_observations": [
       "De positieve Gap-Test Suite wordt volledig geraakt.",

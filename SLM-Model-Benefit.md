@@ -2,10 +2,10 @@
 
 | Field | Value |
 |---|---|
-| Model | TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
+| Model | microsoft/Phi-3.5-mini-instruct |
 | Turns | 3 |
-| Max new tokens | 220 |
-| Commit | 8f8cd86077cb728ef146c9dccae5562398a94b26 |
+| Max new tokens | 320 |
+| Commit | 5c983b8ed505c0e72a1360878e491661bbd7b710 |
 
 ## Pages
 

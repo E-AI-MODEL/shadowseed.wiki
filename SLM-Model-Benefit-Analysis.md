@@ -45,12 +45,12 @@ Deze conclusie geldt alleen voor de huidige publicatievorm: regressie, smoke, kl
 | Adversarial Gate trace-only FP rate | n/a |
 | Adversarial Gate reduction vs trace-only | n/a |
 | Antwoordwinst coverage delta | 1.00 |
-| Model smoke backend | hf-transformers:TinyLlama/TinyLlama-1.1B-Chat-v1.0 |
-| Model smoke coverage delta | 0.25 |
+| Model smoke backend | hf-transformers:microsoft/Phi-3.5-mini-instruct |
+| Model smoke coverage delta | 0.17 |
 | Model smoke unsupported rate | 0.00 |
 | Blinde smoke coverage delta | n/a |
 | Blinde smoke false positives | n/a |
-| Mean answer length delta | -4.00 |
+| Mean answer length delta | -2.67 |
 
 ## Grafieken
 
@@ -73,7 +73,7 @@ Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere 
 | Term | Aantal |
 |---|---:|
 | medische | 6 |
-| gezondheidsdata | 6 |
+| gezondheidsdata | 5 |
 | koloniaal | 3 |
 | kapitaal | 3 |
 | financieringsbron | 3 |
@@ -106,7 +106,8 @@ Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere 
 - Toepasselijk recht bij een grensoverschrijdend consumentencontract.
 - Afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer.
 - Forumkeuzebeding in internationale online koopvoorwaarden.
-- Forumkeuzebeding in internationale online koopvoorwaarden.
+- Toepasselijk recht bij een grensoverschrijdend consumentencontract.
+- Afdwingbaarheid van EU-consumentenrecht tegenover een niet-EU retailer.
 
 #### IT en engineering
 
@@ -119,7 +120,6 @@ Let op: dit zijn vermeldingen, geen unieke seeds. Dezelfde seed kan in meerdere 
 - Encryptie van medische data in rust en tijdens transport.
 - Rate-limiting op API's die gezondheidsdata verwerken.
 - AVG-compliance bij verwerking van medische hartslagdata.
-- Authenticatiestrategie voor toegang tot gezondheidsdata.
 - Encryptie van medische data in rust en tijdens transport.
 - Rate-limiting op API's die gezondheidsdata verwerken.
 
